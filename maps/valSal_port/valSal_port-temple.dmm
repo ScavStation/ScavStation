@@ -67,7 +67,7 @@
 "jA" = (/turf/wall/brick/sandstone,/area/valSal_port/outside/fortressentrance)
 "jF" = (/turf/floor/tiled/stone,/area/valSal_port/church)
 "jH" = (/obj/structure/wall_sconce/lantern{dir = 8; start_lit = 1; simulated = 0},/turf/floor/barren,/area/valSal_port/outside/the_bog)
-"jK" = (/obj/structure/table/wood,/obj/item/kitchen/rollingpin,/obj/item/knife/kitchen/cleaver/bronze,/turf/floor/path/running_bond,/area/valSal_port/templekitchen)
+"jK" = (/obj/structure/table/wood,/obj/item/rollingpin,/obj/item/knife/kitchen/cleaver/bronze,/turf/floor/path/running_bond,/area/valSal_port/templekitchen)
 "jP" = (/mob/living/simple_animal/hostile/thug_aggresive{name = "The Cook"; desc = "The one who feeds everyone. Their favourite meat is that of Mad Cattle."; max_health = 125; harm_intent_damage = 4},/turf/floor/path/running_bond,/area/valSal_port/templekitchen)
 "jQ" = (/mob/living/simple_animal/hostile/thug_aggresive{name = "Fortress Guard"; desc = "A rough looking individual patrolling the fortress grounds."},/turf/floor/wood/mahogany,/area/valSal_port/mahoganyroom)
 "jR" = (/obj/effect/floor_decal/corner/black/mono,/turf/floor/holofloor/tiled/stone,/area/valSal_port/kingroom)
