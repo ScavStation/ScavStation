@@ -63,7 +63,7 @@
 	name = "Station's Emergency Supply of Hydrazine"
 	},
 /obj/structure/table/glass/pglass,
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/medical)
 "aj" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -168,7 +168,7 @@
 	dir = 4;
 	level = 2
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "aA" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -188,7 +188,7 @@
 	dir = 8
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "aC" = (
 /obj/structure/cable{
@@ -407,7 +407,6 @@
 /turf/wall,
 /area/ministation/cafe)
 "bl" = (
-/obj/structure/table/wood,
 /obj/random/toy,
 /obj/random/toy{
 	pixel_y = 4;
@@ -430,7 +429,8 @@
 	pixel_x = 4;
 	pixel_y = 10
 	},
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "bm" = (
 /turf/floor/shuttle/blue,
@@ -461,7 +461,7 @@
 /obj/random/plushie,
 /obj/random/plushie,
 /obj/random/plushie/large,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "br" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -491,7 +491,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 1
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/medical)
 "bw" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden{
@@ -507,7 +507,7 @@
 /obj/machinery/camera/network/security{
 	name = "Detective Office"
 	},
-/turf/floor/wood,
+/turf/floor/laminate,
 /area/ministation/detective)
 "by" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -578,7 +578,7 @@
 /obj/effect/floor_decal/carpet/red/corners{
 	dir = 6
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "bG" = (
 /obj/structure/lattice,
@@ -626,7 +626,7 @@
 /obj/structure/chair/armchair/black{
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "bN" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -661,7 +661,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "bQ" = (
 /obj/effect/floor_decal/corner/paleblue{
@@ -715,7 +715,7 @@
 "bW" = (
 /obj/structure/table,
 /obj/machinery/chemical_dispenser/bar_coffee/full,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "bX" = (
 /obj/machinery/door/firedoor,
@@ -869,7 +869,7 @@
 /turf/floor/plating,
 /area/ministation/hop)
 "cw" = (
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "cx" = (
 /obj/machinery/cryopod{
@@ -921,7 +921,7 @@
 /obj/effect/floor_decal/carpet/red{
 	dir = 1
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "cD" = (
 /obj/item/radio/intercom{
@@ -1174,8 +1174,7 @@
 	},
 /obj/machinery/power/terminal,
 /obj/effect/floor_decal/industrial/warning,
-/obj/machinery/emitter/anchored{
-	},
+/obj/machinery/emitter/anchored,
 /obj/machinery/atmospherics/pipe/simple/visible/cyan{
 	dir = 4
 	},
@@ -1295,7 +1294,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 4
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "dJ" = (
 /obj/machinery/optable,
@@ -1456,7 +1455,6 @@
 /turf/floor/plating,
 /area/ministation/maint/l2central)
 "ec" = (
-/obj/structure/table/wood,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -1465,6 +1463,7 @@
 	pixel_x = 6;
 	pixel_y = 7
 	},
+/obj/structure/table/laminate,
 /turf/floor/tiled,
 /area/ministation/Murphy/meeting)
 "ed" = (
@@ -1687,7 +1686,7 @@
 	dir = 8;
 	pixel_x = 24
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "eN" = (
 /obj/structure/closet/secure_closet/brig,
@@ -1703,7 +1702,7 @@
 /obj/effect/floor_decal/spline/plain/orange{
 	dir = 9
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "eP" = (
 /obj/machinery/door/blast/regular{
@@ -1723,7 +1722,7 @@
 /obj/structure/cable/yellow{
 	icon_state = "1-2"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "eV" = (
 /obj/machinery/light,
@@ -1899,7 +1898,7 @@
 	dir = 1
 	},
 /obj/machinery/disposal,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "fq" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -2352,7 +2351,7 @@
 /area/ministation/medical)
 "gI" = (
 /obj/random/plushie/large,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "gJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -2636,7 +2635,7 @@
 	dir = 4
 	},
 /obj/structure/flora/pottedplant/orientaltree,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "hu" = (
 /obj/abstract/landmark/start{
@@ -2978,9 +2977,9 @@
 /turf/floor/path/running_bond,
 /area/ministation/hall/w2)
 "il" = (
-/obj/structure/table/wood/reinforced,
 /obj/item/slide_projector,
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "in" = (
 /obj/effect/decal/cleanable/dirt/visible,
@@ -3196,12 +3195,12 @@
 /turf/floor/plating,
 /area/ministation/maint/l2underpass)
 "iL" = (
-/obj/structure/table/wood/reinforced,
 /obj/item/trash/snack_bowl,
 /obj/machinery/light/small{
 	dir = 1
 	},
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "iN" = (
 /obj/machinery/firealarm{
@@ -3286,12 +3285,12 @@
 /turf/floor/tiled/stone,
 /area/ministation/hall/e2)
 "iZ" = (
-/obj/structure/table/wood/reinforced,
 /obj/random/snack,
 /obj/machinery/light/small{
 	dir = 1
 	},
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "jb" = (
 /obj/effect/floor_decal/corner/paleblue{
@@ -3660,7 +3659,7 @@
 	pixel_x = 29;
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "jT" = (
 /obj/structure/table,
@@ -3941,7 +3940,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "kG" = (
 /obj/structure/cable{
@@ -4533,7 +4532,7 @@
 "mo" = (
 /obj/structure/table,
 /obj/machinery/microwave,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "mp" = (
 /obj/machinery/network/requests_console{
@@ -4660,7 +4659,7 @@
 	icon_state = "1-2"
 	},
 /obj/random_multi/single_item/spookums,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "mQ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -5088,7 +5087,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 1
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "ob" = (
 /obj/structure/cable{
@@ -5349,8 +5348,8 @@
 /turf/wall/titanium,
 /area/ministation/Murphy/medical)
 "oK" = (
-/obj/structure/table/wood,
 /obj/item/paper_bin,
+/obj/structure/table/laminate,
 /turf/floor/tiled,
 /area/ministation/Murphy/meeting)
 "oN" = (
@@ -5971,7 +5970,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 5
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "qp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -6057,7 +6056,7 @@
 	dir = 1;
 	pixel_y = -23
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/medical)
 "qz" = (
 /obj/structure/chair/armchair/black{
@@ -6544,7 +6543,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "rR" = (
 /obj/machinery/vitals_monitor,
@@ -6872,7 +6871,7 @@
 	icon_state = "2-4"
 	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "sI" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
@@ -6940,7 +6939,7 @@
 	dir = 1
 	},
 /obj/structure/reagent_dispensers/water_cooler,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "sP" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -7941,17 +7940,17 @@
 "vy" = (
 /obj/machinery/vending/boozeomat,
 /obj/machinery/camera/autoname,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "vz" = (
 /obj/structure/table,
 /obj/machinery/chemical_dispenser/bar_coffee/full,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "vA" = (
 /obj/structure/table,
 /obj/machinery/chemical_dispenser/bar_soft/full,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "vB" = (
 /obj/structure/sign/warning/nosmoking_1{
@@ -8164,7 +8163,7 @@
 /obj/structure/disposalpipe/segment/bent{
 	dir = 4
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "wa" = (
 /obj/effect/floor_decal/carpet/red{
@@ -8179,7 +8178,7 @@
 	pixel_y = 10;
 	pixel_x = -24
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "wb" = (
 /obj/machinery/fabricator/protolathe,
@@ -8227,7 +8226,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 6
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "wi" = (
 /obj/structure/cable/yellow{
@@ -8282,10 +8281,10 @@
 	pixel_x = -24;
 	pixel_y = 36
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "wp" = (
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "wq" = (
 /obj/structure/hygiene/sink/kitchen{
@@ -8299,7 +8298,7 @@
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "wr" = (
 /obj/structure/lattice,
@@ -8339,7 +8338,7 @@
 /obj/machinery/camera/network/medbay{
 	dir = 4
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/medical)
 "wx" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -8490,7 +8489,7 @@
 /area/ministation/cafe)
 "wR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "wS" = (
 /obj/machinery/light{
@@ -8504,7 +8503,7 @@
 /obj/machinery/fabricator/micro/bartender{
 	pixel_x = 4
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "wU" = (
 /obj/structure/window/reinforced{
@@ -8523,7 +8522,7 @@
 /turf/floor/tiled/white/monotile,
 /area/ministation/medical)
 "wV" = (
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "wW" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -8540,7 +8539,7 @@
 /obj/machinery/camera/network/medbay{
 	name = "nursery"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "wY" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
@@ -8729,7 +8728,7 @@
 /obj/machinery/chemical_dispenser/bar_alc/full{
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "xu" = (
 /obj/structure/tank_rack,
@@ -8864,11 +8863,11 @@
 /turf/floor/plating,
 /area/ministation/hall/w2)
 "xM" = (
-/obj/structure/table/wood,
 /obj/item/deck/cards,
 /obj/item/dice/d4{
 	pixel_x = 11
 	},
+/obj/structure/table/laminate,
 /turf/floor/tiled,
 /area/ministation/Murphy/meeting)
 "xN" = (
@@ -8938,7 +8937,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 9
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "xW" = (
 /obj/structure/table/marble,
@@ -8985,7 +8984,7 @@
 /obj/structure/railing/mapped{
 	dir = 8
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "yb" = (
 /obj/structure/table,
@@ -9226,7 +9225,7 @@
 	dir = 1
 	},
 /obj/structure/reagent_dispensers/beerkeg,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "yB" = (
 /obj/structure/extinguisher_cabinet{
@@ -9237,7 +9236,7 @@
 	dir = 4
 	},
 /obj/effect/floor_decal/industrial/hatch/red,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "yC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -9372,7 +9371,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "yS" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -9489,7 +9488,7 @@
 	},
 /obj/structure/disposalpipe/segment,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/kitchen)
 "zi" = (
 /obj/structure/chair/office/light{
@@ -9588,8 +9587,8 @@
 /turf/floor/fake_grass,
 /area/ministation/hall/e2)
 "zw" = (
-/obj/structure/table/wood,
 /obj/item/flashlight/lamp,
+/obj/structure/table/laminate,
 /turf/floor/tiled/dark,
 /area/ministation/Murphy/common)
 "zy" = (
@@ -10004,7 +10003,7 @@
 /obj/effect/floor_decal/carpet/red/corners{
 	dir = 5
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "AD" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -10130,6 +10129,19 @@
 /obj/effect/wallframe_spawn/no_grille,
 /turf/floor/tiled,
 /area/ministation/hall/e2)
+"AV" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/holomap,
+/turf/floor/path/running_bond,
+/area/ministation/hall/e2)
 "AW" = (
 /obj/structure/sign/warning/radioactive,
 /turf/wall/titanium,
@@ -10168,7 +10180,7 @@
 	pixel_y = 6;
 	pixel_x = -3
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Bd" = (
 /obj/machinery/door/airlock/hatch/maintenance{
@@ -10401,7 +10413,7 @@
 /obj/structure/cable{
 	icon_state = "1-4"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "BQ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -10504,7 +10516,7 @@
 /area/ministation/Murphy/common)
 "Cg" = (
 /obj/effect/floor_decal/carpet/red,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "Ci" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -10723,7 +10735,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 4
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "CN" = (
 /obj/structure/cable/yellow{
@@ -11036,7 +11048,7 @@
 /area/ministation/hop)
 "Dt" = (
 /obj/random/plushie,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Du" = (
 /obj/machinery/atmospherics/pipe/simple/visible/cyan,
@@ -11227,9 +11239,9 @@
 /turf/floor/reinforced/airless,
 /area/ministation/Murphy/smresearch)
 "DS" = (
-/obj/structure/table/wood,
 /obj/item/toy/plushie/corgi,
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "DT" = (
 /obj/machinery/vending/coffee{
@@ -11238,7 +11250,7 @@
 /obj/effect/floor_decal/carpet/red/corners{
 	dir = 10
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "DW" = (
 /obj/machinery/light{
@@ -11350,7 +11362,7 @@
 /obj/effect/floor_decal/carpet/red{
 	dir = 4
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "Es" = (
 /obj/machinery/light{
@@ -11444,7 +11456,7 @@
 /obj/item/clothing/suit/jacket/redcoat/yinglet/officer,
 /obj/item/clothing/suit/jacket/winter/yinglet/cmo,
 /obj/structure/closet/secure_closet/cmo,
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/medical)
 "EJ" = (
 /obj/machinery/computer/modular/preset/aislot/research,
@@ -11520,7 +11532,7 @@
 /obj/structure/cable{
 	icon_state = "0-8"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "EU" = (
 /obj/machinery/atmospherics/pipe/simple/visible/cyan,
@@ -11747,7 +11759,7 @@
 /obj/effect/floor_decal/spline/plain/orange{
 	dir = 1
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "FF" = (
 /obj/structure/table,
@@ -11844,7 +11856,6 @@
 /turf/floor/plating,
 /area/ministation/maint/l2centrals)
 "FR" = (
-/obj/structure/table/wood,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
@@ -11862,6 +11873,7 @@
 	pixel_x = 5;
 	pixel_y = 8
 	},
+/obj/structure/table/laminate,
 /turf/floor/tiled,
 /area/ministation/Murphy/meeting)
 "FS" = (
@@ -12351,7 +12363,7 @@
 	dir = 1
 	},
 /obj/structure/filing_cabinet/tall,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "Hu" = (
 /obj/machinery/door/airlock/glass/research{
@@ -12383,8 +12395,8 @@
 /turf/floor/tiled/dark,
 /area/ministation/perma)
 "Hx" = (
-/obj/structure/table/wood,
 /obj/machinery/reagent_temperature/cooler,
+/obj/structure/table/laminate,
 /turf/floor/lino,
 /area/ministation/kitchen)
 "Hy" = (
@@ -12475,7 +12487,7 @@
 	},
 /obj/item/clothing/head/beret/corp/sec,
 /obj/item/clothing/gloves/forensic,
-/turf/floor/wood,
+/turf/floor/laminate,
 /area/ministation/detective)
 "HG" = (
 /obj/structure/table,
@@ -12490,7 +12502,6 @@
 /turf/floor/tiled/white/monotile,
 /area/ministation/medical)
 "HI" = (
-/obj/structure/table/wood/reinforced,
 /obj/item/book/fluff,
 /obj/machinery/apc{
 	dir = 1;
@@ -12501,7 +12512,8 @@
 /obj/structure/cable/yellow{
 	icon_state = "0-2"
 	},
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "HJ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
@@ -12596,7 +12608,7 @@
 /obj/item/radio/intercom{
 	pixel_y = 20
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "HY" = (
 /obj/structure/yinglet_nest{
@@ -12609,8 +12621,8 @@
 /turf/floor/carpet/red,
 /area/ministation/medical/nursery)
 "Ia" = (
-/obj/structure/table/wood/mahogany,
 /obj/machinery/faxmachine/mapped,
+/obj/structure/table/laminate/mahogany,
 /turf/floor/carpet/red,
 /area/ministation/securityoffice)
 "Ib" = (
@@ -12944,7 +12956,7 @@
 	pixel_x = 24;
 	pixel_y = -10
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "IZ" = (
 /obj/machinery/atmospherics/unary/vent_pump/on{
@@ -12960,7 +12972,7 @@
 	dir = 4
 	},
 /obj/structure/chair/armchair/black,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "Jc" = (
 /obj/structure/closet/secure_closet/personal/patient,
@@ -13000,8 +13012,8 @@
 /turf/floor/grass,
 /area/ministation/hydro)
 "Jj" = (
-/obj/structure/table/wood,
 /obj/machinery/cooker/candy,
+/obj/structure/table/laminate,
 /turf/floor/lino,
 /area/ministation/kitchen)
 "Jk" = (
@@ -13063,11 +13075,11 @@
 /turf/floor/tiled/dark,
 /area/ministation/armory)
 "Jo" = (
-/obj/structure/table/wood,
 /obj/item/pen,
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
+/obj/structure/table/laminate,
 /turf/floor/carpet/red,
 /area/ministation/detective)
 "Jp" = (
@@ -13126,6 +13138,16 @@
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
 /turf/floor/fake_grass,
 /area/ministation/hall/e2)
+"JE" = (
+/obj/machinery/atmospherics/pipe/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/holomap,
+/turf/floor/fake_grass,
+/area/ministation/hall/e2)
 "JF" = (
 /obj/machinery/light/small/emergency{
 	dir = 4
@@ -13175,7 +13197,7 @@
 	dir = 4;
 	level = 2
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "JL" = (
 /obj/structure/cable/yellow{
@@ -13209,7 +13231,7 @@
 /obj/effect/floor_decal/spline/plain/orange{
 	dir = 1
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "JV" = (
 /obj/machinery/door/window/brigdoor/southleft{
@@ -13468,7 +13490,7 @@
 	dir = 4;
 	pixel_x = 24
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "KH" = (
 /obj/structure/table,
@@ -13616,7 +13638,7 @@
 /obj/structure/chair/armchair/black{
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "Ld" = (
 /turf/floor/carpet/red,
@@ -13739,7 +13761,7 @@
 /area/ministation/Murphy/common)
 "LA" = (
 /obj/effect/floor_decal/spline/plain,
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "LC" = (
 /obj/structure/railing/mapped{
@@ -13755,7 +13777,6 @@
 /turf/floor/tiled/white/monotile,
 /area/ministation/medical)
 "LD" = (
-/obj/structure/table/wood,
 /obj/machinery/atmospherics/unary/vent_pump/on{
 	dir = 4;
 	level = 2
@@ -13767,7 +13788,8 @@
 /obj/item/toy/prize/gygax{
 	pixel_y = 16
 	},
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "LE" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
@@ -13840,7 +13862,7 @@
 /obj/structure/railing/mapped{
 	dir = 8
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "LM" = (
 /obj/structure/table/laminate,
@@ -14109,7 +14131,7 @@
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/medical)
 "Mv" = (
 /obj/machinery/apc{
@@ -14361,7 +14383,7 @@
 /area/ministation/security)
 "MZ" = (
 /obj/effect/floor_decal/spline/plain/orange,
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "Nb" = (
 /obj/structure/chair/comfy/brown{
@@ -14396,7 +14418,7 @@
 	dir = 4
 	},
 /obj/machinery/photocopier,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "Nf" = (
 /obj/structure/sign/double/barsign{
@@ -14421,7 +14443,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
 	dir = 6
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/cafe)
 "Nj" = (
 /obj/structure/table/reinforced,
@@ -14709,7 +14731,7 @@
 	pixel_y = 7
 	},
 /obj/item/chems/drinks/juicebox/grape,
-/turf/floor/carpet/blue2,
+/turf/floor/carpet/blue3,
 /area/ministation/Murphy/ai)
 "Ob" = (
 /obj/machinery/light/small/emergency{
@@ -14777,7 +14799,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Oo" = (
 /obj/structure/apiary/mapped,
@@ -15397,7 +15419,7 @@
 /obj/effect/floor_decal/spline/plain/orange{
 	dir = 10
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "Qa" = (
 /obj/structure/bed,
@@ -15509,7 +15531,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Qp" = (
 /obj/machinery/atmospherics/pipe/simple/hidden{
@@ -15711,7 +15733,7 @@
 /obj/structure/chair/armchair/black{
 	dir = 4
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "QR" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -15759,7 +15781,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 9
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "Rd" = (
 /obj/item/stool/padded,
@@ -15967,7 +15989,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 8
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "RP" = (
 /obj/machinery/light{
@@ -16235,13 +16257,13 @@
 /turf/floor/plating,
 /area/ministation/Arrival)
 "SL" = (
-/obj/structure/table/wood,
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
 /obj/item/board{
 	pixel_y = 4
 	},
+/obj/structure/table/laminate,
 /turf/floor/tiled,
 /area/ministation/Murphy/meeting)
 "SM" = (
@@ -16311,10 +16333,10 @@
 /turf/floor/tiled/dark,
 /area/ministation/armory)
 "Tc" = (
-/obj/structure/table/wood,
 /obj/item/toy/balloon/nanotrasen,
 /obj/item/toy/plushie/fox/orange,
-/turf/floor/wood/walnut,
+/obj/structure/table/laminate,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Td" = (
 /obj/machinery/alarm{
@@ -16354,7 +16376,7 @@
 /area/ministation/Murphy/smresearch)
 "Ti" = (
 /obj/machinery/vending/cigarette,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "Tj" = (
 /obj/structure/cable{
@@ -16479,7 +16501,7 @@
 /obj/machinery/atmospherics/unary/vent_scrubber/on{
 	dir = 8
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "TA" = (
 /obj/machinery/cryopod{
@@ -16557,7 +16579,7 @@
 /area/ministation/perma)
 "TK" = (
 /obj/random/plush/fox,
-/turf/floor/carpet/blue2,
+/turf/floor/carpet/blue3,
 /area/ministation/Murphy/ai)
 "TL" = (
 /obj/machinery/vending/hydroseeds,
@@ -16763,7 +16785,7 @@
 /obj/machinery/camera/network/security{
 	dir = 4
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ministation/securityoffice)
 "Un" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -17098,7 +17120,7 @@
 	dir = 4
 	},
 /obj/item/ball/basketball,
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "Vn" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -17270,7 +17292,7 @@
 	dir = 2
 	},
 /obj/effect/floor_decal/spline/plain/orange,
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "VJ" = (
 /obj/effect/floor_decal/corner/white/mono,
@@ -17459,7 +17481,7 @@
 /obj/machinery/light/small{
 	dir = 4
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "Wh" = (
 /obj/machinery/design_database,
@@ -17612,7 +17634,7 @@
 	pixel_y = 6;
 	pixel_x = -3
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "WB" = (
 /obj/machinery/light,
@@ -17642,7 +17664,7 @@
 /obj/effect/floor_decal/carpet/red/corners{
 	dir = 9
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "WE" = (
 /obj/structure/chair/comfy/brown{
@@ -17708,7 +17730,7 @@
 	pixel_x = 24;
 	req_access = newlist()
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/Murphy/living)
 "WS" = (
 /obj/structure/lattice,
@@ -18141,12 +18163,12 @@
 /turf/floor/plating,
 /area/ministation/security)
 "XZ" = (
-/obj/structure/table/wood,
 /obj/item/dice/d100,
 /obj/item/dice/d12{
 	pixel_x = -9;
 	pixel_y = -9
 	},
+/obj/structure/table/laminate,
 /turf/floor/tiled,
 /area/ministation/Murphy/meeting)
 "Yb" = (
@@ -18236,7 +18258,7 @@
 /obj/effect/floor_decal/spline/plain{
 	dir = 10
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "Yq" = (
 /obj/effect/floor_decal/corner/paleblue{
@@ -18269,7 +18291,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 6
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Yv" = (
 /obj/structure/cable{
@@ -18352,7 +18374,7 @@
 /area/ministation/Murphy/common)
 "YH" = (
 /obj/item/toy/balloon/nanotrasen,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "YI" = (
 /turf/floor/tiled/dark,
@@ -18373,6 +18395,10 @@
 /obj/machinery/network/relay,
 /turf/floor,
 /area/ministation/Murphy/common)
+"YP" = (
+/obj/machinery/holomap,
+/turf/floor/fake_grass,
+/area/ministation/hall/w2)
 "YQ" = (
 /obj/machinery/alarm{
 	dir = 8;
@@ -18445,7 +18471,7 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ministation/medical/nursery)
 "Zb" = (
 /obj/effect/wallframe_spawn/reinforced,
@@ -18784,7 +18810,7 @@
 /obj/structure/holohoop{
 	dir = 4
 	},
-/turf/floor/wood/yew,
+/turf/floor/laminate/yew,
 /area/ministation/perma)
 "ZV" = (
 /obj/machinery/door/firedoor,
@@ -43894,7 +43920,7 @@ kZ
 kZ
 kZ
 kZ
-ze
+YP
 ze
 ze
 LU
@@ -52371,7 +52397,7 @@ BL
 BL
 BL
 mH
-RB
+AV
 ty
 ty
 ty
@@ -57768,7 +57794,7 @@ Ym
 Ym
 XE
 JZ
-lw
+JE
 Hf
 Cm
 Hf
