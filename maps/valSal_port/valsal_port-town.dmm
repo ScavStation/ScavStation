@@ -1217,7 +1217,7 @@
 /area/valSal_port/town/general_store)
 "sE" = (
 /obj/structure/table/wood/ebony,
-/obj/item/kitchen/rollingpin,
+/obj/item/rollingpin,
 /obj/item/knife/kitchen/cleaver,
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
@@ -1526,7 +1526,7 @@
 /obj/item/chems/cooking_vessel/pot/iron,
 /obj/item/chems/cooking_vessel/skillet/iron,
 /obj/item/knife/kitchen/cleaver,
-/obj/item/kitchen/rollingpin,
+/obj/item/rollingpin,
 /obj/item/chems/glass/mortar{
 	pixel_x = 4;
 	pixel_y = 4

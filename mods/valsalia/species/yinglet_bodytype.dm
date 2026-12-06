@@ -138,14 +138,19 @@
 	)
 	. = ..()
 
-// TODO rewrite for tail sprite accessories
+// Yinglet tails don't use the tail sprite accessory system; they draw from their own icon,
+// with a hair-coloured fur overlay ("[tail state]_[tail_hair]") chosen by bodytype.
 /obj/item/organ/external/tail/yinglet
-/*
-	tail_state = "tail_yinglet"
 	tail_blend = ICON_MULTIPLY
-	tail_hair = "female"
-	tail_hair_blend = ICON_MULTIPLY
 	tail_icon = 'mods/valsalia/icons/species/yinglet/tail.dmi'
+	// Which fur overlay to draw: "female", "male" or "hairymale".
+	var/tail_hair = "female"
+	// Blend mode for colouring the fur overlay with hair colour.
+	var/tail_hair_blend = ICON_MULTIPLY
+
+/obj/item/organ/external/tail/yinglet/get_tail_state()
+	var/decl/sprite_accessory/tail/tail_data = get_accessory_data()
+	return tail_data?.draw_accessory ? tail_data.icon_state : "tail_yinglet"
 
 /obj/item/organ/external/tail/yinglet/sync_colour_to_human(var/mob/living/human/human)
 	. = ..()
@@ -157,7 +162,7 @@
 	else
 		tail_hair = "hairymale"
 
-/obj/item/organ/external/tail/get_grooming_results(obj/item/grooming/tool)
+/obj/item/organ/external/tail/yinglet/get_grooming_results(obj/item/grooming/tool)
 	if(tool?.grooming_flags & (GROOMABLE_COMB|GROOMABLE_BRUSH))
 		if(tail_hair == "female")
 			return list(
@@ -170,7 +175,29 @@
 				"descriptor" = "tail's ridge fur"
 			)
 	return ..()
-*/
+
+// Layer the hair-coloured fur overlay onto the blended yinglet tail icon.
+/mob/living/get_tail_icon_for_organ(obj/item/organ/external/tail/tail_organ, tail_state)
+	. = ..()
+	var/obj/item/organ/external/tail/yinglet/ying_tail = tail_organ
+	if(!. || !istype(ying_tail) || !ying_tail.tail_hair || (ying_tail.limb_flags & ORGAN_FLAG_SKELETAL))
+		return
+	var/tail_icon  = ying_tail.get_tail_icon()
+	var/hair_state = "[tail_state]_[ying_tail.tail_hair]"
+	if(!check_state_in_icon(hair_state, tail_icon))
+		return
+	var/hair_colour = GET_HAIR_COLOR(src)
+	var/list/tail_colors = ying_tail.get_tail_metadata()
+	var/icon_key = "[tail_state][tail_icon][ying_tail.get_tail_blend()][LAZYACCESS(tail_colors, SAM_COLOR)]_yinghair_[hair_state][ying_tail.tail_hair_blend][hair_colour]"
+	var/icon/haired_tail = global.tail_icon_cache[icon_key]
+	if(!haired_tail)
+		haired_tail = icon(.)
+		var/icon/hair_icon = icon(tail_icon, hair_state)
+		if(hair_colour && !isnull(ying_tail.tail_hair_blend))
+			hair_icon.Blend(hair_colour, ying_tail.tail_hair_blend)
+		haired_tail.Blend(hair_icon, ICON_OVERLAY)
+		global.tail_icon_cache[icon_key] = haired_tail
+	return haired_tail
 
 /obj/item/organ/external/tail/yinglet/robot
 	tail_icon = 'mods/valsalia/icons/species/yinglet/tail_robot.dmi'
