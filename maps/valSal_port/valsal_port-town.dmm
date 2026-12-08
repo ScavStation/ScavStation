@@ -238,7 +238,7 @@
 /area/valSal_port/outside/inner_town)
 "eK" = (
 /obj/effect/decal/cleanable/ash,
-/turf/floor/wood/rough,
+/turf/floor/dirt,
 /area/valSal_port/town/shrine)
 "eT" = (
 /turf/floor/dirt,
@@ -411,6 +411,7 @@
 /area/valSal_port/town/dogden)
 "gT" = (
 /obj/structure/reagent_dispensers/barrel/ebony/wine,
+/obj/structure/divider/extended/wood/ebony,
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
 "ha" = (
@@ -435,7 +436,7 @@
 /turf/floor/carpet/orange,
 /area/valSal_port/town/trapper)
 "hs" = (
-/turf/unsimulated/floor/bcarpet,
+/turf/floor/carpet/blue2,
 /area/valSal_port/town/shrine)
 "hy" = (
 /obj/structure/flora/tree/hardwood/walnut,
@@ -625,7 +626,7 @@
 /turf/floor/grass,
 /area/valSal_port/outside/eastside)
 "kA" = (
-/turf/wall/brick/marble,
+/turf/wall/wattle/daubed/plastered,
 /area/valSal_port/town/shrine)
 "kG" = (
 /obj/effect/decal/cleanable/dirt/visible,
@@ -689,7 +690,10 @@
 /area/valSal_port/town/general_store)
 "lW" = (
 /obj/structure/wall_sconce/lantern,
-/obj/structure/banner_frame/sign/tavern,
+/obj/structure/banner_frame/sign/tavern{
+	name = "Little Teeth on the River";
+	desc = "A signpost indicating that this building is a tavern."
+	},
 /turf/floor/grass/wild,
 /area/valSal_port/outside/outer_town)
 "lX" = (
@@ -717,7 +721,10 @@
 /area/valSal_port/outside/eastside)
 "mi" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/curtain/bed,
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/maple;
+	dir = 8
+	},
 /turf/floor/wood/yew,
 /area/valSal_port/town/slaughterhouse)
 "mj" = (
@@ -754,6 +761,9 @@
 "mO" = (
 /obj/effect/floor_decal/spline/fancy/wood/corner/walnut{
 	dir = 4
+	},
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/yew
 	},
 /turf/floor/carpet/rustic,
 /area/valSal_port/town/house)
@@ -796,7 +806,6 @@
 /turf/floor/dirt,
 /area/valSal_port/town/den)
 "nv" = (
-/obj/structure/closet/cabinet/wooden/ebony,
 /obj/item/rock/flint/striker,
 /obj/item/chems/glass/waterskin/crafted/wine,
 /obj/item/chems/condiment/flour,
@@ -821,10 +830,12 @@
 /obj/item/seeds/lavenderseed,
 /obj/item/seeds/lavenderseed,
 /obj/effect/decal/cleanable/filth,
+/obj/structure/closet/cabinet/wooden/ebony,
 /turf/floor/path/herringbone,
 /area/valSal_port/town/farmhouse)
 "nF" = (
 /obj/structure/reagent_dispensers/barrel/ebony/water,
+/obj/structure/divider/extended/wood/ebony,
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
 "nH" = (
@@ -870,7 +881,10 @@
 	dir = 1;
 	pixel_y = 22
 	},
-/obj/structure/banner_frame/sign/store,
+/obj/structure/banner_frame/sign/store{
+	name = "Swampland Meats";
+	desc = "A signpost indicating this building is a butchery."
+	},
 /turf/floor/grass/wild,
 /area/valSal_port/outside/inner_town)
 "oe" = (
@@ -883,7 +897,10 @@
 /obj/structure/wall_sconce/lantern{
 	dir = 4
 	},
-/obj/structure/banner_frame/sign/store,
+/obj/structure/banner_frame/sign/store{
+	name = "Catoburg General Merchandise";
+	desc = "A signpost indicating this building is a general store."
+	},
 /turf/floor/path/granite,
 /area/valSal_port/outside/inner_town)
 "oi" = (
@@ -907,7 +924,10 @@
 /turf/floor/grass/wild,
 /area/valSal_port/outside/outer_town)
 "oo" = (
-/obj/structure/curtain/bed,
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/maple;
+	dir = 8
+	},
 /turf/floor/wood/yew,
 /area/valSal_port/town/slaughterhouse)
 "or" = (
@@ -916,8 +936,12 @@
 /turf/floor/path/herringbone,
 /area/valSal_port/town/farmhouse)
 "os" = (
-/turf/unsimulated/floor/carpet,
-/area/valSal_port/town/mansion)
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/yew
+	},
+/turf/floor/carpet/rustic,
+/area/valSal_port/town/house)
 "oz" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
@@ -994,6 +1018,12 @@
 /obj/structure/flora/tree/hardwood/mahogany,
 /turf/floor/grass,
 /area/valSal_port/outside/eastside)
+"px" = (
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/yew
+	},
+/turf/floor/carpet/rustic,
+/area/valSal_port/town/house)
 "pA" = (
 /turf/floor/dirt,
 /area/valSal_port/outside/inner_town)
@@ -1377,7 +1407,7 @@
 /area/valSal_port/town/house)
 "uu" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/unsimulated/floor/bcarpet,
+/turf/floor/carpet/blue2,
 /area/valSal_port/town/shrine)
 "ux" = (
 /obj/structure/flora/bush/fernybush,
@@ -1456,7 +1486,7 @@
 /obj/item/plate/tray/metal/silver{
 	pixel_y = 6
 	},
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "vN" = (
 /obj/structure/flora/bush/fernybush,
@@ -1523,7 +1553,7 @@
 "wO" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/filth,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "wT" = (
 /obj/structure/flora/tree/hardwood/ebony,
@@ -1554,17 +1584,10 @@
 /obj/item/food/butchery/meat/insect,
 /obj/item/food/butchery/meat/insect,
 /obj/item/food/butchery/meat/insect,
-/obj/item/chems/glass/handmade/bowl/wood,
-/obj/item/chems/glass/handmade/bowl/wood,
-/obj/item/chems/cooking_vessel/pot/iron,
 /obj/item/chems/cooking_vessel/skillet/iron,
-/obj/item/knife/kitchen/cleaver,
 /obj/item/rollingpin,
-/obj/item/chems/glass/mortar{
-	pixel_x = 4;
-	pixel_y = 4
-	},
-/obj/item/rock/flint,
+/obj/item/knife/kitchen/cleaver,
+/obj/item/chems/cooking_vessel/pot/iron,
 /turf/floor/wood,
 /area/valSal_port/town/general_store)
 "xo" = (
@@ -1572,7 +1595,10 @@
 	dir = 1;
 	pixel_y = 22
 	},
-/obj/structure/banner_frame/sign/store,
+/obj/structure/banner_frame/sign/store{
+	name = "Southland Quality Clothing";
+	desc = "A signpost indicating this building is a clothier."
+	},
 /turf/floor/barren,
 /area/valSal_port/outside/outer_town)
 "xq" = (
@@ -1658,7 +1684,9 @@
 /area/valSal_port/town/general_store)
 "yI" = (
 /obj/structure/table/wood,
-/obj/structure/flora/pottedplant/deskferntrim,
+/obj/structure/flora/pottedplant/largebush{
+	pixel_y = 9
+	},
 /turf/floor/wood,
 /area/valSal_port/town/trapper)
 "yK" = (
@@ -1720,9 +1748,17 @@
 /turf/floor/grass/wild,
 /area/valSal_port/outside/southside)
 "zK" = (
-/obj/effect/decal/cleanable/dirt/visible,
-/turf/unsimulated/floor/carpet,
-/area/valSal_port/town/mansion)
+/obj/structure/wall_sconce/lantern{
+	dir = 4
+	},
+/obj/effect/floor_decal/spline/fancy/wood/walnut{
+	dir = 4
+	},
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/yew
+	},
+/turf/floor/wood,
+/area/valSal_port/town/house)
 "zL" = (
 /turf/floor/grass/wild,
 /area/valSal_port/outside/camp)
@@ -1828,7 +1864,7 @@
 /turf/floor/wood,
 /area/valSal_port/town/general_store)
 "BH" = (
-/turf/wall/brick/marble/shutter/open,
+/turf/wall/wattle/daubed/plastered/framed/maple/shutter/open,
 /area/valSal_port/town/shrine)
 "BL" = (
 /obj/structure/flora/bush/fernybush,
@@ -1887,6 +1923,15 @@
 /obj/item/seeds/glowberryseed,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/outer_town)
+"Cj" = (
+/obj/item/chems/glass/handmade/bowl/wood,
+/obj/item/chems/glass/handmade/bowl/wood,
+/obj/item/chems/glass/handmade/bowl/wood,
+/obj/item/chems/glass/handmade/bowl/wood,
+/obj/item/chems/glass/handmade/bowl/wood,
+/obj/item/chems/glass/handmade/bowl/wood,
+/turf/wall/log/walnut,
+/area/valSal_port/town/general_store)
 "Cl" = (
 /turf/unsimulated/dark_filler,
 /area/valSal_port/outside/westside)
@@ -1901,7 +1946,7 @@
 "Cq" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "Cr" = (
 /obj/effect/departure_signpost/south,
@@ -2098,7 +2143,7 @@
 /turf/floor/path/herringbone/granite,
 /area/valSal_port/town/general_store)
 "Fi" = (
-/turf/floor/wood/rough,
+/turf/floor/dirt,
 /area/valSal_port/town/shrine)
 "Fj" = (
 /turf/floor/dirt,
@@ -2155,7 +2200,7 @@
 	pixel_y = 6
 	},
 /obj/item/utensil/knife,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "Gx" = (
 /obj/effect/decal/cleanable/ash,
@@ -2230,12 +2275,10 @@
 /turf/floor/mud/water/deep,
 /area/valSal_port/outside/river)
 "HF" = (
-/obj/effect/floor_decal/spline/fancy/wood/walnut{
-	dir = 4
-	},
-/obj/structure/curtain/bar,
-/turf/floor/wood,
-/area/valSal_port/town/house)
+/obj/effect/decal/cleanable/dirt/visible,
+/obj/structure/divider/extended/wood/ebony,
+/turf/floor/wood/mahogany,
+/area/valSal_port/town/mansion)
 "HG" = (
 /obj/structure/flora/bush/genericbush,
 /obj/structure/flora/bush/stalkybush,
@@ -2251,7 +2294,7 @@
 /obj/item/plate,
 /obj/item/utensil/fork,
 /obj/item/chems/glass/handmade/cup/wood,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "If" = (
 /obj/structure/flora/tree/hardwood/walnut,
@@ -2578,13 +2621,13 @@
 /turf/floor/grass/wild,
 /area/valSal_port/outside/eastside)
 "MY" = (
-/obj/structure/closet/cabinet/wooden/ebony,
 /obj/item/chems/glass/retort/copper,
 /obj/item/chems/glass/handmade/jar,
 /obj/item/chems/glass/handmade/jar,
 /obj/item/chems/glass/handmade/jar,
 /obj/item/chems/glass/handmade/jar,
 /obj/effect/decal/cleanable/dirt,
+/obj/structure/closet/cabinet/wooden/ebony,
 /turf/floor/path/herringbone,
 /area/valSal_port/town/farmhouse)
 "Na" = (
@@ -2744,7 +2787,6 @@
 /obj/effect/floor_decal/spline/fancy/wood/walnut{
 	dir = 8
 	},
-/obj/structure/curtain/bar,
 /turf/floor/wood,
 /area/valSal_port/town/house)
 "PE" = (
@@ -2768,6 +2810,13 @@
 	},
 /turf/floor/grass/wild,
 /area/valSal_port/outside/eastside)
+"Qh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/wall_cabinet/walnut{
+	pixel_y = 25
+	},
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
 "Qi" = (
 /obj/abstract/landmark/wildlife_spawn/valSal_port/fish,
 /turf/floor/mud/water/deep,
@@ -2804,7 +2853,7 @@
 /obj/structure/table/wood/reinforced/ebony,
 /obj/item/utensil/fork,
 /obj/item/chems/glass/handmade/cup/wood,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "Qz" = (
 /obj/structure/table/wood/ebony,
@@ -2828,7 +2877,7 @@
 	pixel_y = 6
 	},
 /obj/item/chems/glass/handmade/cup/wood,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
 "QQ" = (
 /obj/structure/table/wood,
@@ -2877,7 +2926,10 @@
 /turf/floor/grass/wild,
 /area/valSal_port/outside/southside)
 "Ru" = (
-/obj/structure/curtain/bed,
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany;
+	dir = 4
+	},
 /turf/floor/wood,
 /area/valSal_port/town/trapper)
 "RG" = (
@@ -2915,6 +2967,10 @@
 "Sl" = (
 /turf/floor/path/granite,
 /area/valSal_port/outside/inner_town)
+"Sp" = (
+/obj/structure/divider/extended/wood/ebony,
+/turf/floor/wood/mahogany,
+/area/valSal_port/town/mansion)
 "St" = (
 /obj/structure/railing/mapped/wooden/walnut{
 	dir = 4
@@ -3115,7 +3171,10 @@
 	dir = 1;
 	pixel_y = 22
 	},
-/obj/structure/banner_frame/sign/store,
+/obj/structure/banner_frame/sign/store{
+	name = "Doctor Byrd's Remedies";
+	desc = "A signpost indicating this building is an apothecary."
+	},
 /turf/floor/grass/wild,
 /area/valSal_port/outside/outer_town)
 "VI" = (
@@ -3142,7 +3201,6 @@
 /turf/floor/path/herringbone,
 /area/valSal_port/town/farmhouse)
 "VL" = (
-/obj/structure/curtain/bar,
 /turf/floor/wood,
 /area/valSal_port/town/house)
 "VO" = (
@@ -3287,7 +3345,7 @@
 /area/valSal_port/town/slaughterhouse)
 "Xt" = (
 /obj/effect/decal/cleanable/ash,
-/turf/unsimulated/floor/bcarpet,
+/turf/floor/carpet/blue2,
 /area/valSal_port/town/shrine)
 "Xw" = (
 /turf/floor/carpet/red,
@@ -8830,7 +8888,7 @@ UW
 jp
 Yh
 VL
-GM
+px
 hY
 ba
 oz
@@ -8946,7 +9004,7 @@ UW
 jp
 zc
 VL
-hY
+os
 GM
 wV
 oz
@@ -9061,8 +9119,8 @@ UW
 UW
 jp
 jQ
-HF
-oi
+Hj
+zK
 Hj
 Hj
 oi
@@ -9083,8 +9141,8 @@ Ff
 Ff
 Gd
 IG
-oR
-cK
+Cj
+Qh
 FM
 Rf
 rt
@@ -13364,7 +13422,7 @@ sh
 VF
 tr
 yN
-os
+SW
 yN
 Jq
 VF
@@ -14057,10 +14115,10 @@ VF
 Vw
 yN
 Uq
-Yz
+HF
 yN
 Yz
-zK
+As
 Yz
 yN
 ss
@@ -14173,10 +14231,10 @@ VF
 WU
 yN
 uF
-yN
+Sp
 yN
 uF
-os
+SW
 uF
 yN
 VF

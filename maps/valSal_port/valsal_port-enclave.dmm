@@ -165,7 +165,7 @@
 /turf/floor/path/basalt,
 /area/valSal_port/outside/enclave)
 "dk" = (
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "dn" = (
 /obj/structure/flora/bush/fullgrass,
@@ -189,7 +189,7 @@
 /area/valSal_port/outside/outdoors_enclave)
 "dT" = (
 /obj/item/tool/hammer/sledge,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/mining)
 "eo" = (
 /turf/wall/brick/basalt/shutter,
@@ -383,7 +383,7 @@
 /obj/structure/dogbed,
 /obj/structure/wall_sconce/torch,
 /obj/abstract/landmark/start/valSal_port/daughter,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "ht" = (
 /obj/structure/flora/plant/random_mushroom,
@@ -407,7 +407,7 @@
 /obj/structure/wall_sconce/lantern{
 	dir = 4
 	},
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/mining)
 "hJ" = (
 /obj/structure/flora/bush/fullgrass,
@@ -458,6 +458,23 @@
 "iN" = (
 /turf/wall/natural/basalt/valSal_port,
 /area/valSal_port/outside/outdoors_cliff)
+"iQ" = (
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany;
+	dir = 8
+	},
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/commonhouse)
+"iR" = (
+/obj/structure/wall_sconce/torch{
+	dir = 4;
+	pixel_x = 16
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/storehouse)
 "iT" = (
 /obj/structure/flora/bush/ywflowers,
 /turf/floor/grass,
@@ -468,7 +485,7 @@
 	dir = 4
 	},
 /obj/abstract/landmark/start/valSal_port/daughter,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "jj" = (
 /obj/structure/closet/crate/chest/ebony,
@@ -533,7 +550,7 @@
 /area/valSal_port/enclave/medicinehut)
 "kt" = (
 /obj/structure/working/spinning_wheel/twisting_bench/ebony,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/mining)
 "kK" = (
 /obj/structure/flora/bush/genericbush,
@@ -590,10 +607,11 @@
 /turf/floor/grass,
 /area/valSal_port/outside/outdoors_enclave)
 "lL" = (
-/obj/structure/curtain/bar,
-/obj/structure/door/walnut,
-/turf/floor/wood/mahogany,
-/area/valSal_port/enclave/dininghut)
+/obj/structure/divider/extended/wood/ebony{
+	dir = 4
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/storehouse)
 "lO" = (
 /obj/structure/flora/seaweed/glow,
 /turf/floor/mud/water/deep,
@@ -628,7 +646,9 @@
 /area/valSal_port/enclave/huntershut)
 "mP" = (
 /obj/structure/curtain/bar,
-/obj/structure/door/oak,
+/obj/structure/divider/extended/wood{
+	dir = 8
+	},
 /turf/floor/wood/rough/mahogany,
 /area/valSal_port/enclave/huntershut)
 "mT" = (
@@ -663,7 +683,7 @@
 /area/valSal_port/outside/outdoors_enclave)
 "nc" = (
 /obj/structure/curtain/bar,
-/obj/structure/door/oak,
+/obj/structure/divider/extended/wood,
 /turf/floor/wood/mahogany,
 /area/valSal_port/enclave/huntershut)
 "nh" = (
@@ -798,6 +818,13 @@
 /obj/structure/flora/bush/fullgrass,
 /turf/floor/grass,
 /area/valSal_port/outside/outdoors_south)
+"qh" = (
+/obj/structure/wall_sconce/torch{
+	dir = 8;
+	pixel_x = -16
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/storehouse)
 "qr" = (
 /turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/foyer)
@@ -973,6 +1000,12 @@
 "tB" = (
 /turf/floor/grass,
 /area/valSal_port/outside/enclave/river)
+"tV" = (
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/yew
+	},
+/turf/floor/wood/rough/mahogany,
+/area/valSal_port/enclave/medicinehut)
 "ua" = (
 /obj/item/rock,
 /turf/floor/mud,
@@ -1023,6 +1056,13 @@
 	},
 /turf/floor/barren,
 /area/valSal_port/outside/enclave)
+"uG" = (
+/obj/structure/curtain/bar,
+/obj/structure/divider/extended/wood{
+	dir = 4
+	},
+/turf/floor/wood/rough/mahogany,
+/area/valSal_port/enclave/huntershut)
 "uH" = (
 /turf/floor/carpet/rustic,
 /area/valSal_port/enclave/foyer)
@@ -1032,7 +1072,7 @@
 /area/valSal_port/outside/enclave)
 "uJ" = (
 /obj/structure/working/loom,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "uW" = (
 /obj/structure/fence/stick{
@@ -1058,7 +1098,9 @@
 /turf/floor/grass,
 /area/valSal_port/outside/enclave)
 "vl" = (
-/obj/structure/curtain/bar,
+/obj/structure/divider/extended/wood/ebony{
+	dir = 8
+	},
 /turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/storehouse)
 "vm" = (
@@ -1190,6 +1232,13 @@
 /obj/structure/drying_rack/ebony,
 /turf/floor/dirt,
 /area/valSal_port/enclave/dininghut)
+"xy" = (
+/obj/structure/wall_sconce/torch{
+	dir = 4;
+	pixel_x = 11
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/storehouse)
 "xE" = (
 /obj/machinery/portable_atmospherics/hydroponics/soil,
 /turf/floor/mud,
@@ -1305,7 +1354,9 @@
 /area/valSal_port/caves/deep)
 "zm" = (
 /obj/structure/curtain/bar,
-/obj/structure/door/walnut,
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany
+	},
 /turf/floor/wood/rough,
 /area/valSal_port/enclave/commonhouse)
 "zv" = (
@@ -1424,7 +1475,7 @@
 /obj/item/stack/material/thread/mapped/cotton/five,
 /obj/item/stack/material/thread/mapped/cotton/five,
 /obj/item/stack/material/thread/mapped/cotton/five,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "BK" = (
 /turf/floor/dirt,
@@ -1502,6 +1553,13 @@
 	},
 /turf/floor/wood/rough/walnut,
 /area/valSal_port/enclave/patriarch)
+"Dr" = (
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany;
+	dir = 4
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/commonhouse)
 "Dt" = (
 /obj/structure/wall_sconce/torch,
 /obj/structure/table/wood/mahogany,
@@ -1563,6 +1621,9 @@
 /area/valSal_port/outside/outdoors_cliff)
 "EK" = (
 /obj/structure/curtain/bar,
+/obj/structure/divider/extended/wood{
+	dir = 4
+	},
 /turf/floor/wood/rough/walnut,
 /area/valSal_port/enclave/foyer)
 "EM" = (
@@ -1639,6 +1700,7 @@
 /area/valSal_port/enclave/huntershut)
 "FW" = (
 /obj/structure/curtain/bar,
+/obj/effect/floor_decal/spline/fancy/wood/three_quarters,
 /turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/commonhouse)
 "Ga" = (
@@ -1702,6 +1764,7 @@
 /area/valSal_port/enclave/foyer)
 "GR" = (
 /obj/structure/curtain/bar,
+/obj/structure/divider/extended/wood/ebony,
 /turf/floor/wood/mahogany,
 /area/valSal_port/enclave/dininghut)
 "Ha" = (
@@ -1845,7 +1908,10 @@
 /area/valSal_port/outside/outdoors_south)
 "Kt" = (
 /obj/structure/curtain/bar,
-/turf/floor/wood/rough,
+/obj/structure/divider/extended/wood{
+	dir = 8
+	},
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/foyer)
 "KB" = (
 /obj/structure/wall_sconce/torch{
@@ -1925,6 +1991,10 @@
 /area/valSal_port/enclave/nursery)
 "LC" = (
 /obj/structure/curtain/bar,
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany;
+	dir = 8
+	},
 /turf/floor/wood/rough/mahogany,
 /area/valSal_port/enclave/medicinehut)
 "LD" = (
@@ -1950,6 +2020,13 @@
 /obj/structure/flora/bush/fullgrass,
 /turf/floor/grass,
 /area/valSal_port/outside/outdoors_cliff)
+"LU" = (
+/obj/structure/wall_sconce/torch{
+	dir = 8;
+	pixel_x = -11
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/storehouse)
 "LV" = (
 /obj/structure/drying_rack/ebony,
 /turf/floor/wood/rough/mahogany,
@@ -1964,6 +2041,12 @@
 	},
 /turf/floor/mud/water/deep,
 /area/valSal_port/outside/enclave/riverborder)
+"Me" = (
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/commonhouse)
 "Mf" = (
 /obj/item/stool/wood,
 /obj/abstract/landmark/start/valSal_port/patriarch,
@@ -2049,7 +2132,7 @@
 "Ok" = (
 /obj/structure/dogbed,
 /obj/abstract/landmark/start/valSal_port/daughter,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "Om" = (
 /turf/unsimulated/dark_filler,
@@ -2080,7 +2163,7 @@
 /area/valSal_port/caves)
 "OU" = (
 /obj/structure/wall_sconce/torch,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "OW" = (
 /obj/structure/wall_sconce/torch{
@@ -2126,7 +2209,7 @@
 /obj/item/clothing/suit/robe/yinglet/zhorin,
 /obj/item/clothing/head/yinglet,
 /obj/item/clothing/head/yinglet,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "PO" = (
 /obj/structure/flora/bush/genericbush,
@@ -2162,6 +2245,10 @@
 	},
 /turf/floor/wood/rough/mahogany,
 /area/valSal_port/enclave/dininghut)
+"Qp" = (
+/obj/structure/door/walnut,
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/mining)
 "Qs" = (
 /turf/floor/straw,
 /area/valSal_port/outside/enclave)
@@ -2210,7 +2297,7 @@
 /area/valSal_port/outside/enclave)
 "RO" = (
 /obj/structure/drying_rack/ebony,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/mining)
 "RP" = (
 /turf/wall/natural/basalt/valSal_port,
@@ -2226,7 +2313,7 @@
 	pixel_y = 24
 	},
 /obj/abstract/landmark/start/valSal_port/daughter,
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "RW" = (
 /obj/structure/flora/tree/hardwood/mangrove,
@@ -2236,6 +2323,16 @@
 /obj/structure/table/wood,
 /turf/floor/carpet/rustic,
 /area/valSal_port/enclave/patriarch)
+"Sm" = (
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany;
+	dir = 4
+	},
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/commonhouse)
 "Sn" = (
 /obj/structure/fence/stick{
 	dir = 8;
@@ -2349,7 +2446,7 @@
 /obj/structure/wall_sconce/lantern{
 	dir = 8
 	},
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/mining)
 "UT" = (
 /obj/structure/flora/bush/fullgrass,
@@ -2407,7 +2504,7 @@
 /area/valSal_port/outside/enclave_farm)
 "WF" = (
 /obj/structure/working/spinning_wheel,
-/turf/floor/wood,
+/turf/floor/wood/rough/bamboo,
 /area/valSal_port/enclave/daughter)
 "WG" = (
 /mob/living/simple_animal/lizard,
@@ -2428,6 +2525,15 @@
 /obj/structure/flora/bush/ywflowers,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/outdoors_south)
+"Xb" = (
+/obj/structure/wall_sconce/torch{
+	dir = 8
+	},
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/yew
+	},
+/turf/floor/wood/rough/mahogany,
+/area/valSal_port/enclave/medicinehut)
 "Xi" = (
 /obj/structure/flora/bush/fullgrass,
 /turf/floor/grass,
@@ -2469,7 +2575,7 @@
 /turf/floor/barren,
 /area/valSal_port/caves)
 "XT" = (
-/turf/floor/wood/rough,
+/turf/floor/wood/rough/yew,
 /area/valSal_port/enclave/mining)
 "XZ" = (
 /obj/structure/flora/bush/genericbush,
@@ -2504,6 +2610,13 @@
 /obj/structure/wall_sconce/torch,
 /turf/floor/grass,
 /area/valSal_port/outside/enclave)
+"Zb" = (
+/obj/structure/divider/extended/wood{
+	material = /decl/material/solid/organic/wood/mahogany;
+	dir = 8
+	},
+/turf/floor/wood/rough/yew,
+/area/valSal_port/enclave/commonhouse)
 "Ze" = (
 /obj/structure/closet/cabinet/wooden/ebony,
 /obj/item/chems/glass/handmade/bottle/tall/wine,
@@ -7021,7 +7134,7 @@ sY
 sD
 DM
 DM
-xv
+Qp
 DM
 DM
 gt
@@ -9002,7 +9115,7 @@ PX
 eL
 qT
 eL
-PX
+Me
 eL
 qT
 eL
@@ -9118,7 +9231,7 @@ gf
 qT
 JV
 gW
-PX
+Me
 vN
 JV
 qT
@@ -9234,7 +9347,7 @@ PX
 He
 qT
 qc
-PX
+Me
 Bq
 qT
 aH
@@ -9349,9 +9462,9 @@ FJ
 PX
 PX
 FW
-PX
-PX
-PX
+Dr
+Sm
+Dr
 FW
 PX
 PX
@@ -9581,9 +9694,9 @@ FJ
 PX
 PX
 FW
-PX
-PX
-PX
+Zb
+iQ
+Zb
 FW
 PX
 PX
@@ -9698,7 +9811,7 @@ PX
 aH
 qT
 SA
-PX
+Me
 KF
 qT
 aH
@@ -9814,7 +9927,7 @@ gf
 qT
 JV
 gW
-PX
+Me
 vN
 JV
 qT
@@ -9930,7 +10043,7 @@ PX
 eL
 qT
 eL
-PX
+Me
 eL
 qT
 eL
@@ -10744,7 +10857,7 @@ iK
 iK
 iK
 ih
-lL
+GR
 Tx
 Tx
 Tx
@@ -11103,7 +11216,7 @@ FJ
 Py
 FN
 FN
-mP
+uG
 FN
 FN
 Lb
@@ -11668,9 +11781,9 @@ FJ
 FJ
 NT
 tA
-Fu
+iR
 cC
-Fu
+iR
 cy
 NT
 FJ
@@ -11783,11 +11896,11 @@ GI
 FJ
 FJ
 NT
-NT
-NT
-vl
-NT
-NT
+lL
+lL
+lL
+lL
+lL
 NT
 uk
 Tx
@@ -11900,9 +12013,9 @@ FJ
 iT
 aC
 cC
-Fu
+xy
 cC
-JG
+LU
 cC
 HV
 Tx
@@ -12015,11 +12128,11 @@ FJ
 FJ
 FJ
 NT
-NT
-NT
 vl
-NT
-NT
+vl
+vl
+vl
+vl
 NT
 uk
 Tx
@@ -12132,9 +12245,9 @@ FJ
 FJ
 NT
 nR
-JG
+qh
 cC
-JG
+qh
 nR
 NT
 zP
@@ -12605,7 +12718,7 @@ FJ
 zP
 zP
 FJ
-FJ
+km
 km
 km
 TL
@@ -12721,8 +12834,8 @@ zP
 zP
 zP
 FJ
-FJ
 km
+tz
 tz
 tz
 km
@@ -12837,11 +12950,11 @@ zP
 zP
 FJ
 FJ
-FJ
 km
 pJ
 xT
-Oq
+xT
+Xb
 xT
 Oq
 xT
@@ -12953,11 +13066,11 @@ zP
 FJ
 FJ
 FJ
-FJ
 TL
 xT
 xT
 xT
+tV
 xT
 xT
 xT
@@ -13069,11 +13182,11 @@ FJ
 FJ
 FJ
 FJ
-FJ
 km
 xp
 xp
 mV
+tV
 QS
 uu
 yI
@@ -13185,7 +13298,7 @@ FJ
 ZO
 UT
 FJ
-ZO
+km
 km
 km
 TL
