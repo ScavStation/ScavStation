@@ -532,15 +532,19 @@
 	},
 /turf/floor/tiled/monotile,
 /area/ship/trade/command/bridge_upper)
+"bP" = (
+/obj/machinery/holomap,
+/turf/floor/tiled/monotile,
+/area/ship/trade/command/bridge_upper)
 "cB" = (
-/obj/structure/bed{
-	dir = 1
-	},
 /obj/machinery/light_switch{
 	pixel_x = 24;
 	dir = 8
 	},
 /obj/effect/floor_decal/corner/navyblue/full,
+/obj/structure/chair/comfy/brown{
+	dir = 1
+	},
 /turf/floor/tiled/dark,
 /area/ship/trade/command/bridge)
 "cO" = (
@@ -1234,9 +1238,6 @@
 /turf/floor/tiled/dark/monotile,
 /area/ship/trade/bridge_security)
 "ze" = (
-/obj/structure/chair/comfy/teal{
-	dir = 1
-	},
 /obj/abstract/landmark/start{
 	name = "Captain"
 	},
@@ -1249,6 +1250,9 @@
 	},
 /obj/effect/floor_decal/corner/red{
 	dir = 9
+	},
+/obj/structure/chair/comfy/captain{
+	dir = 1
 	},
 /turf/floor/tiled/dark,
 /area/ship/trade/command/bridge)
@@ -1445,10 +1449,10 @@
 /turf/floor/reinforced/airless,
 /area/space)
 "Gn" = (
-/obj/structure/bed{
+/obj/effect/floor_decal/corner/red/full,
+/obj/structure/chair/comfy/red{
 	dir = 1
 	},
-/obj/effect/floor_decal/corner/red/full,
 /turf/floor/tiled/dark,
 /area/ship/trade/command/bridge)
 "GP" = (
@@ -1571,14 +1575,14 @@
 /turf/floor/tiled/techfloor/grid,
 /area/ship/trade/comms)
 "Lu" = (
-/obj/structure/bed{
-	dir = 1
-	},
 /obj/machinery/alarm{
 	dir = 4;
 	pixel_x = -21
 	},
 /obj/effect/floor_decal/corner/red/full,
+/obj/structure/chair/comfy/yellow{
+	dir = 1
+	},
 /turf/floor/tiled/dark,
 /area/ship/trade/command/bridge)
 "Lx" = (
@@ -1588,7 +1592,6 @@
 	},
 /obj/item/clothing/suit/yinglet/cape,
 /obj/item/clothing/head/yinglet/pekhat,
-/obj/item/zat_zhing,
 /turf/floor/plating,
 /area/ship/trade/maintenance/solars)
 "LW" = (
@@ -1873,10 +1876,10 @@
 /turf/wall/r_wall,
 /area/ship/trade/bridge_security)
 "Wp" = (
-/obj/structure/bed{
+/obj/effect/floor_decal/corner/navyblue/full,
+/obj/structure/chair/comfy/teal{
 	dir = 1
 	},
-/obj/effect/floor_decal/corner/navyblue/full,
 /turf/floor/tiled/dark,
 /area/ship/trade/command/bridge)
 "WX" = (
@@ -6945,7 +6948,7 @@ tG
 KK
 KK
 Xb
-PZ
+bP
 PZ
 ex
 PZ

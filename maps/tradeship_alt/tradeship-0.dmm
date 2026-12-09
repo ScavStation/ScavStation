@@ -36,23 +36,18 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "ae" = (
 /obj/effect/decal/cleanable/generic,
 /obj/abstract/landmark/start{
 	name = "Enclave Patriarch"
 	},
-/obj/effect/floor_decal/carpet/green{
-	dir = 9;
-	pixel_x = 25;
-	pixel_y = -25
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/structure/cable{
 	icon_state = "1-8"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "af" = (
 /obj/structure/disposalpipe/up,
@@ -225,12 +220,7 @@
 /obj/abstract/landmark/start{
 	name = "Enclave Patriarch"
 	},
-/obj/effect/floor_decal/carpet/green{
-	dir = 10;
-	pixel_x = 25;
-	pixel_y = 25
-	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "ay" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -259,10 +249,7 @@
 /obj/abstract/landmark/start{
 	name = "Enclave Scout"
 	},
-/obj/effect/floor_decal/carpet/green{
-	pixel_y = 25
-	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "aA" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -675,6 +662,7 @@
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/structure/table/gamblingtable,
 /obj/item/mollusc,
+/obj/item/paper_bin,
 /turf/floor/carpet/green,
 /area/ship/trade/enclave)
 "bo" = (
@@ -823,7 +811,7 @@
 /area/ship/trade/loading_bay)
 "bH" = (
 /obj/structure/bookcase/ebony,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "bJ" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -964,7 +952,7 @@
 /area/ship/trade/loading_bay)
 "bX" = (
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "bY" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -1101,17 +1089,16 @@
 /obj/structure/cable{
 	icon_state = "2-4"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "en" = (
-/obj/effect/floor_decal/carpet/green{
-	dir = 5;
-	pixel_x = -25;
-	pixel_y = -25
+/obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
+	dir = 4
 	},
-/obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/walnut,
-/area/ship/trade/enclave)
+/obj/effect/floor_decal/rust,
+/obj/machinery/holomap,
+/turf/floor/tiled/techfloor,
+/area/ship/trade/fore_port_underside_maint)
 "eo" = (
 /obj/effect/paint/silver,
 /turf/wall,
@@ -1125,12 +1112,12 @@
 /obj/effect/floor_decal/corner/beige{
 	dir = 10
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/loading_bay)
 "fl" = (
 /obj/structure/bookcase/manuals,
 /obj/item/book/fluff/materials_chemistry_analysis,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "fp" = (
 /obj/structure/cable{
@@ -1148,13 +1135,26 @@
 /obj/structure/yinglet_nest,
 /turf/floor/carpet/red,
 /area/ship/trade/enclave)
+"fG" = (
+/obj/effect/wallframe_spawn/reinforced,
+/obj/machinery/door/blast/regular{
+	density = 0;
+	dir = 2;
+	icon_state = "pdoor0";
+	id_tag = "scraplock";
+	name = "External Blast Doors";
+	opacity = 0
+	},
+/obj/machinery/door/firedoor/autoset,
+/turf/floor/laminate/mahogany,
+/area/ship/trade/enclave)
 "fR" = (
 /obj/structure/bookcase/ebony,
 /obj/machinery/alarm{
 	dir = 4;
 	pixel_x = -24
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "fU" = (
 /obj/effect/floor_decal/industrial/outline/orange,
@@ -1167,11 +1167,7 @@
 /area/ship/trade/fore_port_underside_maint)
 "fV" = (
 /obj/item/stool/padded,
-/obj/effect/floor_decal/carpet/green{
-	dir = 1;
-	pixel_y = -25
-	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "ga" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -1217,7 +1213,7 @@
 	level = 2
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "gQ" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -1243,7 +1239,7 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "hg" = (
 /obj/machinery/door/airlock/hatch/autoname/general,
@@ -1253,7 +1249,7 @@
 "hs" = (
 /obj/structure/bookcase/manuals,
 /obj/item/book/fluff/anomaly_testing,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "hF" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -1303,10 +1299,7 @@
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
 	dir = 4
 	},
-/obj/effect/floor_decal/carpet/green{
-	pixel_y = 25
-	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "iD" = (
 /obj/structure/closet/crate,
@@ -1340,7 +1333,7 @@
 /area/ship/trade/aft_starboard_underside_maint)
 "jB" = (
 /obj/structure/loot_pile/bookcase/ebony,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "jT" = (
 /turf/floor/plating/airless,
@@ -1381,13 +1374,8 @@
 /obj/abstract/landmark/start{
 	name = "Enclave Patriarch"
 	},
-/obj/effect/floor_decal/carpet/green{
-	dir = 6;
-	pixel_y = 25;
-	pixel_x = -25
-	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/supply,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "lr" = (
 /obj/effect/paint/brown,
@@ -1459,7 +1447,7 @@
 "nb" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /mob/living/simple_animal/passive/ivenmoth/yellow/Binny,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "ne" = (
 /obj/effect/floor_decal/corner/brown{
@@ -1564,7 +1552,7 @@
 /area/ship/trade/fore_port_underside_maint)
 "pz" = (
 /obj/structure/bookcase/manuals,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "pG" = (
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers{
@@ -1583,7 +1571,7 @@
 	icon_state = "closed";
 	opacity = 1
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/loading_bay)
 "qg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
@@ -1599,12 +1587,8 @@
 "qt" = (
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/stool/padded,
-/obj/effect/floor_decal/carpet/green{
-	dir = 4;
-	pixel_x = -25
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "qK" = (
 /obj/effect/paint/black,
@@ -1636,7 +1620,7 @@
 	name = "Enclave Matriarch"
 	},
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "rv" = (
 /obj/item/radio/intercom{
@@ -1765,7 +1749,7 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "tL" = (
 /obj/effect/paint/brown,
@@ -1832,7 +1816,7 @@
 /area/ship/trade/fore_port_underside_maint)
 "vK" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "vP" = (
 /turf/floor/tiled/white,
@@ -1916,7 +1900,7 @@
 "xC" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
 /obj/effect/decal/cleanable/dirt/visible,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "xP" = (
 /obj/structure/disposalpipe/segment{
@@ -1937,11 +1921,11 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/enclave)
 "xZ" = (
 /obj/random/trash,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "yr" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -1978,7 +1962,7 @@
 /turf/floor/tiled/old_tile,
 /area/ship/trade/fore_port_underside_maint)
 "yE" = (
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "yO" = (
 /turf/wall,
@@ -1991,7 +1975,7 @@
 /obj/machinery/light{
 	dir = 8
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "zb" = (
 /obj/effect/paint/blue,
@@ -2029,7 +2013,7 @@
 	pixel_x = 22
 	},
 /obj/random/trash,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "AG" = (
 /obj/structure/disposalpipe/segment{
@@ -2087,7 +2071,7 @@
 /obj/structure/cable{
 	icon_state = "4-8"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "Cg" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -2138,12 +2122,8 @@
 /obj/effect/decal/cleanable/generic,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/item/stool/padded,
-/obj/effect/floor_decal/carpet/green{
-	dir = 8;
-	pixel_x = 25
-	},
 /obj/machinery/atmospherics/pipe/manifold/hidden/scrubbers,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "Er" = (
 /obj/structure/cable{
@@ -2272,7 +2252,7 @@
 	dir = 8;
 	pixel_x = -24
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "Iu" = (
 /obj/effect/floor_decal/corner/beige{
@@ -2305,7 +2285,7 @@
 /obj/structure/cable{
 	icon_state = "0-4"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "II" = (
 /obj/structure/stairs/long/west,
@@ -2354,7 +2334,7 @@
 /obj/structure/bookcase/ebony,
 /obj/item/book/fluff/stasis,
 /obj/item/book/virtues,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "KZ" = (
 /obj/machinery/door/airlock/hatch/autoname/general,
@@ -2384,13 +2364,13 @@
 /obj/machinery/light{
 	dir = 4
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "LB" = (
 /obj/structure/bed,
 /obj/item/bedsheet/rainbow,
 /obj/structure/curtain/open/bed,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "LH" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers{
@@ -2435,7 +2415,7 @@
 /area/ship/trade/loading_bay)
 "LU" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "Mb" = (
 /obj/machinery/atmospherics/unary/vent_scrubber/on,
@@ -2512,7 +2492,7 @@
 /obj/structure/cable{
 	icon_state = "0-8"
 	},
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "Nq" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/supply{
@@ -2533,13 +2513,13 @@
 "OA" = (
 /obj/structure/door/mahogany,
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/enclave)
 "OO" = (
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/random/trash,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "OY" = (
 /obj/structure/junkpile/mapped,
@@ -2587,7 +2567,7 @@
 /obj/item/cell/crap/empty,
 /obj/item/gun/launcher/bow/crossbow,
 /obj/item/stack/material/rods,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "Qv" = (
 /obj/effect/floor_decal/industrial/warning{
@@ -2626,12 +2606,8 @@
 /obj/abstract/landmark/start{
 	name = "Enclave Patriarch"
 	},
-/obj/effect/floor_decal/carpet/green{
-	dir = 4;
-	pixel_x = -25
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/supply,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "Rg" = (
 /obj/effect/paint/blue,
@@ -2647,7 +2623,7 @@
 "Sw" = (
 /obj/structure/bookcase/manuals,
 /obj/item/book/fluff/anomaly_spectroscopy,
-/turf/floor/wood/mahogany,
+/turf/floor/laminate/mahogany,
 /area/ship/trade/unused)
 "SC" = (
 /obj/effect/paint/green,
@@ -2717,7 +2693,7 @@
 /obj/structure/cable{
 	icon_state = "1-2"
 	},
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "UI" = (
 /obj/structure/disposaloutlet{
@@ -2739,12 +2715,8 @@
 "VT" = (
 /obj/machinery/holopad/longrange,
 /obj/item/stool/padded,
-/obj/effect/floor_decal/carpet/green{
-	dir = 8;
-	pixel_x = 25
-	},
 /obj/machinery/atmospherics/pipe/simple/hidden/scrubbers,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/enclave)
 "WA" = (
 /obj/effect/decal/cleanable/dirt/visible,
@@ -2867,7 +2839,7 @@
 "ZR" = (
 /obj/structure/window/basic,
 /obj/structure/curtain/open/bed,
-/turf/floor/wood/walnut,
+/turf/floor/laminate/walnut,
 /area/ship/trade/loading_bay)
 
 (1,1,1) = {"
@@ -7218,7 +7190,7 @@ al
 af
 UI
 Rg
-Jz
+en
 NR
 vi
 bD
@@ -7616,7 +7588,7 @@ hs
 yE
 Sw
 Cd
-ab
+fG
 rt
 fV
 bk
@@ -7718,7 +7690,7 @@ pz
 yE
 fl
 Cd
-ab
+fG
 rt
 fV
 bl
@@ -7822,7 +7794,7 @@ xC
 tJ
 OA
 LU
-en
+LU
 QW
 qt
 lg
