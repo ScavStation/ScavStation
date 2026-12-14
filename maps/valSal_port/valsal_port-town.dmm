@@ -3,6 +3,12 @@
 /obj/structure/flora/bush/fernybush,
 /turf/floor/grass,
 /area/valSal_port/outside/southside)
+"ac" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/abstract/landmark/npc_waypoint/tailor_business,
+/obj/abstract/landmark/npc_facing/south,
+/turf/floor/carpet/rustic,
+/area/valSal_port/town/house)
 "ak" = (
 /obj/structure/flora/tree/hardwood/mahogany,
 /obj/structure/flora/bush/brflowers,
@@ -38,10 +44,18 @@
 /obj/structure/flora/bush/genericbush,
 /turf/floor/grass,
 /area/valSal_port/outside/westside)
+"aX" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/divider/extended{
+	material = /decl/material/solid/organic/wood/yew
+	},
+/obj/abstract/landmark/npc_waypoint/tailor_home,
+/turf/floor/carpet/rustic,
+/area/valSal_port/town/house)
 "ba" = (
 /obj/structure/table/wood/ebony,
 /obj/item/banner/woven,
-/obj/structure/merchant/tailor{
+/mob/living/simple_animal/merchant/tailor{
 	pixel_y = 33
 	},
 /turf/floor/wood,
@@ -57,6 +71,10 @@
 "bA" = (
 /turf/floor/wood,
 /area/valSal_port/town/residence)
+"bE" = (
+/obj/abstract/landmark/npc_waypoint/town_outside,
+/turf/floor/path,
+/area/valSal_port/outside/outer_town)
 "bJ" = (
 /turf/floor/grass,
 /area/valSal_port/outside/river)
@@ -87,6 +105,10 @@
 	},
 /turf/floor/wood/yew,
 /area/valSal_port/town/hermit)
+"cj" = (
+/mob/living/simple_animal/npc/guard,
+/turf/floor/grass,
+/area/valSal_port/outside/outer_town)
 "cn" = (
 /obj/structure/table/wood,
 /obj/item/chems/glass/mortar,
@@ -128,6 +150,7 @@
 	dir = 1;
 	pixel_y = 22
 	},
+/obj/abstract/landmark/npc_waypoint/inn_seat,
 /turf/floor/wood,
 /area/valSal_port/town/general_store)
 "cK" = (
@@ -401,6 +424,10 @@
 /obj/structure/closet/cabinet/wooden,
 /turf/floor/wood,
 /area/valSal_port/town/trapper)
+"gP" = (
+/mob/living/simple_animal/npc/guard,
+/turf/floor/grass,
+/area/valSal_port/outside/inner_town)
 "gQ" = (
 /obj/structure/flora/bush/brflowers,
 /turf/floor/grass,
@@ -418,6 +445,7 @@
 /obj/structure/chair/wood/ebony{
 	dir = 8
 	},
+/obj/abstract/landmark/npc_waypoint/inn_seat,
 /turf/floor/path/running_bond/granite,
 /area/valSal_port/outside/outer_town)
 "hf" = (
@@ -494,6 +522,11 @@
 "iv" = (
 /turf/floor/barren,
 /area/valSal_port/town/outpost)
+"iy" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/abstract/landmark/npc_waypoint/inn_seat,
+/turf/floor/path/herringbone/granite,
+/area/valSal_port/town/general_store)
 "iM" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/floor/holofloor/tiled/stone,
@@ -563,12 +596,20 @@
 /obj/item/chems/cooking_vessel/pot/iron,
 /turf/floor/wood,
 /area/valSal_port/town/trapper)
+"jE" = (
+/mob/living/simple_animal/npc/guard,
+/turf/floor/grass/wild,
+/area/valSal_port/outside/outer_town)
 "jI" = (
 /obj/structure/wall_sconce/lantern{
 	dir = 8
 	},
 /turf/floor/dirt,
 /area/valSal_port/town/outpost)
+"jN" = (
+/obj/abstract/landmark/npc_waypoint/town_outside,
+/turf/floor/barren,
+/area/valSal_port/outside/outer_town)
 "jO" = (
 /obj/structure/bed/bedroll,
 /obj/effect/decal/cleanable/cobweb2{
@@ -756,6 +797,7 @@
 "mN" = (
 /obj/structure/chair/wood/wings/ebony,
 /obj/effect/decal/cleanable/dirt/visible,
+/obj/abstract/landmark/npc_waypoint/lord_home_seat,
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
 "mO" = (
@@ -862,11 +904,19 @@
 /obj/structure/flora/bush/sunnybush,
 /turf/floor/grass,
 /area/valSal_port/outside/westside)
+"nX" = (
+/obj/abstract/landmark/npc_waypoint/town_outside,
+/turf/floor/grass/wild,
+/area/valSal_port/outside/outer_town)
 "nY" = (
 /obj/structure/flora/bush/fernybush,
 /obj/structure/flora/bush/sunnybush,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/eastside)
+"nZ" = (
+/obj/abstract/landmark/npc_waypoint/lord_home,
+/turf/floor/wood/mahogany,
+/area/valSal_port/town/mansion)
 "ob" = (
 /obj/effect/departure_signpost/east,
 /turf/floor/grass,
@@ -935,13 +985,6 @@
 /obj/effect/decal/cleanable/cobweb,
 /turf/floor/path/herringbone,
 /area/valSal_port/town/farmhouse)
-"os" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/divider/extended{
-	material = /decl/material/solid/organic/wood/yew
-	},
-/turf/floor/carpet/rustic,
-/area/valSal_port/town/house)
 "oz" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
@@ -1511,6 +1554,11 @@
 /obj/effect/decal/cleanable/ash,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/inner_town)
+"wc" = (
+/obj/abstract/landmark/npc_waypoint/general_business,
+/obj/abstract/landmark/npc_facing/north,
+/turf/floor/carpet/orange,
+/area/valSal_port/town/trapper)
 "wg" = (
 /obj/structure/flora/pottedplant/flower,
 /turf/floor/wood,
@@ -1655,7 +1703,9 @@
 /turf/floor/wood,
 /area/valSal_port/town/residence)
 "yl" = (
-/obj/structure/merchant/farmer,
+/mob/living/simple_animal/merchant/farmer,
+/obj/abstract/landmark/npc_waypoint/farmer_business,
+/obj/abstract/landmark/npc_facing/south,
 /turf/floor/mud,
 /area/valSal_port/outside/outer_town)
 "ym" = (
@@ -1691,7 +1741,7 @@
 /area/valSal_port/town/trapper)
 "yK" = (
 /obj/structure/table/wood,
-/obj/structure/merchant/general{
+/mob/living/simple_animal/merchant/general{
 	dir = 1;
 	pixel_y = -11
 	},
@@ -1732,6 +1782,10 @@
 /obj/effect/decal/cleanable/ash,
 /turf/floor/path/running_bond/sandstone,
 /area/valSal_port/town/shrine)
+"zl" = (
+/mob/living/simple_animal/npc/guard,
+/turf/floor/grass/wild,
+/area/valSal_port/outside/inner_town)
 "zp" = (
 /obj/abstract/landmark/wildlife_spawn/valSal_port/forest,
 /turf/floor/grass,
@@ -1804,6 +1858,7 @@
 /obj/structure/wall_sconce/lantern{
 	dir = 8
 	},
+/obj/abstract/landmark/npc_waypoint/inn_seat,
 /turf/floor/path/herringbone/granite,
 /area/valSal_port/town/general_store)
 "AF" = (
@@ -1890,6 +1945,10 @@
 	},
 /turf/floor/grass/wild,
 /area/valSal_port/town/den)
+"BW" = (
+/mob/living/simple_animal/npc/guard,
+/turf/wall/brick/basalt,
+/area/valSal_port/town/mansion)
 "BX" = (
 /obj/structure/flora/bush/stalkybush,
 /obj/structure/flora/bush/stalkybush,
@@ -2089,6 +2148,7 @@
 /obj/structure/chair/wood/ebony{
 	dir = 4
 	},
+/obj/abstract/landmark/npc_waypoint/inn_seat,
 /turf/floor/path/running_bond/granite,
 /area/valSal_port/outside/outer_town)
 "ED" = (
@@ -2248,6 +2308,12 @@
 	},
 /turf/floor/wood,
 /area/valSal_port/town/house)
+"Hl" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/abstract/landmark/npc_waypoint/apothecary_home,
+/obj/abstract/landmark/npc_waypoint/farmer_home,
+/turf/floor/wood,
+/area/valSal_port/town/farmhouse)
 "Hn" = (
 /obj/structure/flora/bush/brflowers,
 /obj/structure/flora/bush/sunnybush,
@@ -2311,6 +2377,8 @@
 "It" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
+/obj/abstract/landmark/npc_waypoint/apothecary_business,
+/obj/abstract/landmark/npc_facing/south,
 /turf/floor/wood,
 /area/valSal_port/town/farmhouse)
 "Iu" = (
@@ -2407,6 +2475,11 @@
 /obj/structure/flora/bush/stalkybush,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/eastside)
+"JG" = (
+/obj/item/stool/rustic,
+/obj/abstract/landmark/npc_waypoint/inn_seat,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
 "JI" = (
 /obj/structure/wall_sconce/lantern{
 	dir = 4
@@ -2539,6 +2612,10 @@
 /obj/structure/reagent_dispensers/barrel/ebony/wine,
 /turf/floor/wood,
 /area/valSal_port/town/farmhouse)
+"LC" = (
+/obj/abstract/landmark/npc_waypoint/inn,
+/turf/floor/path/herringbone/granite,
+/area/valSal_port/town/general_store)
 "LJ" = (
 /obj/structure/wall_sconce/lantern{
 	dir = 8
@@ -2552,6 +2629,12 @@
 /obj/structure/flora/tree/hardwood/yew,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/inner_town)
+"LZ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/filth,
+/obj/abstract/landmark/npc_waypoint/inn_seat,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
 "Mc" = (
 /obj/structure/flora/tree/softwood/cypress,
 /turf/floor/grass,
@@ -2823,7 +2906,7 @@
 /area/valSal_port/outside/river)
 "Qq" = (
 /obj/structure/table/wood/ebony,
-/obj/structure/merchant/apothecary{
+/mob/living/simple_animal/merchant/apothecary{
 	pixel_y = 30;
 	pixel_x = -1
 	},
@@ -2954,12 +3037,17 @@
 /obj/structure/chair/wood/wings/ebony,
 /obj/effect/decal/cleanable/dirt/visible,
 /obj/effect/decal/cleanable/ash,
+/obj/abstract/landmark/npc_waypoint/lord_home_seat,
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
 "RY" = (
 /obj/structure/door/walnut,
 /turf/floor/wood,
 /area/valSal_port/town/general_store)
+"Sb" = (
+/mob/living/simple_animal/npc/guard,
+/turf/floor/grass/wild,
+/area/valSal_port/outside/westside)
 "Sc" = (
 /obj/structure/wall_sconce/lantern,
 /turf/floor/wood/mahogany,
@@ -3129,6 +3217,11 @@
 /obj/structure/railing/mapped/wooden/walnut,
 /turf/floor/grass,
 /area/valSal_port/outside/eastside)
+"Vg" = (
+/obj/abstract/landmark/npc_waypoint/butcher_business,
+/obj/abstract/landmark/npc_facing/west,
+/turf/unsimulated/floor/carpet,
+/area/valSal_port/town/slaughterhouse)
 "Vh" = (
 /turf/wall/natural/basalt/valSal_port,
 /area/valSal_port/outside/southside)
@@ -3179,7 +3272,7 @@
 /area/valSal_port/outside/outer_town)
 "VI" = (
 /obj/structure/table/wood/walnut,
-/obj/structure/merchant/butcher{
+/mob/living/simple_animal/merchant/butcher{
 	dir = 8;
 	pixel_x = 28
 	},
@@ -3271,6 +3364,11 @@
 "WK" = (
 /turf/floor/clay,
 /area/valSal_port/outside/river)
+"WL" = (
+/obj/structure/chair/wood/wings/ebony,
+/obj/abstract/landmark/npc_waypoint/lord_home_seat,
+/turf/floor/wood/mahogany,
+/area/valSal_port/town/mansion)
 "WM" = (
 /obj/structure/table/desk/ebony/right,
 /obj/item/paper/scroll,
@@ -3317,6 +3415,10 @@
 /obj/structure/flora/bush/sunnybush,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/westside)
+"Xh" = (
+/obj/abstract/landmark/npc_waypoint/town_outside,
+/turf/floor/path,
+/area/valSal_port/outside/inner_town)
 "Xj" = (
 /obj/effect/floor_decal/spline/fancy/wood/walnut,
 /turf/floor/wood,
@@ -3348,6 +3450,7 @@
 /turf/floor/carpet/blue2,
 /area/valSal_port/town/shrine)
 "Xw" = (
+/obj/abstract/landmark/npc_waypoint/general_home,
 /turf/floor/carpet/red,
 /area/valSal_port/town/trapper)
 "XC" = (
@@ -3426,6 +3529,11 @@
 /obj/structure/door/oak,
 /turf/floor/wood,
 /area/valSal_port/town/house)
+"Yo" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/abstract/landmark/npc_waypoint/butcher_home,
+/turf/unsimulated/floor/carpet,
+/area/valSal_port/town/slaughterhouse)
 "Ys" = (
 /obj/abstract/landmark/merchant_post/roadside,
 /turf/floor/barren,
@@ -3492,6 +3600,10 @@
 /obj/item/stack/material/plank/mapped/wood/ten,
 /turf/floor/barren,
 /area/valSal_port/town/outpost)
+"YY" = (
+/obj/abstract/landmark/npc_waypoint/town_outside,
+/turf/floor/barren,
+/area/valSal_port/outside/inner_town)
 "Ze" = (
 /obj/structure/flora/bush/fernybush,
 /turf/floor/grass,
@@ -7736,7 +7848,7 @@ EN
 Gf
 Gf
 EN
-EN
+Sb
 Vu
 mD
 yt
@@ -8307,7 +8419,7 @@ mD
 mD
 mD
 UW
-UW
+nX
 mD
 mD
 Fr
@@ -8417,7 +8529,7 @@ Pj
 Vu
 EN
 EN
-UW
+jE
 UW
 gq
 VO
@@ -8889,7 +9001,7 @@ jp
 Yh
 VL
 px
-hY
+ac
 ba
 oz
 Xj
@@ -9004,7 +9116,7 @@ UW
 jp
 zc
 VL
-os
+aX
 GM
 wV
 oz
@@ -9022,7 +9134,7 @@ UW
 ms
 xT
 sD
-sD
+LC
 cK
 cK
 jW
@@ -9138,7 +9250,7 @@ Bq
 IL
 sD
 Ff
-Ff
+iy
 Gd
 IG
 Cj
@@ -9248,13 +9360,13 @@ UW
 UW
 mD
 mD
-Fr
+bE
 mD
 Fr
 RY
 rt
 FM
-FM
+LZ
 rt
 rt
 tg
@@ -9485,8 +9597,8 @@ Fr
 lW
 yD
 cI
-fL
-fL
+JG
+JG
 fL
 fL
 tg
@@ -9712,7 +9824,7 @@ UW
 UW
 mD
 mD
-Fr
+bE
 mD
 UW
 yD
@@ -9825,7 +9937,7 @@ Tu
 tF
 UW
 UW
-mD
+jN
 mD
 Ej
 Fr
@@ -10166,7 +10278,7 @@ lD
 UW
 xv
 Vj
-sO
+Hl
 mv
 ym
 mv
@@ -10407,7 +10519,7 @@ xv
 Rm
 mD
 pM
-bR
+cj
 Fw
 Fw
 Fw
@@ -11915,7 +12027,7 @@ zW
 sh
 sh
 ND
-WN
+Xh
 ND
 sh
 sh
@@ -12255,7 +12367,7 @@ Cf
 wk
 JD
 NG
-UB
+Yo
 UB
 oC
 Cf
@@ -12488,7 +12600,7 @@ Xs
 JD
 Qv
 cz
-cz
+Vg
 JD
 Cf
 sh
@@ -12614,7 +12726,7 @@ ND
 ND
 ND
 ND
-ND
+YY
 ND
 ND
 ND
@@ -12840,11 +12952,11 @@ zq
 Cf
 Cf
 sh
-sh
+zl
 yq
 WN
 mG
-sI
+gP
 sI
 sI
 ND
@@ -12960,7 +13072,7 @@ VF
 VF
 Po
 VF
-VF
+BW
 zW
 sI
 sh
@@ -12972,7 +13084,7 @@ PE
 jo
 Rk
 Mu
-zu
+Mu
 hk
 Mu
 wg
@@ -13089,7 +13201,7 @@ EZ
 lo
 Mu
 yK
-hk
+wc
 Mu
 jB
 iX
@@ -13537,9 +13649,9 @@ VV
 sh
 VF
 yN
-uT
+WL
 Qy
-uT
+WL
 Yz
 VF
 sh
@@ -13655,7 +13767,7 @@ Ul
 Pr
 RX
 vC
-uT
+WL
 Yz
 Ul
 sh
@@ -13771,7 +13883,7 @@ VF
 yN
 mN
 QM
-uT
+WL
 yN
 VF
 sh
@@ -14116,7 +14228,7 @@ Vw
 yN
 Uq
 HF
-yN
+nZ
 Yz
 As
 Yz
@@ -14250,7 +14362,7 @@ sI
 sI
 sh
 sh
-sh
+zl
 sh
 qP
 kv
