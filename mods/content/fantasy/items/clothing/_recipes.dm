@@ -118,6 +118,18 @@
 	crafting_extra_cost_factor = 1
 	category              = "clothing"
 
+/decl/stack_recipe/textiles/pileus
+	difficulty  = MAT_VALUE_NORMAL_DIY
+	result_type           = /obj/item/clothing/head/yinglet/pileus
+	crafting_extra_cost_factor = 1
+	category              = "clothing"
+
+/decl/stack_recipe/textiles/brimmedhat
+	difficulty  = MAT_VALUE_NORMAL_DIY
+	result_type           = /obj/item/clothing/head/yinglet/brimmed
+	crafting_extra_cost_factor = 1
+	category              = "clothing"
+
 /decl/stack_recipe/textiles/peasant
 	difficulty  = MAT_VALUE_NORMAL_DIY
 	result_type           = /obj/item/clothing/head/yinglet/peasant
@@ -218,4 +230,10 @@
 	difficulty                 = MAT_VALUE_HARD_DIY
 	result_type           = /obj/item/clothing/suit/apron/maid/yinglet
 	crafting_extra_cost_factor = 2.2
+	category              = "clothing"
+
+/decl/stack_recipe/textiles/ritual
+	difficulty                 = MAT_VALUE_HARD_DIY
+	result_type           = /obj/item/clothing/costume/yinglet/ritual
+	crafting_extra_cost_factor = 2.0
 	category              = "clothing"

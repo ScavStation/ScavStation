@@ -116,7 +116,7 @@
 /turf/floor/wood/yew,
 /area/valSal_port/town/mansion)
 "cz" = (
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/slaughterhouse)
 "cD" = (
 /obj/structure/flora/bush/sunnybush,
@@ -731,8 +731,9 @@
 /turf/wall/wattle/daubed/plastered/framed/mahogany/shutter,
 /area/valSal_port/town/trapper)
 "mr" = (
-/turf/wall/log/maple,
-/area/valSal_port/town/slaughterhouse)
+/mob/living/simple_animal/fowl/chicken,
+/turf/floor/straw,
+/area/valSal_port/outside/inner_town)
 "ms" = (
 /turf/wall/brick/granite/shutter,
 /area/valSal_port/town/general_store)
@@ -1226,7 +1227,7 @@
 	dir = 1;
 	pixel_y = 22
 	},
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/slaughterhouse)
 "ss" = (
 /turf/floor/wood/yew,
@@ -3088,7 +3089,7 @@
 /area/valSal_port/town/mansion)
 "UB" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/slaughterhouse)
 "UH" = (
 /obj/structure/flora/bush/stalkybush,
@@ -3183,7 +3184,7 @@
 	dir = 8;
 	pixel_x = 28
 	},
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/slaughterhouse)
 "VJ" = (
 /obj/structure/closet/cabinet/wooden/ebony,
@@ -12024,8 +12025,8 @@ Cf
 Cf
 Cf
 zq
-mr
-mr
+Cf
+Cf
 Cf
 Lo
 sh
@@ -13065,7 +13066,7 @@ Qw
 qP
 sI
 fj
-UN
+mr
 UN
 UN
 UN
@@ -13415,7 +13416,7 @@ sh
 fj
 UN
 UN
-UN
+mr
 UN
 sG
 sh

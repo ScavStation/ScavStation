@@ -218,6 +218,13 @@
 	color = null
 	bodytype_equip_flags = BODY_FLAG_YINGLET
 
+/obj/item/clothing/costume/yinglet/ritual
+	name = "yinglet ritual garb"
+	desc = "'O', what is zhe name of zis strange storm I have weazhered?'"
+	icon = 'mods/valsalia/icons/clothing/under/ritual.dmi'
+	color = null
+	bodytype_equip_flags = BODY_FLAG_YINGLET
+
 /obj/item/clothing/pants/loincloth/scout
 	name = "scout loincloth"
 	desc = "A layered loincloth and skirtlike garment worn by enclave scouts."
