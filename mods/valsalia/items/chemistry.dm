@@ -35,8 +35,7 @@
 // a pre-decl reagent system - will need to rewrite nutriment to pass these values into data
 // to do it properly, long-term TODO.
 /decl/material/liquid/nutriment/bread/on_mob_life(var/mob/living/M, var/location, var/datum/reagents/holder)
-	var/decl/species/our_species = M.get_species()
-	if(ishuman(M) && ((/decl/trait/gluten_allergy in our_species.traits) || M.has_trait(/decl/trait/gluten_allergy)))
+	if(ishuman(M) && M.has_gluten_allergy())
 		// Yings do not process bread or breadlike substances well.
 		ingest_met =       0.1 // Make sure there's something to
 		touch_met =        0.1 // throw up when we inevitably puke.
@@ -51,8 +50,7 @@
 		. = ..()
 
 /decl/material/liquid/nutriment/bread/affect_ingest(var/mob/living/M, var/removed, var/datum/reagents/holder)
-	var/decl/species/our_species = M.get_species()
-	if(ishuman(M) && ((/decl/trait/gluten_allergy in our_species.traits) || M.has_trait(/decl/trait/gluten_allergy)) && prob(ying_puke_prob))
+	if(ishuman(M) && M.has_gluten_allergy() && prob(ying_puke_prob))
 		var/mob/living/human/H = M
 		if(!H.lastpuke)
 			to_chat(M, SPAN_WARNING("Your gut churns as it struggles to digest \the [lowertext(name)]..."))

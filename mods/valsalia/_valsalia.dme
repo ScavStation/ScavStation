@@ -81,6 +81,7 @@
 #include "species\yinglet_organs.dm"
 #include "structures\hoard.dm"
 #include "misc\admeme_thanos.dm"
+#include "misc\no_devouring_people.dm"
 #include "mobs\snaprat.dm"
 #include "mobs\ivenmoth.dm"
 #include "mobs\buffdrones.dm"
@@ -135,6 +136,12 @@
 #include "plants\tree.dm"
 #include "plants\whitebloodstalks.dm"
 #include "species\languageOldYing.dm"
+#include "traits\_traits.dm"
+#include "traits\bonuses.dm"
+#include "traits\chargen.dm"
+#include "traits\flaws.dm"
+#include "traits\size.dm"
+#include "traits\vision.dm"
 #include "ai\fibbot.dm"
 // END_INCLUDE
 #endif
