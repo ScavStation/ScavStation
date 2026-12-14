@@ -4,10 +4,8 @@
 	is_outside = OUTSIDE_NO
 	description = "The deep dark brings distant, whispering echoes to your ears."
 	ambience = list(
-		'mods/valsalia/sounds/ambience/capital.ogg',
 		'mods/valsalia/sounds/ambience/dungeons.ogg',
-		'mods/valsalia/sounds/ambience/tension.ogg',
-		'mods/valsalia/sounds/ambience/troubles.ogg'
+		'mods/valsalia/sounds/ambience/tension.ogg'
 	)
 	area_blurb_category = /area/valSal_port/caves
 	sound_env = CAVE

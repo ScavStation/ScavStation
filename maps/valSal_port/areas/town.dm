@@ -227,8 +227,7 @@
 		'mods/valsalia/sounds/ambience/nature3.ogg',
 		'mods/valsalia/sounds/ambience/nature4.ogg',
 		'mods/valsalia/sounds/ambience/nature5.ogg',
-		'mods/valsalia/sounds/ambience/tension.ogg',
-		'mods/valsalia/sounds/ambience/troubles.ogg'
+		'mods/valsalia/sounds/ambience/tension.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
