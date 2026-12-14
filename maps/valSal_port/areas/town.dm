@@ -255,10 +255,11 @@
 	fishing_results = list()
 	area_flags = AREA_FLAG_HOLY
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
