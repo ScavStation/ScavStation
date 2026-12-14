@@ -1,5 +1,5 @@
 /decl/currency/imperial
-	name = "\improper Imperial crowns"
+	name = "\improper Ivenmoth coppers"
 	name_prefix = "¢"
 
 /decl/currency/imperial/build_denominations()
@@ -11,7 +11,7 @@
 	..()
 
 /datum/denomination/coin/crown
-	name = "\improper Imperial crown"
+	name = "\improper Ivenmoth copper"
 	faces = list("obverse", "reverse")
 
 /datum/denomination/coin/crown/New(decl/currency/_currency, value, value_name, colour)
@@ -19,10 +19,10 @@
 	name = initial(name) // Awful, evil, terrible.
 
 /datum/denomination/coin/crown/quin
-	name = "\improper Imperial quincrown"
+	name = "\improper Ivenmoth nickel"
 
 /datum/denomination/coin/crown/regalis
-	name = "\improper Imperial crown regalis"
+	name = "\improper Ivenmoth goldmoth"
 
 /obj/item/cash/imperial
 	abstract_type = /obj/item/cash/imperial
@@ -45,10 +45,10 @@
 
 /decl/stack_recipe/coin/imperial
 	currency = /decl/currency/imperial
-	name = "\improper Imperial crown"
+	name = "\improper Ivenmoth copper"
 
 /decl/stack_recipe/coin/imperial/quin
-	name = "\improper Imperial quincrown"
+	name = "\improper Ivenmoth nickel"
 
 /decl/stack_recipe/coin/imperial/huge
-	name = "\improper Imperial crown regalis"
+	name = "\improper Ivenmoth goldmoth"

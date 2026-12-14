@@ -1,11 +1,16 @@
 /area/valSal_port/outside/enclave
 	name = "Zhe Enclave"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 
 /area/valSal_port/enclave/huntershut
@@ -13,11 +18,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -26,11 +31,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -39,11 +44,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -52,11 +57,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -65,11 +70,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -78,11 +83,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -91,11 +96,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -104,11 +109,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -117,11 +122,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -130,11 +135,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
@@ -143,32 +148,32 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 	sound_env = ROOM
 
 /area/valSal_port/outside/enclave_farm
 	name = "Enclave Farm"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 
 /area/valSal_port/outside/food_farm
 	name = "Produce Farm"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/carpenter.ogg',
+		'mods/valsalia/sounds/ambience/monkeyisland.ogg',
+		'mods/valsalia/sounds/ambience/natural.ogg',
+		'mods/valsalia/sounds/ambience/rellekka.ogg',
+		'mods/valsalia/sounds/ambience/woodtick.ogg'
 	)
 
 /area/valSal_port/outside/outdoors_enclave

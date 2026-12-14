@@ -13,51 +13,102 @@
 /area/valSal_port/outside/inner_town
 	name = "Val Salian Port"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 
 /area/valSal_port/outside/outer_town
 	name = "Val Salian Outer Port"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 
 /area/valSal_port/outside/merchantcamp
 	name = "Val Salian Merchant Camp"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
 	)
 
 /area/valSal_port/outside/eastside
 	name = "Val Salian Eastside"
+	ambience = list(
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
+	)
 
 /area/valSal_port/outside/westside
 	name = "Val Salian Westside"
+	ambience = list(
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
+	)
 
 /area/valSal_port/outside/garden
 	name = "Val Salian Tavern Garden"
+	ambience = list(
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
+	)
 
 /area/valSal_port/outside/southside
 	name = "Val Salian Southside"
+	ambience = list(
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
+	)
 
 /area/valSal_port/town/general_store
 	name = "\improper General Store"
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -67,10 +118,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -80,10 +133,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -93,10 +148,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 
@@ -105,10 +162,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -118,10 +177,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -131,10 +192,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -144,10 +207,12 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'mods/valsalia/sounds/ambience/angels.ogg',
-		'mods/valsalia/sounds/ambience/dreamtown.ogg',
-		'mods/valsalia/sounds/ambience/outofbusiness.ogg',
-		'mods/valsalia/sounds/ambience/trader.ogg'
+		'mods/valsalia/sounds/ambience/bookofspells.ogg',
+		'mods/valsalia/sounds/ambience/city1.ogg',
+		'mods/valsalia/sounds/ambience/city2.ogg',
+		'mods/valsalia/sounds/ambience/medieval.ogg',
+		'mods/valsalia/sounds/ambience/stillnight.ogg',
+		'mods/valsalia/sounds/ambience/yesteryear.ogg'
 	)
 	sound_env = ROOM
 	turf_initializer = /decl/turf_initializer/spiderwebs
@@ -157,10 +222,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'sound/ambience/ambimine.ogg',
-		'mods/valsalia/sounds/ambience/capital.ogg',
-		'mods/valsalia/sounds/ambience/dungeons.ogg',
-		'sound/ambience/song_game.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
 		'mods/valsalia/sounds/ambience/tension.ogg',
 		'mods/valsalia/sounds/ambience/troubles.ogg'
 	)
@@ -172,10 +238,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'sound/ambience/ambimine.ogg',
-		'mods/valsalia/sounds/ambience/capital.ogg',
-		'mods/valsalia/sounds/ambience/dungeons.ogg',
-		'sound/ambience/song_game.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
 		'mods/valsalia/sounds/ambience/tension.ogg',
 		'mods/valsalia/sounds/ambience/troubles.ogg'
 	)
@@ -201,10 +268,11 @@
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
-		'sound/ambience/ambimine.ogg',
-		'mods/valsalia/sounds/ambience/capital.ogg',
-		'mods/valsalia/sounds/ambience/dungeons.ogg',
-		'sound/ambience/song_game.ogg',
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg',
 		'mods/valsalia/sounds/ambience/tension.ogg',
 		'mods/valsalia/sounds/ambience/troubles.ogg'
 	)
@@ -214,11 +282,11 @@
 /area/valSal_port/outside/camp
 	name = "\improper Bandit Camp"
 	ambience = list(
-		'mods/valsalia/sounds/ambience/canyon.ogg',
-		'mods/valsalia/sounds/ambience/caravans.ogg',
-		'mods/valsalia/sounds/ambience/contrasts.ogg',
-		'mods/valsalia/sounds/ambience/khans.ogg',
-		'mods/valsalia/sounds/ambience/tribe.ogg'
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
 	)
 	fishing_failure_prob = 100
 	fishing_results = list()

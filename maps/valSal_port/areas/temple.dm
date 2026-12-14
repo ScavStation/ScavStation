@@ -237,11 +237,32 @@
 
 /area/valSal_port/outside/the_bog
 	name = "The Bog"
+	ambience = list(
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
+	)
 
 /area/valSal_port/outside/courtyard
 	name = "The Courtyard"
+	ambience = list(
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
+	)
 
 /area/valSal_port/outside/fortressentrance
 	name = "The Fortress Entrance"
 	color = COLOR_GRAY40
 	is_outside = OUTSIDE_NO
+	ambience = list(
+		'mods/valsalia/sounds/ambience/nature1.ogg',
+		'mods/valsalia/sounds/ambience/nature2.ogg',
+		'mods/valsalia/sounds/ambience/nature3.ogg',
+		'mods/valsalia/sounds/ambience/nature4.ogg',
+		'mods/valsalia/sounds/ambience/nature5.ogg'
+	)

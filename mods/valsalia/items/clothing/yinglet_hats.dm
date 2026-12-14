@@ -26,6 +26,18 @@
 	icon = 'mods/valsalia/icons/clothing/head/pekhat.dmi'
 	paint_color = null
 
+/obj/item/clothing/head/yinglet/brimmed
+	name = "yinglet brimmed hat"
+	desc = "A wide brimmed hat designed to keep the sun out of your eyes. Good thing there's holes for your ears."
+	icon = 'mods/valsalia/icons/clothing/head/brimmedhat.dmi'
+	paint_color = null
+
+/obj/item/clothing/head/yinglet/pileus
+	name = "pileus"
+	desc = "A soft hat that comes up to a point. Makes you feel awful antiquated."
+	icon = 'mods/valsalia/icons/clothing/head/pileus.dmi'
+	paint_color = null
+
 /obj/item/clothing/head/yinglet/moon
 	name = "Moon Hat"
 	desc = "A hat that once belonged to someone's son."
