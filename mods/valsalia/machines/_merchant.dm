@@ -22,7 +22,7 @@
 // Layout of this file:
 //   /datum/vendor                       - all the vend/pay/buy bookkeeping
 //   get_merchant_voicelines()           - loads merchant_voicelines.txt (ambient chatter, kept out of .dm files)
-//   /obj/structure/merchant             - the static body that owns a vendor datum
+//   /mob/living/simple_animal/merchant  - the static body that owns a vendor datum
 //   /obj/abstract/landmark/merchant_post - optional timed come-and-go spawner
 
 // Buy-price tuning.
@@ -354,21 +354,11 @@
 
 
 // Ambient voicelines are kept out of the .dm files entirely - see merchant_voicelines.txt
-// (same folder as this file). Loaded once and cached; edit the .txt and restart the server
-// (no recompile needed) to pick up changes.
+// Loaded once and cached; edit the .txt and restart the server to pick up changes.
 //
 // Format: a line matching one of MERCHANT_VOICELINE_KEYS (case-insensitive, trailing ":"
 // optional) starts that merchant's section; every non-blank, non-"//" line after it belongs
-// to that merchant until the next recognised header. Lines before the first header, or under
-// an unrecognised header, are ignored. e.g.:
-//
-//   Tailor:
-//   Lovely bolts of cloth, fresh off the loom!
-//   Need a new coat? You've come to the right stall.
-//
-//   General
-//   Tools, trinkets, whatever you need.
-//
+// to that merchant until the next recognised header.
 #define MERCHANT_VOICELINE_KEYS list("tailor", "general", "apothecary", "butcher", "farmer", "roadside")
 
 var/global/list/merchant_voicelines_by_key
@@ -386,7 +376,7 @@ var/global/list/merchant_voicelines_by_key
 			text = copytext(text, 2, -1)
 	return text
 
-// Returns the list of lines for the given merchant key (see /obj/structure/merchant/voiceline_key), or null.
+// Returns the list of lines for the given merchant key (see /mob/living/simple_animal/merchant/voiceline_key), or null.
 /proc/get_merchant_voicelines(key)
 	if(isnull(global.merchant_voicelines_by_key))
 		global.merchant_voicelines_by_key = list()
@@ -411,19 +401,24 @@ var/global/list/merchant_voicelines_by_key
 
 #undef MERCHANT_VOICELINE_KEYS
 
-// /obj/structure/merchant - the static body. Subtype it (in merchant.dm)
+// /mob/living/simple_animal/merchant; the static body. Subtype it in merchant.dm
 // the bare type is abstract and shouldn't be mapped.
+// Built on mods/valsalia/mobs/_npc.dm for the optional daily schedule/wander behaviour
+// a merchant with no `schedule` set stays exactly where it was mapped
 
-/obj/structure/merchant
-	abstract_type = /obj/structure/merchant
+/mob/living/simple_animal/merchant
+	abstract_type = /mob/living/simple_animal/merchant
+	parent_type = /mob/living/simple_animal/npc // Reparented onto the schedule-capable NPC base without moving/renaming every existing merchant type path.
 	name = "merchant"
 	desc = "A weathered trader, planted behind their wares and unwilling to move from the spot."
 	icon = 'mods/valsalia/icons/mobs/merchants/general_merchant.dmi' // Default only; every concrete merchant below sets its own dedicated sheet.
 	icon_state = ICON_STATE_WORLD
 	anchored = TRUE
 	density = TRUE
+	mob_swap_flags = 0 // Don't let other simple_animals swap through a "solid" merchant.
+	mob_push_flags = 0
 	max_health = 200                     // Sturdier than furniture; a merchant shouldn't fall over to one stray hit.
-	var/vendor_name                      // Displayed name for the trade UI, defaults to the structure's name.
+	var/vendor_name                      // Displayed name for the trade UI, defaults to the mob's name.
 	var/list/vendor_products = list()    // Assoc list of items this merchant sells. Used directly when vendor_stock_pool is unset
 	var/list/vendor_stock_pool           // Optional: wider catalogue to draw a rotating selection from. vendor_prices must cover every entry.
 	var/vendor_stock_slots = 4           // How many distinct products to carry when drawing from vendor_stock_pool
@@ -442,7 +437,7 @@ var/global/list/merchant_voicelines_by_key
 	var/voiceline_cooldown = 30 SECONDS // Minimum deciseconds between ambient voicelines, so a lingering player doesn't get spammed.
 	var/tmp/next_voiceline_time = 0 // world.time of the next voiceline this merchant is allowed to say.
 
-/obj/structure/merchant/Initialize()
+/mob/living/simple_animal/merchant/Initialize()
 	. = ..()
 	shop = new(src)
 	shop.name = vendor_name || name
@@ -451,11 +446,10 @@ var/global/list/merchant_voicelines_by_key
 	shop.reagent_buy_prices = vendor_reagent_buys?.Copy()
 	shop.grow_buy_budget_from_sales = vendor_buy_budget_grows
 	roll_stock()
-	START_PROCESSING(SSobj, src)
 
 // Pick what this merchant is carrying and refill their coin. Called on spawn;
 // safe to call again later to rotate stock on the same body (travelling merchant).
-/obj/structure/merchant/proc/roll_stock()
+/mob/living/simple_animal/merchant/proc/roll_stock()
 	var/list/chosen
 	if(LAZYLEN(vendor_stock_pool))
 		chosen = list()
@@ -470,16 +464,20 @@ var/global/list/merchant_voicelines_by_key
 	shop.buy_budget = vendor_buy_budget // Always reset on reroll - sales grow the budget within a visit, but a fresh visit starts from scratch.
 	shop.build_inventory()
 
-/obj/structure/merchant/Destroy()
-	STOP_PROCESSING(SSobj, src)
+/mob/living/simple_animal/merchant/Destroy()
 	QDEL_NULL(shop)
 	. = ..()
 
 // Ambient chatter: say a random line whenever a player wanders
 // within voiceline_range, paired with voiceline_cooldown so a lingering player isn't spammed.
-/obj/structure/merchant/Process()
-	if(leaving || !voiceline_key || world.time < next_voiceline_time)
+// Also drives the schedule/wander tick from the npc base
+/mob/living/simple_animal/merchant/Life()
+	. = ..()
+	if(stat == DEAD || QDELETED(src) || leaving || !voiceline_key || world.time < next_voiceline_time)
 		return
+	var/turf/stall = get_storefront()
+	if(stall && get_dist(src, stall) > 1)
+		return // Only hawk wares at our own stall - out on the schedule we're just crowd ambience.
 	var/list/lines = get_merchant_voicelines(voiceline_key)
 	if(!length(lines))
 		return
@@ -492,12 +490,12 @@ var/global/list/merchant_voicelines_by_key
 
 // Play the "arrival" animation if the icon has that state. Called by the spawner
 // right after the body is created; a directly-mapped merchant just skips it.
-/obj/structure/merchant/proc/animate_arrival()
+/mob/living/simple_animal/merchant/proc/animate_arrival()
 	if(check_state_in_icon("arrival", icon))
 		flick("arrival", src)
 
-// Play the "leaving" animation, lock out trade, then delete the body. Idempotent.
-/obj/structure/merchant/proc/depart_and_vanish()
+// Play the "leaving" animation, lock out trade, then delete the body
+/mob/living/simple_animal/merchant/proc/depart_and_vanish()
 	if(leaving)
 		return
 	leaving = TRUE
@@ -509,47 +507,51 @@ var/global/list/merchant_voicelines_by_key
 	else
 		qdel(src)
 
-// Death: play "leaving" if the sheet has it, else "world-dead" if the sheet has it, else fall
-// back to the default structure dismantle. Either way `leaving` locks out trade right away
-/obj/structure/merchant/physically_destroyed(skip_qdel)
+// Death: play "leaving" if the sheet has it, else "world-dead" if the sheet has it
+/mob/living/simple_animal/merchant/death(gibbed)
 	if(leaving)
-		return
+		return TRUE
 	var/has_leaving_anim = check_state_in_icon("leaving", icon)
 	var/has_dead_state = check_state_in_icon("world-dead", icon)
-	if(!has_leaving_anim && !has_dead_state)
-		return ..() // No world-dead state yet for this merchant; use the default structure dismantle.
+	. = ..()
+	if(!. || (!has_leaving_anim && !has_dead_state))
+		return .
 
 	leaving = TRUE
-	set_density(FALSE)
 	SSnano.close_uis(src)
 
 	if(has_leaving_anim)
 		visible_message(SPAN_DANGER("\The [src] goes down, and is hastily dragged out of sight."))
 		flick("leaving", src)
-		addtimer(CALLBACK(src, PROC_REF(dismantle_structure)), travel_anim_time)
+		addtimer(CALLBACK(src, PROC_REF(dismantle_merchant)), travel_anim_time)
 	else
 		visible_message(SPAN_DANGER("\The [src] falls still."))
 		icon_state = "world-dead"
-		addtimer(CALLBACK(src, PROC_REF(dismantle_structure)), death_linger_time)
+		addtimer(CALLBACK(src, PROC_REF(dismantle_merchant)), death_linger_time)
 
-/obj/structure/merchant/attack_hand(mob/user)
+/mob/living/simple_animal/merchant/proc/dismantle_merchant()
+	qdel(src)
+
+/mob/living/simple_animal/merchant/attack_hand(mob/user)
+	if(user.check_intent(I_FLAG_HARM))
+		return ..() // Let a hostile bare-hand hit through as a normal unarmed attack.
 	if(leaving || !CanPhysicallyInteract(user))
 		return ..()
 	ui_interact(user)
 	return TRUE
 
 // NanoUI refreshes (SSnano.update_uis) call ui_interact on the holder, not on the
-// vendor datum - without this delegate the trade window would never re-render
+// vendor datum - without this, the trade window would never re-render
 // after it first opened, so stock counts would look frozen.
-/obj/structure/merchant/ui_interact(mob/user, ui_key = "main", datum/nanoui/ui = null, force_open = 1, datum/nanoui/master_ui = null, datum/topic_state/state = global.default_topic_state)
+/mob/living/simple_animal/merchant/ui_interact(mob/user, ui_key = "main", datum/nanoui/ui = null, force_open = 1, datum/nanoui/master_ui = null, datum/topic_state/state = global.default_topic_state)
 	return shop.ui_interact(user, ui_key, ui, force_open, master_ui, state)
 
-/obj/structure/merchant/attackby(obj/item/W, mob/user)
+/mob/living/simple_animal/merchant/attackby(obj/item/W, mob/user)
 	if(!leaving && shop.attackby(W, user))
 		return TRUE
 	return ..()
 
-/obj/structure/merchant/OnTopic(mob/user, list/href_list, datum/topic_state/state)
+/mob/living/simple_animal/merchant/OnTopic(mob/user, list/href_list, datum/topic_state/state)
 	. = shop.OnTopic(user, href_list, state)
 	if(. == TOPIC_NOACTION)
 		return ..()
@@ -562,12 +564,12 @@ var/global/list/merchant_voicelines_by_key
 
 /obj/abstract/landmark/merchant_post
 	name = "merchant post"
-	var/merchant_type = /obj/structure/merchant/roadside  // Merchant body to spawn here.
+	var/merchant_type = /mob/living/simple_animal/merchant/roadside  // Merchant body to spawn here.
 	var/present_time = 15 MINUTES    // How long the merchant stays each visit.
 	var/absent_time = 10 MINUTES     // How long the spot sits empty between visits.
 	var/first_delay = 1 MINUTE       // Wait before the first arrival, so posts don't all pop at once on roundstart
 	var/start_present = FALSE        // Set to skip the opening wait and have the merchant present from the start
-	var/obj/structure/merchant/active_merchant
+	var/mob/living/simple_animal/merchant/active_merchant
 
 /obj/abstract/landmark/merchant_post/Initialize()
 	. = ..()
