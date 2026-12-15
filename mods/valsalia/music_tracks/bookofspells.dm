@@ -1,5 +1,5 @@
-/decl/music_track/angels
-	artist = "Mark Morgan"
-	title = "City of Lost Angels"
-	song = 'mods/valsalia/sounds/ambience/angels.ogg'
+/decl/music_track/bookofspells
+	artist = "Ian Taylor"
+	title = "Book of Spells"
+	song = 'mods/valsalia/sounds/ambience/bookofspells.ogg'
 	license = /decl/license/grandfathered
