@@ -1,7 +1,7 @@
 // Merchant objects
 //
-// TO ADD A MERCHANT: subtype /obj/structure/merchant and set some of:
-//   vendor_name        - name shown on the trade UI (defaults to the structure name)
+// TO ADD A MERCHANT: subtype /mob/living/simple_animal/merchant and set some of:
+//   vendor_name        - name shown on the trade UI (defaults to the mob's name)
 //   vendor_products    - fixed stock
 //   vendor_stock_pool  - a wider catalogue; each visit shows vendor_stock_slots
 //                        of these picked at random (vendor_stock_slots defaults to 4)
@@ -16,7 +16,10 @@
 // instead of the merchant itself, and point its merchant_type at your merchant.
 // Tunable on the landmark: present_time, absent_time, first_delay, start_present.
 
-/obj/structure/merchant/tailor
+/mob/living/simple_animal/merchant/tailor
+	home_tag = "tailor_home"
+	business_tag = "tailor_business"
+	schedule = list("sunrise" = "home", "daytime" = "business", "sunset" = "inn_seat", "night" = "home") // Daytime (left out) = at the stall
 	name = "trade-post tailor"
 	desc = "A fat short man offering nice clothes, and rope? And lamp oil? But not bombs...."
 	icon = 'mods/valsalia/icons/mobs/merchants/tailor_merchant.dmi'
@@ -86,7 +89,10 @@
 		/obj/item/clothing/head/collectable/wizard         = 20
 	)
 
-/obj/structure/merchant/general
+/mob/living/simple_animal/merchant/general
+	home_tag = "general_home"
+	business_tag = "general_business"
+	schedule = list("sunrise" = "home", "daytime" = "business", "sunset" = "town_outside", "night" = "home") // Daytime (left out) = at the stall
 	name = "trade-post general store"
 	desc = "A well organized woman watching over her wares with a friendly smile."
 	icon = 'mods/valsalia/icons/mobs/merchants/general_merchant.dmi'
@@ -176,7 +182,10 @@
 	vendor_buy_budget = 600
 	vendor_buy_budget_grows = TRUE // every sale tops the till back up, on top of the starting 600.
 
-/obj/structure/merchant/apothecary
+/mob/living/simple_animal/merchant/apothecary
+	home_tag = "apothecary_home"
+	business_tag = "apothecary_business"
+	schedule = list("sunrise" = "home", "daytime" = "business", "sunset" = "lord_home", "night" = "home") // Daytime (left out) = at the stall
 	name = "trade-post apothecary"
 	desc = "Wearing gloves slightly tinged from fire and suffering from early arthritis, this man offers a variety of herbs and potions."
 	icon = 'mods/valsalia/icons/mobs/merchants/apothecary_merchant.dmi'
@@ -218,7 +227,10 @@
 		/obj/item/stack/medical/splint/crafted/five     = 8
 	)
 
-/obj/structure/merchant/butcher
+/mob/living/simple_animal/merchant/butcher
+	home_tag = "butcher_home"
+	business_tag = "butcher_business"
+	schedule = list("sunrise" = "home", "daytime" = "business", "sunset" = "inn_seat", "night" = "home") // Daytime (left out) = at the stall
 	name = "trade-post butcher"
 	desc = "A blood-stained apron hangs from this man's neck as the smell of fresh meat wafts around him."
 	icon = 'mods/valsalia/icons/mobs/merchants/butcher_merchant.dmi'
@@ -252,7 +264,10 @@
 		/obj/item/stack/material/bow_ammo/arrow/iron          = 4
 	)
 
-/obj/structure/merchant/farmer
+/mob/living/simple_animal/merchant/farmer
+	home_tag = "farmer_home"
+	business_tag = "farmer_business"
+	schedule = list("sunrise" = "home", "daytime" = "business", "sunset" = "inn", "night" = "home") // Daytime (left out) = at the stall
 	name = "trade-post farmer"
 	desc = "A weathered looking man stands against the harsh sun and wind, seeds falling from his pocket."
 	icon = 'mods/valsalia/icons/mobs/merchants/farmer_merchant.dmi'
@@ -314,7 +329,7 @@
 
 // A wandering merchant: carries a shifting handful of oddments, cheap, and it buys.
 // Meant to be placed via /obj/abstract/landmark/merchant_post/roadside, not mapped directly.
-/obj/structure/merchant/roadside
+/mob/living/simple_animal/merchant/roadside
 	name = "roadside pedlar"
 	desc = "A hunched baxxid with a blanket of oddments spread on the ground, all covered in lots of dirt."
 	icon = 'mods/valsalia/icons/mobs/merchants/travelling_merchant.dmi'
@@ -420,4 +435,4 @@
 // Map this where the roadside pedlar should appear; he cycles in and out on his own.
 /obj/abstract/landmark/merchant_post/roadside
 	name = "roadside pedlar post"
-	merchant_type = /obj/structure/merchant/roadside
+	merchant_type = /mob/living/simple_animal/merchant/roadside
