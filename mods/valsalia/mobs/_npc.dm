@@ -260,7 +260,14 @@
 	if(!goal)
 		return
 	walking = TRUE
+	// Planned in its own call: npc_walk_to() is reached from Life(), which must never sleep, and the
+	// pathfinder is allowed to (it can spread big searches over several ticks).
+	INVOKE_ASYNC(src, PROC_REF(plan_route), goal)
+
+/mob/living/simple_animal/npc/proc/plan_route(turf/goal)
 	var/list/path = find_path_astar(get_turf(src), goal, TYPE_PROC_REF(/turf, npc_walkable_cardinals), TYPE_PROC_REF(/turf, npc_path_cost), 0, max_path_length)
+	if(QDELETED(src) || !walking || walk_destination != goal)
+		return // Sent somewhere else (or stopped) while planning - this route is stale.
 	if(length(path) > 1)
 		path.Cut(1, 2) // First entry is the turf we're already standing on.
 		walk_path = path
