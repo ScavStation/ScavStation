@@ -327,6 +327,316 @@
 		/obj/item/food/processed_grown/slice/large/watermelon = 3
 	)
 
+// The innkeeper never leaves the inn. Their day is spent between the kitchen and the bar, and at night
+// they take whichever inn bed is free and sleep in it (no trading while asleep).
+//   innkeeper_bar     - behind the bar; their "business"/storefront spot.
+//   innkeeper_kitchen - by the stove, oven and pantry. Place several; one is picked each time.
+//   inn_bed           - one per bed; a seat, so only one sleeper per bed. Falls back to the kitchen.
+/mob/living/simple_animal/merchant/innkeeper
+	home_tag = "inn_bed"
+	business_tag = "innkeeper_bar"
+	schedule = list(
+		"sunrise" = "innkeeper_kitchen",
+		"daytime" = list("business", "innkeeper_kitchen"), // Drifts between the bar and the kitchen through the day.
+		"sunset"  = "business",                             // The evening rush - stays behind the bar.
+		"night"   = "home"                                  // A free inn bed.
+	)
+	schedule_reroll_interval = 5 MINUTES
+	name = "innkeeper"
+	desc = "A stout, apron-clad sort with flour on their sleeves and a rag over one shoulder."
+	icon = 'mods/valsalia/icons/mobs/merchants/general_merchant.dmi' // Placeholder until the innkeeper's own sheet is in.
+	icon_state = ICON_STATE_WORLD
+	vendor_name = "The Inn"
+	voiceline_key = "innkeeper"
+	vendor_products = list(
+		// Bread and baking
+		/obj/item/food/sliceable/bread                         = 4,
+		/obj/item/food/bun                                     = 8,
+		/obj/item/food/flatbread                               = 8,
+		/obj/item/food/muffin                                  = 6,
+		/obj/item/food/cookie                                  = 8,
+		// Dairy and eggs
+		/obj/item/food/dairy/cheese/wedge                      = 6,
+		/obj/item/food/dairy/cheese/wheel                      = 2,
+		/obj/item/food/boiledegg                               = 8,
+		/obj/item/food/friedegg                                = 6,
+		// Meat and fish
+		/obj/item/food/sausage                                 = 8,
+		/obj/item/food/fatsausage                              = 6,
+		/obj/item/food/jerky/meat                              = 8,
+		/obj/item/food/plainsteak                              = 4,
+		/obj/item/food/meatsteak/grilled                       = 4,
+		/obj/item/food/butchery/meat/fish/grilled              = 4,
+		/obj/item/food/loadedbakedpotato                       = 5,
+		// Pies and sweets
+		/obj/item/food/meatpie                                 = 4,
+		/obj/item/food/applepie                                = 3,
+		/obj/item/food/cherrypie                               = 3,
+		/obj/item/food/appletart                               = 4,
+		/obj/item/food/sliceable/pumpkinpie                    = 2,
+		// Soups and stews
+		/obj/item/chems/glass/bowl/mapped/stew/tavern          = 6,
+		/obj/item/chems/glass/bowl/mapped/vegetable/tavern     = 6,
+		/obj/item/chems/glass/bowl/mapped/mushroom/tavern      = 4,
+		/obj/item/chems/glass/bowl/mapped/nettle/tavern        = 4,
+		/obj/item/chems/glass/bowl/mapped/meatball/tavern      = 4,
+		/obj/item/chems/glass/bowl/mapped/beet/tavern          = 4,
+		// Drink
+		/obj/item/chems/glass/handmade/mug/wood/tavern/ale     = 10,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/mead    = 8,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/cider   = 8,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/perry   = 6,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/kvass   = 6,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/milk    = 8,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/tea     = 8,
+		/obj/item/chems/glass/handmade/bottle/beer/tavern      = 6,
+		/obj/item/chems/glass/handmade/bottle/tall/wine/tavern = 4,
+		/obj/item/chems/glass/handmade/bottle/wide/whiskey/tavern = 2
+	)
+	vendor_prices = list(
+		/obj/item/food/sliceable/bread                         = 4,
+		/obj/item/food/bun                                     = 1,
+		/obj/item/food/flatbread                               = 1,
+		/obj/item/food/muffin                                  = 2,
+		/obj/item/food/cookie                                  = 1,
+		/obj/item/food/dairy/cheese/wedge                      = 3,
+		/obj/item/food/dairy/cheese/wheel                      = 12,
+		/obj/item/food/boiledegg                               = 1,
+		/obj/item/food/friedegg                                = 2,
+		/obj/item/food/sausage                                 = 2,
+		/obj/item/food/fatsausage                              = 3,
+		/obj/item/food/jerky/meat                              = 2,
+		/obj/item/food/plainsteak                              = 5,
+		/obj/item/food/meatsteak/grilled                       = 6,
+		/obj/item/food/butchery/meat/fish/grilled              = 4,
+		/obj/item/food/loadedbakedpotato                       = 3,
+		/obj/item/food/meatpie                                 = 6,
+		/obj/item/food/applepie                                = 6,
+		/obj/item/food/cherrypie                               = 6,
+		/obj/item/food/appletart                               = 3,
+		/obj/item/food/sliceable/pumpkinpie                    = 7,
+		/obj/item/chems/glass/bowl/mapped/stew/tavern          = 4,
+		/obj/item/chems/glass/bowl/mapped/vegetable/tavern     = 3,
+		/obj/item/chems/glass/bowl/mapped/mushroom/tavern      = 3,
+		/obj/item/chems/glass/bowl/mapped/nettle/tavern        = 2,
+		/obj/item/chems/glass/bowl/mapped/meatball/tavern      = 4,
+		/obj/item/chems/glass/bowl/mapped/beet/tavern          = 3,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/ale     = 2,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/mead    = 3,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/cider   = 2,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/perry   = 2,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/kvass   = 2,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/milk    = 1,
+		/obj/item/chems/glass/handmade/mug/wood/tavern/tea     = 1,
+		/obj/item/chems/glass/handmade/bottle/beer/tavern      = 5,
+		/obj/item/chems/glass/handmade/bottle/tall/wine/tavern = 8,
+		/obj/item/chems/glass/handmade/bottle/wide/whiskey/tavern = 10
+	)
+	/// TRUE while tucked up in an inn bed for the night.
+	var/asleep = FALSE
+
+	// --- Cleaning (see the procs further down) ---
+	/// How often to look around the inn for a fresh mess while awake.
+	var/clean_check_interval = 30 SECONDS
+	/// How long scrubbing up a single mess takes.
+	var/clean_time = 4 SECONDS
+	var/tmp/next_clean_check = 0
+	/// The mess we're walking to or scrubbing.
+	var/tmp/obj/effect/decal/cleanable/cleaning_target
+	/// TRUE while actually scrubbing (stood next to the mess).
+	var/tmp/scrubbing = FALSE
+	/// Messes we couldn't reach, skipped until this list is cleared (every few minutes).
+	var/tmp/list/unreachable_messes
+	var/tmp/next_unreachable_reset = 0
+
+// Reaching a bed during the night: lie down and sleep. Reaching a mess: clean it.
+/mob/living/simple_animal/merchant/innkeeper/on_arrived()
+	..()
+	if(cleaning_target)
+		start_scrubbing()
+		return
+	if(current_schedule_period == "night" && (locate(/obj/structure/bed) in get_turf(src)))
+		fall_asleep()
+
+// Any walk (morning, a full bed, being moved on) gets them up first.
+/mob/living/simple_animal/merchant/innkeeper/npc_walk_to(atom/dest, replanning = FALSE)
+	wake_up()
+	return ..()
+
+/mob/living/simple_animal/merchant/innkeeper/proc/fall_asleep()
+	if(asleep)
+		return
+	asleep = TRUE
+	SSnano.close_uis(src)
+	icon_rotation = 90 // No lying-down sprite on the merchant sheets, so tip the standing one over.
+	update_transform()
+	visible_message(SPAN_NOTICE("\The [src] settles into bed and is soon snoring softly."))
+
+/mob/living/simple_animal/merchant/innkeeper/proc/wake_up()
+	if(!asleep)
+		return
+	asleep = FALSE
+	icon_rotation = 0
+	update_transform()
+	visible_message(SPAN_NOTICE("\The [src] yawns, stretches and climbs out of bed."))
+
+/mob/living/simple_animal/merchant/innkeeper/attack_hand(mob/user)
+	if(asleep && !user.check_intent(I_FLAG_HARM))
+		to_chat(user, SPAN_NOTICE("\The [src] is fast asleep. Best come back in the morning."))
+		return TRUE
+	return ..()
+
+/mob/living/simple_animal/merchant/innkeeper/attackby(obj/item/W, mob/user)
+	if(asleep && !user.check_intent(I_FLAG_HARM))
+		to_chat(user, SPAN_NOTICE("\The [src] is fast asleep. Best come back in the morning."))
+		return TRUE
+	return ..()
+
+/mob/living/simple_animal/merchant/innkeeper/get_examine_strings(mob/user, distance, infix, suffix)
+	. = ..()
+	if(asleep)
+		. += SPAN_NOTICE("They're fast asleep.")
+	else if(scrubbing)
+		. += SPAN_NOTICE("They're busy scrubbing up a mess.")
+
+// --- Cleaning ---------------------------------------------------------------------------------
+// While awake (never at night), the innkeeper keeps an eye out for messes inside the inn - only the
+// area their bar spot is in, never outside it. They walk over, scrub it up, then go back to whatever
+// the schedule has them doing. They stay open for trade the whole time: anyone next to them can still shop.
+// Dirt and filth mapped into the inn on purpose is left alone; only messes made during the round count.
+
+/obj/effect/decal/cleanable
+	/// TRUE for decals placed on the map (set dressing), as opposed to messes made during the round.
+	var/mapped_mess = FALSE
+
+/obj/effect/decal/cleanable/Initialize(ml, _age)
+	if(ml)
+		mapped_mess = TRUE
+	return ..()
+
+/mob/living/simple_animal/merchant/innkeeper/Life()
+	. = ..()
+	if(stat == DEAD || QDELETED(src) || leaving)
+		return
+	handle_cleaning()
+
+/mob/living/simple_animal/merchant/innkeeper/Destroy()
+	cleaning_target = null
+	unreachable_messes = null
+	return ..()
+
+/// The area the innkeeper keeps clean: wherever their bar spot is.
+/mob/living/simple_animal/merchant/innkeeper/proc/get_inn_area()
+	var/turf/bar = get_storefront()
+	return bar ? get_area(bar) : get_area(src)
+
+/mob/living/simple_animal/merchant/innkeeper/proc/is_cleanable_mess(obj/effect/decal/cleanable/mess, area/inn)
+	return istype(mess) && !QDELETED(mess) && !mess.mapped_mess && isturf(mess.loc) && get_area(mess) == inn && !(mess in unreachable_messes)
+
+/mob/living/simple_animal/merchant/innkeeper/proc/handle_cleaning()
+	if(asleep || scrubbing)
+		return
+	var/area/inn = get_inn_area()
+
+	if(cleaning_target)
+		// The mess vanished (someone else cleaned it, it dried up...) - stop and get back to work.
+		if(!is_cleanable_mess(cleaning_target, inn))
+			finish_cleaning_trip()
+			return
+		// Got there.
+		if(get_dist(src, cleaning_target) <= 1)
+			start_scrubbing()
+			return
+		// Gave up on the walk (blocked for good) - skip that mess for a while.
+		if(!walking)
+			LAZYDISTINCTADD(unreachable_messes, cleaning_target)
+			finish_cleaning_trip()
+		return
+
+	if(current_schedule_period == "night" || walking || world.time < next_clean_check)
+		return
+	next_clean_check = world.time + clean_check_interval
+	if(world.time >= next_unreachable_reset)
+		unreachable_messes = null
+		next_unreachable_reset = world.time + 5 MINUTES
+
+	// Nearest fresh mess in the inn.
+	var/obj/effect/decal/cleanable/nearest
+	var/nearest_dist
+	for(var/obj/effect/decal/cleanable/mess in inn)
+		if(!is_cleanable_mess(mess, inn))
+			continue
+		var/dist = get_dist(src, mess)
+		if(!nearest || dist < nearest_dist)
+			nearest = mess
+			nearest_dist = dist
+	if(!nearest)
+		return
+
+	cleaning_target = nearest
+	if(nearest_dist <= 1)
+		start_scrubbing()
+		return
+	// Walk onto the mess, or next to it if it's somewhere we can't stand (under a table, say).
+	var/turf/mess_turf = get_turf(nearest)
+	var/turf/dest = npc_turf_standable(mess_turf) ? mess_turf : null
+	if(!dest)
+		for(var/dir in global.cardinal)
+			var/turf/T = get_step(mess_turf, dir)
+			if(npc_turf_standable(T) && get_area(T) == inn)
+				dest = T
+				break
+	if(!dest)
+		LAZYDISTINCTADD(unreachable_messes, nearest)
+		cleaning_target = null
+		return
+	npc_walk_to(dest)
+
+/mob/living/simple_animal/merchant/innkeeper/proc/start_scrubbing()
+	if(scrubbing || !cleaning_target)
+		return
+	scrubbing = TRUE
+	if(get_turf(cleaning_target) != get_turf(src))
+		set_dir(get_dir(src, cleaning_target))
+	visible_message(SPAN_NOTICE("\The [src] pulls the rag off their shoulder and starts scrubbing at \the [cleaning_target]."))
+	addtimer(CALLBACK(src, PROC_REF(finish_scrubbing)), clean_time)
+
+/mob/living/simple_animal/merchant/innkeeper/proc/finish_scrubbing()
+	if(QDELETED(src))
+		return
+	scrubbing = FALSE
+	if(stat != DEAD && !asleep && cleaning_target && !QDELETED(cleaning_target) && get_dist(src, cleaning_target) <= 1)
+		var/turf/T = get_turf(cleaning_target)
+		visible_message(SPAN_NOTICE("\The [src] wipes up \the [cleaning_target]."))
+		qdel(cleaning_target)
+		T?.clean() // Blood and the like left on the floor itself.
+		next_clean_check = world.time + 5 SECONDS // Glance around again soon - messes rarely come alone.
+	finish_cleaning_trip()
+
+/// Done with (or giving up on) a mess: head back to wherever the schedule has us.
+/mob/living/simple_animal/merchant/innkeeper/proc/finish_cleaning_trip()
+	cleaning_target = null
+	scrubbing = FALSE
+	if(current_anchor && get_turf(src) != get_turf(current_anchor))
+		npc_walk_to(current_anchor)
+
+// While off cleaning, don't let the usual "get back to your post"/wander logic pull us away mid-job.
+// A new schedule period still takes over as soon as the job is done.
+/mob/living/simple_animal/merchant/innkeeper/update_schedule(force = FALSE)
+	if(cleaning_target)
+		return
+	return ..()
+
+/mob/living/simple_animal/merchant/innkeeper/check_off_post()
+	if(cleaning_target)
+		return
+	return ..()
+
+/mob/living/simple_animal/merchant/innkeeper/handle_wander()
+	if(cleaning_target)
+		return
+	return ..()
+
 // A wandering merchant: carries a shifting handful of oddments, cheap, and it buys.
 // Meant to be placed via /obj/abstract/landmark/merchant_post/roadside, not mapped directly.
 /mob/living/simple_animal/merchant/roadside

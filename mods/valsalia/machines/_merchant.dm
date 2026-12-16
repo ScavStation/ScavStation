@@ -359,7 +359,7 @@
 // Format: a line matching one of MERCHANT_VOICELINE_KEYS (case-insensitive, trailing ":"
 // optional) starts that merchant's section; every non-blank, non-"//" line after it belongs
 // to that merchant until the next recognised header.
-#define MERCHANT_VOICELINE_KEYS list("tailor", "general", "apothecary", "butcher", "farmer", "roadside")
+#define MERCHANT_VOICELINE_KEYS list("tailor", "general", "apothecary", "butcher", "farmer", "innkeeper", "roadside")
 
 var/global/list/merchant_voicelines_by_key
 
