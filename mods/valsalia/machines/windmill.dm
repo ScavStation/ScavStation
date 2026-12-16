@@ -13,6 +13,8 @@
 //   - Load wheat into it by hand, or tip in a whole plant satchel.
 //   - Click it with an empty hand to release (or set) the brake. Once running it grinds one grain per cycle by itself,
 //     until the grain runs out, the flour store is full, or someone sets the brake.
+//   - It only turns while the wind is up (see "Wind" below). In still air the brake stays off but the sails hang
+//     slack, and it picks up again by itself when the breeze returns.
 //   - Use any open container (a flour sack, bowl, beaker) on it to scoop out flour.
 //   - Wrench or hammer: work a part loose. Use a part on the mill to fit it again.
 //   - A loose part is upgraded by using a stack of the right material on it, e.g. axle + 5 iron -> iron-banded axle.
@@ -20,11 +22,11 @@
 // Mill parts
 /obj/item/windmill_part
 	abstract_type       = /obj/item/windmill_part
-	icon                = 'icons/obj/kitchen.dmi' // TODO: dedicated windmill part sprites.
-	icon_state          = "rgrinder"
+	icon                = 'mods/valsalia/icons/windmill/axle.dmi' // Each part sets its own sheet below.
+	icon_state          = ICON_STATE_WORLD
 	w_class             = ITEM_SIZE_LARGE
 	material            = /decl/material/solid/organic/wood/oak
-	material_alteration = MAT_FLAG_ALTERATION_COLOR
+	material_alteration = MAT_FLAG_ALTERATION_NONE // Dedicated sprites - don't tint them by material.
 
 	// Current tier, 1 to length(tier_names).
 	var/tier = 1
@@ -120,6 +122,7 @@
 // Axle: speed
 
 /obj/item/windmill_part/axle
+	icon       = 'mods/valsalia/icons/windmill/axle.dmi'
 	tier_names = list("wooden axle", "iron-banded axle", "steel axle")
 	tier_descs = list(
 		"A squared timber shaft that carries the sails' turning force down to the stones.",
@@ -142,6 +145,7 @@
 // Grinding stone: output
 
 /obj/item/windmill_part/grindstone
+	icon       = 'mods/valsalia/icons/windmill/grindstone.dmi'
 	material   = /decl/material/solid/stone/sandstone
 	tier_names = list("sandstone grinding stone", "granite grinding stone", "steel-hooped grinding stone")
 	tier_descs = list(
@@ -165,6 +169,7 @@
 // Hopper: storage
 
 /obj/item/windmill_part/hopper
+	icon       = 'mods/valsalia/icons/windmill/hopper.dmi'
 	tier_names = list("small hopper", "large hopper", "iron-bound hopper")
 	tier_descs = list(
 		"A small wooden funnel for the grain, with a little bin underneath to catch the flour.",
@@ -193,8 +198,9 @@
 /obj/machinery/unpowered/windmill
 	name       = "windmill"
 	desc       = "A squat mill house with sail arms turning overhead. Grain goes in the hopper, flour comes out the bin."
-	icon       = 'icons/obj/kitchen.dmi' // TODO: dedicated windmill sprite.
-	icon_state = "rgrinder"
+	icon       = 'mods/valsalia/icons/windmill/windmill.dmi'
+	icon_state = ICON_STATE_WORLD
+	pixel_x    = -16 // 64px wide sprite, centred over its tile.
 	density    = TRUE
 	anchored   = TRUE
 	layer      = BELOW_OBJ_LAYER
@@ -209,10 +215,23 @@
 	var/list/obj/item/grain = list()
 	// Units of flour milled and waiting to be collected.
 	var/stored_flour = 0
-	// TRUE while the brake is off and the stones are turning.
+	// TRUE while the brake is off. The stones only actually turn while there's wind as well.
 	var/milling = FALSE
 	// Tier the parts start at.
 	var/starting_tier = 1
+	// How often to check again for wind while the brake is off but the air is still.
+	var/wind_check_interval = 10 SECONDS
+
+	// Sail animation. "world_on" is the looping spin, and its first frame is the same picture as the
+	// resting "world" state. So when the sails stop, we keep spinning to the end of the current turn and
+	// swap to "world" exactly as the loop comes back round to frame 1
+	var/spin_cycle_time = 5
+	// TRUE while the sails should be turning.
+	var/tmp/sails_turning = FALSE
+	// TRUE while the sails are finishing their last turn before resting.
+	var/tmp/sails_coasting = FALSE
+	// world.time the spin animation started, used to work out where in its turn it is.
+	var/tmp/spin_started = 0
 
 /obj/machinery/unpowered/windmill/Initialize()
 	. = ..()
@@ -232,7 +251,37 @@
 	return ..()
 
 /obj/machinery/unpowered/windmill/on_update_icon()
-	icon_state = milling ? "[initial(icon_state)]_grinding" : initial(icon_state)
+	// Assigning the same state again doesn't restart the animation, so this is safe to call mid-spin.
+	icon_state = (sails_turning || sails_coasting) ? "[ICON_STATE_WORLD]_on" : ICON_STATE_WORLD
+
+/// Starts the sails turning, or lets them coast to a stop at the end of their current turn.
+/obj/machinery/unpowered/windmill/proc/set_sails_turning(turning)
+	if(turning == sails_turning)
+		return
+	sails_turning = turning
+	if(turning)
+		// If they were still coasting, the animation never stopped: keep its timing so there's no jump.
+		if(!sails_coasting)
+			spin_started = world.time
+		sails_coasting = FALSE
+		update_icon()
+		return
+	// Work out how far through the current turn the animation is, and rest when it comes back to frame 1.
+	var/elapsed = world.time - spin_started
+	var/into_turn = elapsed - floor(elapsed / spin_cycle_time) * spin_cycle_time
+	var/remaining = into_turn > 0 ? spin_cycle_time - into_turn : 0
+	if(remaining <= 0)
+		sails_coasting = FALSE
+		update_icon()
+		return
+	sails_coasting = TRUE
+	addtimer(CALLBACK(src, PROC_REF(finish_coasting)), remaining, TIMER_UNIQUE | TIMER_OVERRIDE)
+
+/obj/machinery/unpowered/windmill/proc/finish_coasting()
+	if(QDELETED(src) || sails_turning)
+		return // The wind picked back up before they came to rest - they're still spinning.
+	sails_coasting = FALSE
+	update_icon()
 
 /obj/machinery/unpowered/windmill/proc/get_installed_parts()
 	. = list()
@@ -278,7 +327,12 @@
 		. += SPAN_NOTICE("It has \a [part]. [part.describe_stats()]")
 	if(hopper)
 		. += SPAN_NOTICE("The hopper holds [length(grain)]/[get_grain_capacity()] grains and [round(stored_flour)]/[get_flour_capacity()] units of flour.")
-	. += milling ? SPAN_NOTICE("The brake is off and the stones are turning.") : SPAN_NOTICE("The brake is on.")
+	if(!milling)
+		. += SPAN_NOTICE("The brake is on.")
+	else if(sails_turning)
+		. += SPAN_NOTICE("The brake is off and the sails are turning in the breeze.")
+	else
+		. += SPAN_NOTICE("The brake is off, but the air is still and the sails hang slack.")
 
 // Interaction
 /obj/machinery/unpowered/windmill/physical_attack_hand(mob/user)
@@ -291,10 +345,16 @@
 		return TRUE
 	if(!can_mill(user))
 		return TRUE
-	user.visible_message(
-		SPAN_NOTICE("\The [user] releases \the [src]'s brake and the stones begin to turn."),
-		SPAN_NOTICE("You release \the [src]'s brake and the stones begin to turn.")
-	)
+	if(is_windmill_wind_blowing())
+		user.visible_message(
+			SPAN_NOTICE("\The [user] releases \the [src]'s brake and the sails catch the wind."),
+			SPAN_NOTICE("You release \the [src]'s brake and the sails catch the wind.")
+		)
+	else
+		user.visible_message(
+			SPAN_NOTICE("\The [user] releases \the [src]'s brake, but the sails hang still."),
+			SPAN_NOTICE("You release \the [src]'s brake, but there's no wind to turn the sails. They'll start once the breeze picks up.")
+		)
 	start_milling()
 	return TRUE
 
@@ -514,24 +574,40 @@
 
 /obj/machinery/unpowered/windmill/proc/start_milling()
 	milling = TRUE
-	update_icon()
-	playsound(loc, 'sound/machines/grinder.ogg', 40, TRUE)
-	addtimer(CALLBACK(src, PROC_REF(mill_cycle)), axle.get_cycle_time(), TIMER_UNIQUE | TIMER_OVERRIDE)
+	var/windy = is_windmill_wind_blowing()
+	set_sails_turning(windy)
+	if(windy)
+		playsound(loc, 'sound/machines/grinder.ogg', 40, TRUE)
+	addtimer(CALLBACK(src, PROC_REF(mill_cycle)), windy ? axle.get_cycle_time() : wind_check_interval, TIMER_UNIQUE | TIMER_OVERRIDE)
 
 /obj/machinery/unpowered/windmill/proc/stop_milling(message)
 	if(!milling)
 		return
 	milling = FALSE
-	update_icon()
+	set_sails_turning(FALSE)
 	if(message)
 		visible_message(SPAN_NOTICE(message))
 
-// Grinds one grain, then queues the next cycle if there's more to do.
+// Grinds one grain if the wind is up, then queues the next cycle if there's more to do.
 /obj/machinery/unpowered/windmill/proc/mill_cycle()
 	if(!milling || QDELETED(src))
 		return
 	if(!can_mill())
 		stop_milling(length(grain) ? "\The [src]'s flour bin is full and the stones grind to a halt." : "\The [src]'s hopper runs empty and the stones grind to a halt.")
+		return
+
+	// Still air: the sails wind down and nothing gets ground. Check again for a breeze in a bit.
+	if(!is_windmill_wind_blowing())
+		if(sails_turning)
+			visible_message(SPAN_NOTICE("The wind dies away and \the [src]'s sails slow to a stop."))
+		set_sails_turning(FALSE)
+		addtimer(CALLBACK(src, PROC_REF(mill_cycle)), wind_check_interval, TIMER_UNIQUE | TIMER_OVERRIDE)
+		return
+	if(!sails_turning)
+		visible_message(SPAN_NOTICE("A breeze picks up and \the [src]'s sails creak back into motion."))
+		set_sails_turning(TRUE)
+		// The stones need a full turn of the axle before the first grain is done.
+		addtimer(CALLBACK(src, PROC_REF(mill_cycle)), axle.get_cycle_time(), TIMER_UNIQUE | TIMER_OVERRIDE)
 		return
 
 	var/obj/item/thing = grain[1]
@@ -544,6 +620,22 @@
 		return
 	playsound(loc, 'sound/machines/grinder.ogg', 40, TRUE)
 	addtimer(CALLBACK(src, PROC_REF(mill_cycle)), axle.get_cycle_time(), TIMER_UNIQUE | TIMER_OVERRIDE)
+
+// Wind
+// A passive breeze that every windmill shares, separate from the real weather system. It rolls whether the
+// wind is up every few minutes - most of the time it is - and is only worked out when a mill asks, so it
+// costs nothing while no mill is running.
+var/global/windmill_wind_blowing = TRUE
+var/global/windmill_wind_next_change = 0
+/// Chance (percent) that each roll comes up windy.
+var/global/windmill_wind_chance = 75
+
+/proc/is_windmill_wind_blowing()
+	if(world.time >= global.windmill_wind_next_change)
+		global.windmill_wind_blowing = prob(global.windmill_wind_chance)
+		// Calm spells are shorter than windy ones, so a still mill doesn't sit idle for long.
+		global.windmill_wind_next_change = world.time + (global.windmill_wind_blowing ? rand(4, 10) MINUTES : rand(1, 4) MINUTES)
+	return global.windmill_wind_blowing
 
 // Map variants
 /obj/machinery/unpowered/windmill/improved
