@@ -3,12 +3,45 @@
 /obj/structure/flora/bush/fernybush,
 /turf/floor/grass,
 /area/valSal_port/outside/southside)
+"ab" = (
+/obj/structure/wall_sconce/lantern{
+	dir = 4
+	},
+/mob/living/simple_animal/merchant/innkeeper,
+/obj/abstract/landmark/npc_waypoint/innkeeper_bar,
+/obj/abstract/landmark/npc_facing/west,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
 "ac" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/abstract/landmark/npc_waypoint/tailor_business,
 /obj/abstract/landmark/npc_facing/south,
 /turf/floor/carpet/rustic,
 /area/valSal_port/town/house)
+"ad" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/filth,
+/obj/abstract/landmark/npc_waypoint/innkeeper_kitchen,
+/obj/abstract/landmark/npc_facing/west,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
+"ae" = (
+/obj/effect/decal/cleanable/filth,
+/obj/abstract/landmark/npc_waypoint/innkeeper_kitchen,
+/obj/abstract/landmark/npc_facing/west,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
+"af" = (
+/obj/abstract/landmark/npc_waypoint/innkeeper_kitchen,
+/obj/abstract/landmark/npc_facing/south,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
+"ag" = (
+/obj/item/bedsheet/yellowed,
+/obj/structure/bed/simple/ebony,
+/obj/abstract/landmark/npc_waypoint/inn_bed,
+/turf/floor/wood,
+/area/valSal_port/town/general_store)
 "ak" = (
 /obj/structure/flora/tree/hardwood/mahogany,
 /obj/structure/flora/bush/brflowers,
@@ -1751,11 +1784,6 @@
 "yN" = (
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
-"yR" = (
-/obj/item/bedsheet/yellowed,
-/obj/structure/bed/simple/ebony,
-/turf/floor/wood,
-/area/valSal_port/town/general_store)
 "yS" = (
 /obj/structure/working/butter_churn/walnut,
 /turf/floor/wood,
@@ -3338,12 +3366,6 @@
 "Wo" = (
 /turf/wall/natural/basalt/valSal_port,
 /area/valSal_port/town/den)
-"Ws" = (
-/obj/structure/wall_sconce/lantern{
-	dir = 4
-	},
-/turf/floor/wood,
-/area/valSal_port/town/general_store)
 "Wx" = (
 /turf/floor/grass,
 /area/valSal_port/outside/southside)
@@ -8093,11 +8115,11 @@ ue
 dz
 qD
 rt
-yR
+ag
 yD
 qD
 rt
-yR
+ag
 dz
 bR
 Tc
@@ -9256,8 +9278,8 @@ Gd
 IG
 Cj
 Qh
-FM
-Rf
+ad
+ae
 rt
 yD
 OM
@@ -9605,7 +9627,7 @@ fL
 tg
 rt
 JI
-rt
+af
 xm
 yD
 OM
@@ -9831,7 +9853,7 @@ UW
 yD
 rC
 rt
-Ws
+ab
 rt
 rt
 rt

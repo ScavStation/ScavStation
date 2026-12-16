@@ -92,3 +92,24 @@
 	name = "npc waypoint - farmer business"
 	waypoint_tag = "farmer_business"
 	stay_put = TRUE // Work spot - stand here trading, don't wander
+
+// Innkeeper - never leaves the inn (see /mob/living/simple_animal/merchant/innkeeper in merchant.dm)
+
+// Behind the bar. Their storefront: where they stand to serve.
+/obj/abstract/landmark/npc_waypoint/innkeeper_bar
+	name = "npc waypoint - innkeeper bar"
+	waypoint_tag = "innkeeper_bar"
+	stay_put = TRUE
+
+// Kitchen work spots (stove, oven, pantry). Place several - one is picked each time.
+/obj/abstract/landmark/npc_waypoint/innkeeper_kitchen
+	name = "npc waypoint - innkeeper kitchen"
+	waypoint_tag = "innkeeper_kitchen"
+	stay_put = TRUE
+
+// One on each inn bed. Held by one sleeper at a time; if every bed is taken, sleep it off in the kitchen.
+/obj/abstract/landmark/npc_waypoint/inn_bed
+	name = "npc waypoint - inn bed"
+	waypoint_tag = "inn_bed"
+	seat = TRUE
+	fallback_tag = "innkeeper_kitchen"
