@@ -12,7 +12,8 @@
 		new /datum/event_meta(EVENT_LEVEL_MUNDANE, "Bandit Attack", /datum/event/thug_attack, 5, list(ASSIGNMENT_SECURITY = 20)),
 		new /datum/event_meta(EVENT_LEVEL_MUNDANE, "Random Ailments",				/datum/event/ailments,				50, 	list(ASSIGNMENT_ANY = 1)),
 		new /datum/event_meta(EVENT_LEVEL_MUNDANE, "Random Bear Attack", /datum/event/random_bear_walks_in,	10, list(ASSIGNMENT_SECURITY = 20)),
-		new /datum/event_meta(EVENT_LEVEL_MUNDANE, "Wildlife Sighting", /datum/event/wildlife_spawn, 60)
+		new /datum/event_meta(EVENT_LEVEL_MUNDANE, "Wildlife Sighting", /datum/event/wildlife_spawn, 60),
+		new /datum/event_meta(EVENT_LEVEL_MUNDANE, "Travellers", /datum/event/traveller_visit, 40)
 	)
 
 /datum/event_container/moderate/fantasy
