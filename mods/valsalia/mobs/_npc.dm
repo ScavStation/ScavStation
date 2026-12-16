@@ -354,7 +354,7 @@ var/global/list/npc_seat_turfs = list() // Assoc list of turf = TRUE for every t
 var/global/list/npc_stay_put_turfs = list() // Assoc list of turf = TRUE for waypoints NPCs stand still on (seats, work spots)
 var/global/list/npc_facing_by_turf = list() // Assoc list of turf = dir an NPC standing there should face
 var/global/list/npc_seat_claims = list() // Assoc list of seat turf = the NPC currently holding it
-var/global/list/npc_waypoint_fallbacks = list() // Assoc list of waypoint tag = the tag to try instead when nothing under it is usable
+var/global/list/npc_waypoint_fallbacks = list() // Assoc list: waypoint tag -> the fallback tag to try instead when nothing under it is usable
 
 // TRUE if this spot is out in the open while it's raining/snowing/hailing on it.
 /proc/npc_waypoint_rained_on(atom/A)
