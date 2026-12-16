@@ -49,7 +49,7 @@
 	attack_same_faction = FALSE
 	// enemy factions kinda makes this fixed.....need to redo
 	var/list/enemy_factions = list("thug", "bandit", "exile", "wild_man") // Factions this guard proactively attacks on sight - not players, not other town NPCs.
-	var/detect_range = 5 // How far (tiles, line of sight) this guard notices a hostile in the first place
+	target_scan_distance = 5 // How far (tiles) this guard notices a hostile in the first place. The stock aggressive find_target() scans this.
 	var/leash_distance = 20 // How far from its home tile this guard will chase before giving up and turning back
 
 /datum/mob_controller/aggressive/guard/valid_target(atom/A)
@@ -59,17 +59,6 @@
 	if(!(M.faction in enemy_factions))
 		return FALSE
 	return ..()
-
-// Same as the base proc, just scanning detect_range instead of the hardcoded 10
-/datum/mob_controller/aggressive/guard/find_target()
-	if(!body.can_act() || !body.faction)
-		return null
-	resume_wandering()
-	for(var/atom/A in list_targets(detect_range))
-		if(valid_target(A))
-			set_stance(STANCE_ATTACK)
-			body.face_atom(A)
-			return A
 
 /datum/mob_controller/aggressive/guard/proc/leashed_too_far()
 	var/mob/living/simple_animal/npc/guard/guard_body = body
