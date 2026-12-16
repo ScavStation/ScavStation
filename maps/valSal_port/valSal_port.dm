@@ -47,6 +47,7 @@
 	#include "valSal_port_events.dm"
 	#include "valSal_port_locks.dm"
 	#include "valSal_port_map.dm"
+	#include "npc_waypoints.dm"
 	#include "valSal_port_skills.dm"
 	#include "valSal_port_testing.dm"
 	#include "valSal_port_turfs.dm"

@@ -12,6 +12,17 @@
 
 /area/valSal_port/outside/inner_town
 	name = "Val Salian Port"
+	npc_crowd_messages = list(
+		"Townsfolk bustle past on their errands.",
+		"Snatches of distant conversation drift across the street.",
+		"Somewhere nearby, someone laughs.",
+		"Footsteps and the murmur of passersby echo off the buildings."
+	)
+	npc_busy_messages = list(
+		"The street hums with the chatter of a busy crowd.",
+		"Voices overlap as townsfolk haggle, gossip and greet one another.",
+		"The press of townsfolk fills the air with noise and movement."
+	)
 	ambience = list(
 		'mods/valsalia/sounds/ambience/bookofspells.ogg',
 		'mods/valsalia/sounds/ambience/city1.ogg',
@@ -28,6 +39,11 @@
 
 /area/valSal_port/outside/outer_town
 	name = "Val Salian Outer Port"
+	npc_crowd_messages = list(
+		"A few townsfolk pass by, talking quietly among themselves.",
+		"Distant voices carry on the breeze.",
+		"Someone calls a greeting somewhere down the road."
+	)
 	ambience = list(
 		'mods/valsalia/sounds/ambience/bookofspells.ogg',
 		'mods/valsalia/sounds/ambience/city1.ogg',
@@ -159,6 +175,15 @@
 
 /area/valSal_port/town/mansion
 	name = "\improper House"
+	npc_crowd_messages = list(
+		"Hushed voices murmur from somewhere in the hall.",
+		"The quiet clink of cups and polite conversation fills the room.",
+		"Footsteps echo softly across the polished floors."
+	)
+	npc_busy_messages = list(
+		"The hall is alive with courtly chatter and the clink of fine cups.",
+		"A dozen conversations blend into a dignified hum."
+	)
 	fishing_failure_prob = 100
 	fishing_results = list()
 	ambience = list(
