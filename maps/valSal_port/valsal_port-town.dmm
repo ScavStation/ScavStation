@@ -148,6 +148,9 @@
 /obj/item/rock/basalt,
 /turf/floor/dirt,
 /area/valSal_port/town/outpost)
+"co" = (
+/turf/wall/log/shutter,
+/area/valSal_port/town/outpost)
 "cq" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/closet/cabinet/wooden,
@@ -203,7 +206,7 @@
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
 "db" = (
-/turf/wall/wattle,
+/turf/wall/log,
 /area/valSal_port/town/outpost)
 "dc" = (
 /turf/floor/dirt,
@@ -358,6 +361,10 @@
 /obj/structure/flora/bush/genericbush,
 /turf/floor/grass/wild,
 /area/valSal_port/town/den)
+"fF" = (
+/obj/structure/reagent_dispensers/barrel/ebony/water,
+/turf/floor/path/basalt,
+/area/valSal_port/outside/inner_town)
 "fG" = (
 /turf/floor/path/running_bond/granite,
 /area/valSal_port/outside/outer_town)
@@ -493,9 +500,17 @@
 	},
 /turf/floor/path/herringbone,
 /area/valSal_port/town/farmhouse)
+"hi" = (
+/obj/structure/working/bellows,
+/turf/floor/path/basalt,
+/area/valSal_port/outside/inner_town)
 "hk" = (
 /turf/floor/carpet/orange,
 /area/valSal_port/town/trapper)
+"hr" = (
+/obj/structure/divider/extended/wood/ebony,
+/turf/floor/carpet/rustic,
+/area/valSal_port/outside/outer_town)
 "hs" = (
 /turf/floor/carpet/blue2,
 /area/valSal_port/town/shrine)
@@ -597,6 +612,13 @@
 /obj/structure/flora/tree/hardwood/walnut,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/eastside)
+"jj" = (
+/obj/structure/chair/wood/walnut,
+/obj/structure/wall_sconce/lantern{
+	dir = 4
+	},
+/turf/floor/straw,
+/area/valSal_port/outside/outer_town)
 "jk" = (
 /turf/floor/rock/basalt,
 /area/valSal_port/town/dogden)
@@ -639,6 +661,9 @@
 	},
 /turf/floor/dirt,
 /area/valSal_port/town/outpost)
+"jM" = (
+/turf/floor/mud/water/swamp,
+/area/valSal_port/outside/eastside)
 "jN" = (
 /obj/abstract/landmark/npc_waypoint/town_outside,
 /turf/floor/barren,
@@ -814,6 +839,10 @@
 "mv" = (
 /turf/floor/wood,
 /area/valSal_port/town/farmhouse)
+"mC" = (
+/obj/structure/table/wood/ebony,
+/turf/floor/path/basalt,
+/area/valSal_port/outside/inner_town)
 "mD" = (
 /turf/floor/barren,
 /area/valSal_port/outside/outer_town)
@@ -1283,6 +1312,10 @@
 	},
 /turf/floor/wood,
 /area/valSal_port/town/house)
+"sd" = (
+/obj/abstract/landmark/npc_waypoint/farmer_home,
+/turf/floor/straw,
+/area/valSal_port/outside/outer_town)
 "sh" = (
 /turf/floor/grass/wild,
 /area/valSal_port/outside/inner_town)
@@ -1508,6 +1541,10 @@
 /obj/structure/table/wood/ebony,
 /turf/floor/path/running_bond/granite,
 /area/valSal_port/outside/outer_town)
+"uP" = (
+/obj/machinery/unpowered/windmill,
+/turf/floor/barren,
+/area/valSal_port/outside/outer_town)
 "uT" = (
 /obj/structure/chair/wood/wings/ebony,
 /turf/floor/wood/mahogany,
@@ -1637,6 +1674,9 @@
 /obj/effect/decal/cleanable/filth,
 /turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
+"wR" = (
+/turf/wall/wattle/daubed/plastered/framed/walnut/shutter/open,
+/area/valSal_port/outside/outer_town)
 "wT" = (
 /obj/structure/flora/tree/hardwood/ebony,
 /turf/floor/grass,
@@ -1784,6 +1824,13 @@
 "yN" = (
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
+"yO" = (
+/obj/structure/fence/brick{
+	material = /decl/material/solid/stone/basalt;
+	dir = 4
+	},
+/turf/floor/path/basalt,
+/area/valSal_port/outside/inner_town)
 "yS" = (
 /obj/structure/working/butter_churn/walnut,
 /turf/floor/wood,
@@ -1845,6 +1892,11 @@
 "zL" = (
 /turf/floor/grass/wild,
 /area/valSal_port/outside/camp)
+"zO" = (
+/obj/structure/bed/simple/ebony,
+/obj/item/bedsheet/furs,
+/turf/floor/carpet/rustic,
+/area/valSal_port/outside/outer_town)
 "zW" = (
 /obj/structure/flora/tree/hardwood/walnut,
 /turf/floor/grass/wild,
@@ -1975,9 +2027,8 @@
 /turf/floor/grass/wild,
 /area/valSal_port/town/den)
 "BW" = (
-/mob/living/simple_animal/npc/guard,
-/turf/wall/brick/basalt,
-/area/valSal_port/town/mansion)
+/turf/floor/mud/water/swamp,
+/area/valSal_port/outside/westside)
 "BX" = (
 /obj/structure/flora/bush/stalkybush,
 /obj/structure/flora/bush/stalkybush,
@@ -2112,7 +2163,7 @@
 /obj/structure/flora/tree/hardwood/ebony,
 /obj/structure/flora/bush/brflowers,
 /turf/floor/grass,
-/area/valSal_port/outside/westside)
+/area/valSal_port/outside/outer_town)
 "DX" = (
 /turf/floor/barren,
 /area/valSal_port/outside/southside)
@@ -2134,6 +2185,10 @@
 	},
 /turf/floor/grass,
 /area/valSal_port/outside/eastside)
+"Ec" = (
+/obj/structure/fire_source/fireplace/pottery,
+/turf/floor/dirt,
+/area/valSal_port/outside/outer_town)
 "Ef" = (
 /obj/structure/pit/closed/grave,
 /obj/item/food/amanita_pie{
@@ -2252,6 +2307,16 @@
 /obj/effect/decal/cleanable/filth,
 /turf/floor/wood,
 /area/valSal_port/town/general_store)
+"FN" = (
+/obj/structure/reagent_dispensers/barrel/crafted,
+/turf/floor/barren,
+/area/valSal_port/outside/outer_town)
+"FO" = (
+/obj/structure/table/wood/walnut,
+/obj/item/chems/glass/handmade/bowl/wood,
+/obj/item/chems/glass/handmade/cup/wood,
+/turf/floor/straw,
+/area/valSal_port/outside/outer_town)
 "FP" = (
 /obj/structure/flora/bush/fernybush,
 /obj/structure/flora/bush/stalkybush,
@@ -2340,7 +2405,6 @@
 "Hl" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/abstract/landmark/npc_waypoint/apothecary_home,
-/obj/abstract/landmark/npc_waypoint/farmer_home,
 /turf/floor/wood,
 /area/valSal_port/town/farmhouse)
 "Hn" = (
@@ -2449,6 +2513,9 @@
 "IL" = (
 /turf/wall/brick/granite,
 /area/valSal_port/town/general_store)
+"IO" = (
+/turf/wall/wattle/daubed/plastered/framed/walnut,
+/area/valSal_port/outside/outer_town)
 "IV" = (
 /obj/item/bedsheet/yellowed,
 /obj/structure/bed/simple/ebony,
@@ -2470,6 +2537,10 @@
 /obj/structure/wall_sconce/lantern,
 /turf/floor/wood/mahogany,
 /area/valSal_port/town/mansion)
+"Jr" = (
+/obj/structure/door/oak,
+/turf/floor/straw,
+/area/valSal_port/outside/outer_town)
 "Js" = (
 /obj/structure/reagent_dispensers/barrel/ebony/oil,
 /turf/floor/wood/mahogany,
@@ -2655,8 +2726,8 @@
 /turf/floor/path/basalt,
 /area/valSal_port/outside/garden)
 "LY" = (
-/obj/structure/flora/tree/hardwood/yew,
-/turf/floor/grass/wild,
+/obj/structure/anvil,
+/turf/floor/path/basalt,
 /area/valSal_port/outside/inner_town)
 "LZ" = (
 /obj/effect/decal/cleanable/dirt,
@@ -2906,6 +2977,10 @@
 /obj/item/bladed/rapier,
 /turf/floor/wood,
 /area/valSal_port/town/trapper)
+"PK" = (
+/obj/structure/wall_sconce/lantern,
+/turf/floor/straw,
+/area/valSal_port/outside/outer_town)
 "PN" = (
 /obj/structure/flora/tree/hardwood/yew,
 /mob/living/simple_animal/skittercrab,
@@ -2979,6 +3054,9 @@
 /obj/structure/flora/bush/genericbush,
 /turf/floor/grass,
 /area/valSal_port/outside/westside)
+"QI" = (
+/turf/floor/straw,
+/area/valSal_port/outside/outer_town)
 "QL" = (
 /obj/structure/produce_bin/ebony,
 /turf/floor/grass/wild,
@@ -2991,6 +3069,17 @@
 /obj/item/chems/glass/handmade/cup/wood,
 /turf/floor/carpet/rustic,
 /area/valSal_port/town/mansion)
+"QN" = (
+/obj/structure/table/desk/dresser,
+/obj/structure/wall_sconce/lantern{
+	dir = 1;
+	pixel_y = 19
+	},
+/obj/item/flame/candle/infinite/white{
+	pixel_y = 13
+	},
+/turf/floor/carpet/rustic,
+/area/valSal_port/outside/outer_town)
 "QQ" = (
 /obj/structure/table/wood,
 /turf/floor/dirt,
@@ -3074,9 +3163,8 @@
 /turf/floor/wood,
 /area/valSal_port/town/general_store)
 "Sb" = (
-/mob/living/simple_animal/npc/guard,
-/turf/floor/grass/wild,
-/area/valSal_port/outside/westside)
+/turf/floor/path/basalt,
+/area/valSal_port/outside/inner_town)
 "Sc" = (
 /obj/structure/wall_sconce/lantern,
 /turf/floor/wood/mahogany,
@@ -3150,6 +3238,10 @@
 /obj/structure/flora/bush/brflowers,
 /turf/floor/grass/wild,
 /area/valSal_port/outside/westside)
+"TA" = (
+/obj/structure/fire_source/forge,
+/turf/floor/path/basalt,
+/area/valSal_port/outside/inner_town)
 "TC" = (
 /obj/structure/flora/bush/genericbush,
 /obj/structure/flora/tree/hardwood/willow,
@@ -3249,7 +3341,7 @@
 "Vg" = (
 /obj/abstract/landmark/npc_waypoint/butcher_business,
 /obj/abstract/landmark/npc_facing/west,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/slaughterhouse)
 "Vh" = (
 /turf/wall/natural/basalt/valSal_port,
@@ -3555,7 +3647,7 @@
 "Yo" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/abstract/landmark/npc_waypoint/butcher_home,
-/turf/unsimulated/floor/carpet,
+/turf/floor/carpet/rustic,
 /area/valSal_port/town/slaughterhouse)
 "Ys" = (
 /obj/abstract/landmark/merchant_post/roadside,
@@ -4765,10 +4857,10 @@ EN
 Gf
 EN
 EN
-Gf
-Gf
-Gf
-EN
+BW
+BW
+BW
+BW
 EN
 EN
 Gf
@@ -4881,9 +4973,9 @@ EN
 Gf
 EN
 EN
-EN
-EN
-Gf
+BW
+BW
+BW
 Gf
 Gf
 Gf
@@ -4970,9 +5062,9 @@ Gf
 Gf
 EN
 EN
-EN
-Gf
-EN
+BW
+BW
+BW
 EN
 EN
 EN
@@ -4997,8 +5089,8 @@ EN
 Gf
 EN
 EN
-EN
-EN
+BW
+BW
 EN
 EN
 EN
@@ -5087,9 +5179,9 @@ EN
 Gf
 Gf
 Gf
-Gf
-EN
-EN
+BW
+BW
+BW
 EN
 EN
 EN
@@ -5190,8 +5282,8 @@ EN
 EN
 EN
 EN
+BW
 Gf
-Gf
 EN
 EN
 EN
@@ -5203,7 +5295,7 @@ EN
 EN
 EN
 Gf
-Gf
+BW
 EN
 EN
 EN
@@ -5304,9 +5396,9 @@ EN
 EN
 EN
 EN
-EN
-EN
-Gf
+BW
+BW
+BW
 Gf
 EN
 EN
@@ -5420,8 +5512,8 @@ EN
 EN
 EN
 EN
-EN
-Gf
+BW
+BW
 Gf
 EN
 EN
@@ -5536,7 +5628,7 @@ Gf
 EN
 EN
 Gf
-Gf
+BW
 Gf
 EN
 EN
@@ -5645,7 +5737,7 @@ Gf
 Gf
 db
 db
-db
+co
 Xm
 db
 Gf
@@ -6109,7 +6201,7 @@ EN
 Gf
 db
 db
-db
+co
 db
 db
 rf
@@ -7814,7 +7906,7 @@ fh
 XC
 Wx
 Wx
-Wx
+MT
 tQ
 tQ
 tQ
@@ -7871,7 +7963,7 @@ EN
 Gf
 Gf
 EN
-Sb
+EN
 Vu
 mD
 yt
@@ -7928,9 +8020,9 @@ nH
 eu
 tQ
 tQ
-tQ
-Wx
-Wx
+MT
+MT
+MT
 Wx
 Wx
 Zt
@@ -8044,8 +8136,8 @@ ql
 tQ
 tQ
 tQ
-tQ
-Wx
+MT
+MT
 Wx
 tQ
 tQ
@@ -8103,7 +8195,7 @@ bR
 bR
 UW
 UW
-UW
+jE
 mD
 mD
 yt
@@ -8809,7 +8901,7 @@ fG
 fG
 fG
 yD
-oR
+yD
 rt
 lQ
 Wk
@@ -9126,8 +9218,8 @@ WO
 EN
 EN
 EN
-Gf
-Gf
+BW
+BW
 Gf
 Gf
 EN
@@ -9242,8 +9334,8 @@ WO
 EN
 EN
 Gf
-Gf
-Gf
+BW
+BW
 Gf
 QG
 QG
@@ -9359,7 +9451,7 @@ EN
 Er
 Gf
 EN
-EN
+BW
 Gf
 QG
 Gf
@@ -9475,7 +9567,7 @@ Gf
 EN
 EN
 EN
-EN
+BW
 Gf
 Ji
 Gf
@@ -9594,9 +9686,9 @@ EN
 EN
 Gf
 DQ
-Gf
-Gf
-UW
+mD
+mD
+mD
 UW
 UW
 UW
@@ -9702,20 +9794,20 @@ Cl
 EN
 Gf
 Gf
-Gf
+dk
 EN
 EN
 EN
 EN
 EN
 Gf
-Gf
-EN
-Gf
-UW
-UW
-UW
-UW
+bR
+mD
+uP
+mD
+mD
+mD
+mD
 mD
 mD
 UW
@@ -9825,10 +9917,10 @@ yh
 EN
 EN
 Gf
-Gf
-Gf
-Gf
-UW
+bR
+mD
+FN
+mD
 tX
 UW
 mD
@@ -9941,10 +10033,10 @@ EN
 AX
 EN
 Gf
-Gf
-Gf
-EN
-KM
+bR
+bR
+UW
+mD
 yl
 pu
 pu
@@ -10025,8 +10117,8 @@ tQ
 vN
 tQ
 tQ
-tQ
-tQ
+MT
+MT
 tQ
 Vh
 Vh
@@ -10053,14 +10145,14 @@ Gf
 Ji
 Tw
 EN
-ZM
-ZM
-EN
-Gf
-Gf
-Gf
-AX
+Lr
+Lr
+UW
+bR
+bR
+bR
 KM
+mD
 lD
 Kt
 lD
@@ -10141,8 +10233,8 @@ vN
 vN
 tQ
 tQ
-tQ
-tQ
+MT
+MT
 tQ
 Wx
 Vh
@@ -10169,14 +10261,14 @@ Gf
 Gf
 AX
 EN
-ZM
-EN
-EN
-Og
-Gf
-EN
-AX
+Lr
 UW
+IO
+IO
+wR
+IO
+IO
+mD
 lD
 Kt
 lD
@@ -10257,7 +10349,7 @@ tQ
 tQ
 Ns
 tQ
-tQ
+MT
 tQ
 Wx
 Wx
@@ -10285,14 +10377,14 @@ Gf
 Gf
 Mk
 Aj
-EN
-yz
-eo
-EN
-Gf
-Ze
-xq
-UW
+IO
+IO
+IO
+Ec
+QI
+PK
+wR
+mD
 lD
 Kt
 lD
@@ -10373,7 +10465,7 @@ eu
 tQ
 tQ
 tQ
-tQ
+MT
 tQ
 Wx
 Wx
@@ -10401,14 +10493,14 @@ Gf
 Gf
 EN
 Ex
-EN
-EN
-EN
-EN
-Gf
-Gf
-EN
-UW
+IO
+QN
+hr
+QI
+sd
+QI
+Jr
+mD
 lD
 Kt
 lD
@@ -10517,13 +10609,13 @@ Gf
 Gf
 EN
 EN
-EN
-Aj
-EN
-EN
-Gf
-Gf
-EN
+wR
+zO
+hr
+QI
+jj
+FO
+wR
 UW
 pu
 pu
@@ -10633,13 +10725,13 @@ yh
 Gf
 Ji
 xq
-WO
-WO
-EN
-EN
-Gf
-Gf
-EN
+IO
+IO
+IO
+IO
+wR
+IO
+IO
 UW
 UW
 UW
@@ -10749,13 +10841,13 @@ EN
 Gf
 Ji
 Gf
-ZM
-WO
-EN
-EN
-Gf
-OG
-Gf
+Lr
+Fe
+UW
+UW
+bR
+bR
+bR
 UW
 UW
 UW
@@ -11860,8 +11952,8 @@ tQ
 tQ
 tQ
 Wx
-Wx
-tQ
+MT
+MT
 tQ
 tQ
 tQ
@@ -11977,8 +12069,8 @@ tQ
 ij
 Wx
 Wx
-tQ
-tQ
+MT
+MT
 tQ
 tQ
 tQ
@@ -12866,7 +12958,7 @@ ND
 sI
 sI
 sh
-sh
+ND
 ND
 sh
 sh
@@ -13095,10 +13187,10 @@ VF
 VF
 Po
 VF
-BW
+VF
 zW
 sI
-sh
+ND
 sh
 sh
 sh
@@ -13214,7 +13306,7 @@ Js
 VF
 VF
 sI
-sI
+ND
 mH
 sh
 sh
@@ -13330,7 +13422,7 @@ lx
 Ux
 VF
 sh
-sI
+ND
 sI
 sh
 sh
@@ -13446,8 +13538,8 @@ yN
 Yc
 Ul
 sh
-sI
-sI
+ND
+ND
 sI
 sh
 iO
@@ -13561,10 +13653,10 @@ SW
 yN
 Jq
 VF
-sh
-sh
-sI
-sI
+hi
+Sb
+Sb
+yO
 sI
 sh
 sh
@@ -13677,10 +13769,10 @@ Qy
 WL
 Yz
 VF
-sh
-sh
+TA
+Sb
 LY
-sI
+yO
 sI
 sh
 sh
@@ -13793,10 +13885,10 @@ vC
 WL
 Yz
 Ul
-sh
-sh
-sh
-sI
+mC
+Sb
+Sb
+yO
 sI
 pZ
 sh
@@ -13909,10 +14001,10 @@ QM
 WL
 yN
 VF
-sh
-sh
-sh
-sh
+mC
+Sb
+fF
+yO
 sI
 sI
 sI
@@ -14028,7 +14120,7 @@ VF
 VF
 VF
 VF
-sh
+yO
 sh
 sI
 sI
@@ -15088,9 +15180,9 @@ Fd
 Fd
 Fd
 Fd
-Fd
-Fd
-kv
+jM
+jM
+jM
 kv
 kv
 Cm
@@ -15205,9 +15297,9 @@ Fd
 Fd
 kv
 kv
-kv
-kv
-kv
+jM
+jM
+jM
 kv
 kv
 NH
@@ -15503,7 +15595,7 @@ Fd
 ji
 Fd
 ji
-Fd
+jM
 Fd
 Fd
 Fd
@@ -15619,7 +15711,7 @@ Fd
 Fd
 Fd
 Fd
-Fd
+jM
 Fd
 PV
 kv
@@ -15707,8 +15799,8 @@ Fw
 Wx
 Wx
 tQ
-tQ
-tQ
+MT
+MT
 tQ
 Wx
 zp
@@ -15734,8 +15826,8 @@ TY
 kv
 kv
 kv
-kv
-kv
+jM
+jM
 kv
 On
 kv
@@ -15764,8 +15856,8 @@ kv
 kv
 kv
 kv
-kv
-kv
+jM
+jM
 Fd
 Fd
 RU
@@ -15823,8 +15915,8 @@ Fw
 Wx
 ij
 tQ
-tQ
-tQ
+MT
+MT
 tQ
 Wx
 Wx
@@ -15849,8 +15941,8 @@ TY
 TY
 kv
 kv
-kv
-kv
+jM
+jM
 Fd
 Fd
 Fd
@@ -15879,9 +15971,9 @@ Fd
 Fd
 Fd
 Fd
-Fd
-kv
-Fd
+jM
+jM
+jM
 Fd
 Fd
 Fd

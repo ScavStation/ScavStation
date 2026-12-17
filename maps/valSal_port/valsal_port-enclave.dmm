@@ -2471,8 +2471,9 @@
 /turf/floor/wood/rough/mahogany,
 /area/valSal_port/enclave/dininghut)
 "VL" = (
-/turf/wall/log/yew/shutter/open,
-/area/valSal_port/enclave/daughter)
+/mob/living/simple_animal/passive/deer/buck,
+/turf/floor/grass/wild,
+/area/valSal_port/outside/outdoors_enclave)
 "VN" = (
 /obj/structure/fence/stick{
 	material = /decl/material/solid/organic/wood/mahogany
@@ -11971,7 +11972,7 @@ iB
 iB
 iB
 iB
-iB
+VL
 OH
 OH
 OH
@@ -12398,7 +12399,7 @@ Gh
 Gh
 AM
 AM
-VL
+yV
 AM
 AM
 FJ
