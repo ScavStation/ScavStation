@@ -1,6 +1,8 @@
+#define FULLNESS_STOPS_EATING FALSE // Eating and drinking is social here, so being full never stops anyone. Set to TRUE to restore.
+
 /mob/living/can_eat_food_currently(obj/eating, mob/user, consumption_method)
 	user = user || src
-	if(get_food_satiation(consumption_method) < get_max_nutrition())
+	if(!FULLNESS_STOPS_EATING || get_food_satiation(consumption_method) < get_max_nutrition())
 		return TRUE
 	var/eat_verb = consumption_method == EATING_METHOD_EAT ? "eat" : "drink"
 	if(eating)
@@ -14,3 +16,5 @@
 		else
 			to_chat(user, SPAN_WARNING("You cannot force \the [src] to [eat_verb] any more."))
 	return FALSE
+
+#undef FULLNESS_STOPS_EATING

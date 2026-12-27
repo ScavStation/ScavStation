@@ -124,15 +124,18 @@
 			next_cramp = world.time + rand(200,800)
 			owner.custom_pain("Your stomach cramps agonizingly!",1)
 
-		// TODO: check if this even works - it won't be picking up alcohol subtypes.
-		var/alcohol_volume = REAGENT_VOLUME(ingested, /decl/material/liquid/alcohol/ethanol)
+		// Counts every alcohol (beer, ale, rum...), not just pure ethanol.
+		var/alcohol_volume = 0
+		for(var/decl/material/reagent as anything in REAGENT_VOLUMES(ingested))
+			if(istype(reagent, /decl/material/liquid/alcohol))
+				alcohol_volume += REAGENT_VOLUME(ingested, reagent)
 
 		var/alcohol_threshold_met = alcohol_volume > STOMACH_VOLUME / 2
 		if(alcohol_threshold_met && owner.has_genetic_condition(GENE_COND_EPILEPSY) && prob(20))
 			owner.seizure()
 
-		// Alcohol counts as double volume for the purposes of vomit probability
-		var/effective_volume = REAGENT_TOTAL_VOLUME(ingested) + alcohol_volume
+		// Only alcohol (at double volume) counts toward vomiting, so overeating is safe. Was: REAGENT_TOTAL_VOLUME(ingested) + alcohol_volume
+		var/effective_volume = alcohol_volume * 2
 
 		// Just over the limit, the probability will be low. It rises a lot such that at double ingested it's 64% chance.
 		var/vomit_probability = (effective_volume / STOMACH_VOLUME) ** 6
