@@ -331,11 +331,8 @@
 		/obj/item/food/processed_grown/slice/large/watermelon = 3
 	)
 
-// The innkeeper never leaves the inn. Their day is spent between the kitchen and the bar, and at night
-// they take whichever inn bed is free and sleep in it (no trading while asleep).
-//   innkeeper_bar     - behind the bar; their "business"/storefront spot.
-//   innkeeper_kitchen - by the stove, oven and pantry. Place several; one is picked each time.
-//   inn_bed           - one per bed; a seat, so only one sleeper per bed. Falls back to the kitchen.
+// The innkeeper never leaves the inn: kitchen and bar by day, a free inn bed at night.
+// No trading while asleep.
 /mob/living/simple_animal/merchant/innkeeper
 	home_tag = "inn_bed"
 	business_tag = "innkeeper_bar"
@@ -439,7 +436,7 @@
 	/// TRUE while tucked up in an inn bed for the night.
 	var/asleep = FALSE
 
-	// --- Cleaning (see the procs further down) ---
+	// --- Cleaning ---
 	/// How often to look around the inn for a fresh mess while awake.
 	var/clean_check_interval = 30 SECONDS
 	/// How long scrubbing up a single mess takes.
@@ -504,10 +501,7 @@
 		. += SPAN_NOTICE("They're busy scrubbing up a mess.")
 
 // --- Cleaning ---------------------------------------------------------------------------------
-// While awake (never at night), the innkeeper keeps an eye out for messes inside the inn - only the
-// area their bar spot is in, never outside it. They walk over, scrub it up, then go back to whatever
-// the schedule has them doing. They stay open for trade the whole time: anyone next to them can still shop.
-// Dirt and filth mapped into the inn on purpose is left alone; only messes made during the round count.
+// While awake, the innkeeper cleans up messes made during the round inside the inn, staying open for trade.
 
 /obj/effect/decal/cleanable
 	/// TRUE for decals placed on the map (set dressing), as opposed to messes made during the round.
