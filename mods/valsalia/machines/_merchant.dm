@@ -401,14 +401,12 @@ var/global/list/merchant_voicelines_by_key
 
 #undef MERCHANT_VOICELINE_KEYS
 
-// /mob/living/simple_animal/merchant; the static body. Subtype it in merchant.dm
-// the bare type is abstract and shouldn't be mapped.
-// Built on mods/valsalia/mobs/_npc.dm for the optional daily schedule/wander behaviour
-// a merchant with no `schedule` set stays exactly where it was mapped
+// The merchant body. Abstract: map a subtype, never the bare type.
+// One with no `schedule` set stays exactly where it was mapped.
 
 /mob/living/simple_animal/merchant
 	abstract_type = /mob/living/simple_animal/merchant
-	parent_type = /mob/living/simple_animal/npc // Reparented onto the schedule-capable NPC base without moving/renaming every existing merchant type path.
+	parent_type = /mob/living/simple_animal/npc // Gives merchants the NPC schedule behaviour without renaming their type paths.
 	name = "merchant"
 	desc = "A weathered trader, planted behind their wares and unwilling to move from the spot."
 	icon = 'mods/valsalia/icons/mobs/merchants/general_merchant.dmi' // Default only; every concrete merchant below sets its own dedicated sheet.
@@ -468,9 +466,7 @@ var/global/list/merchant_voicelines_by_key
 	QDEL_NULL(shop)
 	. = ..()
 
-// Ambient chatter: say a random line whenever a player wanders
-// within voiceline_range, paired with voiceline_cooldown so a lingering player isn't spammed.
-// Also drives the schedule/wander tick from the npc base
+// Says a random voiceline when a player wanders within voiceline_range, at most once per voiceline_cooldown.
 /mob/living/simple_animal/merchant/Life()
 	. = ..()
 	if(stat == DEAD || QDELETED(src) || leaving || !voiceline_key || world.time < next_voiceline_time)
