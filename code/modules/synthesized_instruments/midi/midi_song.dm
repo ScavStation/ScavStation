@@ -46,7 +46,7 @@
 // Reads a file's raw bytes by saving it into a savefile, which exports it as base64.
 /proc/file2bytes(file)
 	var/savefile/S = new
-	S["data"] << file
+	S["data"] = file
 	var/text = S.ExportText("data")
 	var/start = findtext(text, "{\"")
 	var/end = findtext(text, "\"}", start)
@@ -69,12 +69,13 @@
 		var/value = lookup[(text2ascii(text, i) & 255) + 1]
 		if(isnull(value))
 			continue
-		buffer = (buffer << 6) | value
+		buffer = buffer * 64 + value
 		bits += 6
 		if(bits >= 8)
 			bits -= 8
-			bytes[++count] = (buffer >> bits) & 255
-			buffer &= (1 << bits) - 1
+			var/place = 2 ** bits
+			bytes[++count] = round(buffer / place)
+			buffer %= place
 		if(!(i % 8192))
 			CHECK_TICK
 	bytes.len = count
@@ -90,7 +91,7 @@
 	var/division = MIDI_READ16(B, 13)
 	var/smpte_ticks_per_second = 0
 	if(division & 32768)
-		smpte_ticks_per_second = (256 - (division >> 8)) * (division & 255)
+		smpte_ticks_per_second = (256 - round(division / 256)) * (division & 255)
 		if(!smpte_ticks_per_second)
 			return "it has a broken timing header"
 	else if(!division)
