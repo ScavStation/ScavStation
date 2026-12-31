@@ -21,13 +21,13 @@
 				   "72"='code/modules/synthesized_instruments/samples/chromatic/sgmbox/c5.ogg')
 
 
-/datum/instrument/chromatic/fluid_celeste
-	name = "FluidR3 Celeste"
+/datum/instrument/chromatic/celeste
+	name = "Celeste"
 	id = "r3celeste"
-	samples = list("36"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c2.ogg',
-				   "48"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c3.ogg',
-				   "60"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c4.ogg',
-				   "72"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c5.ogg',
-				   "84"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c6.ogg',
-				   "96"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c7.ogg',
-				   "108"='code/modules/synthesized_instruments/samples/chromatic/fluid_celeste/c8.ogg')
+	samples = list("36"='code/modules/synthesized_instruments/samples/chromatic/celeste/c2.ogg',
+				   "48"='code/modules/synthesized_instruments/samples/chromatic/celeste/c3.ogg',
+				   "60"='code/modules/synthesized_instruments/samples/chromatic/celeste/c4.ogg',
+				   "72"='code/modules/synthesized_instruments/samples/chromatic/celeste/c5.ogg',
+				   "84"='code/modules/synthesized_instruments/samples/chromatic/celeste/c6.ogg',
+				   "96"='code/modules/synthesized_instruments/samples/chromatic/celeste/c7.ogg',
+				   "108"='code/modules/synthesized_instruments/samples/chromatic/celeste/c8.ogg')

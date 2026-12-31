@@ -25,7 +25,7 @@
 	name        = "Bigger"
 	description = "You are one size bigger than most of your kind."
 	uid         = "trait_valsal_bigger"
-	trait_cost  = 1
+	trait_cost  = 2
 	incompatible_with = list(/decl/trait/valsal/flaw/smaller)
 
 /decl/trait/valsal/bonus/bigger/is_available_to_select(datum/preferences/pref)

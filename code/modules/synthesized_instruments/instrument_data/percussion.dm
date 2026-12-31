@@ -1,0 +1,56 @@
+/datum/instrument/percussion
+	name = "Generic percussion instrument"
+	category = "Percussion"
+
+
+// A standard drum kit, one sample per General MIDI drum key (35 kick to 81 open triangle).
+/datum/instrument/percussion/drum_kit
+	name = "Drum Kit"
+	id = "r3drums"
+	samples = list("35"='code/modules/synthesized_instruments/samples/percussion/drum_kit/35.ogg',
+				   "36"='code/modules/synthesized_instruments/samples/percussion/drum_kit/36.ogg',
+				   "37"='code/modules/synthesized_instruments/samples/percussion/drum_kit/37.ogg',
+				   "38"='code/modules/synthesized_instruments/samples/percussion/drum_kit/38.ogg',
+				   "39"='code/modules/synthesized_instruments/samples/percussion/drum_kit/39.ogg',
+				   "40"='code/modules/synthesized_instruments/samples/percussion/drum_kit/40.ogg',
+				   "41"='code/modules/synthesized_instruments/samples/percussion/drum_kit/41.ogg',
+				   "42"='code/modules/synthesized_instruments/samples/percussion/drum_kit/42.ogg',
+				   "43"='code/modules/synthesized_instruments/samples/percussion/drum_kit/43.ogg',
+				   "44"='code/modules/synthesized_instruments/samples/percussion/drum_kit/44.ogg',
+				   "45"='code/modules/synthesized_instruments/samples/percussion/drum_kit/45.ogg',
+				   "46"='code/modules/synthesized_instruments/samples/percussion/drum_kit/46.ogg',
+				   "47"='code/modules/synthesized_instruments/samples/percussion/drum_kit/47.ogg',
+				   "48"='code/modules/synthesized_instruments/samples/percussion/drum_kit/48.ogg',
+				   "49"='code/modules/synthesized_instruments/samples/percussion/drum_kit/49.ogg',
+				   "50"='code/modules/synthesized_instruments/samples/percussion/drum_kit/50.ogg',
+				   "51"='code/modules/synthesized_instruments/samples/percussion/drum_kit/51.ogg',
+				   "52"='code/modules/synthesized_instruments/samples/percussion/drum_kit/52.ogg',
+				   "53"='code/modules/synthesized_instruments/samples/percussion/drum_kit/53.ogg',
+				   "54"='code/modules/synthesized_instruments/samples/percussion/drum_kit/54.ogg',
+				   "55"='code/modules/synthesized_instruments/samples/percussion/drum_kit/55.ogg',
+				   "56"='code/modules/synthesized_instruments/samples/percussion/drum_kit/56.ogg',
+				   "57"='code/modules/synthesized_instruments/samples/percussion/drum_kit/57.ogg',
+				   "58"='code/modules/synthesized_instruments/samples/percussion/drum_kit/58.ogg',
+				   "59"='code/modules/synthesized_instruments/samples/percussion/drum_kit/59.ogg',
+				   "60"='code/modules/synthesized_instruments/samples/percussion/drum_kit/60.ogg',
+				   "61"='code/modules/synthesized_instruments/samples/percussion/drum_kit/61.ogg',
+				   "62"='code/modules/synthesized_instruments/samples/percussion/drum_kit/62.ogg',
+				   "63"='code/modules/synthesized_instruments/samples/percussion/drum_kit/63.ogg',
+				   "64"='code/modules/synthesized_instruments/samples/percussion/drum_kit/64.ogg',
+				   "65"='code/modules/synthesized_instruments/samples/percussion/drum_kit/65.ogg',
+				   "66"='code/modules/synthesized_instruments/samples/percussion/drum_kit/66.ogg',
+				   "67"='code/modules/synthesized_instruments/samples/percussion/drum_kit/67.ogg',
+				   "68"='code/modules/synthesized_instruments/samples/percussion/drum_kit/68.ogg',
+				   "69"='code/modules/synthesized_instruments/samples/percussion/drum_kit/69.ogg',
+				   "70"='code/modules/synthesized_instruments/samples/percussion/drum_kit/70.ogg',
+				   "71"='code/modules/synthesized_instruments/samples/percussion/drum_kit/71.ogg',
+				   "72"='code/modules/synthesized_instruments/samples/percussion/drum_kit/72.ogg',
+				   "73"='code/modules/synthesized_instruments/samples/percussion/drum_kit/73.ogg',
+				   "74"='code/modules/synthesized_instruments/samples/percussion/drum_kit/74.ogg',
+				   "75"='code/modules/synthesized_instruments/samples/percussion/drum_kit/75.ogg',
+				   "76"='code/modules/synthesized_instruments/samples/percussion/drum_kit/76.ogg',
+				   "77"='code/modules/synthesized_instruments/samples/percussion/drum_kit/77.ogg',
+				   "78"='code/modules/synthesized_instruments/samples/percussion/drum_kit/78.ogg',
+				   "79"='code/modules/synthesized_instruments/samples/percussion/drum_kit/79.ogg',
+				   "80"='code/modules/synthesized_instruments/samples/percussion/drum_kit/80.ogg',
+				   "81"='code/modules/synthesized_instruments/samples/percussion/drum_kit/81.ogg')

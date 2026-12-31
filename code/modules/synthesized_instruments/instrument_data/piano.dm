@@ -3,28 +3,28 @@
 	category = "Piano"
 
 
-/datum/instrument/piano/fluid_piano
-	name = "FluidR3 Grand Piano"
+/datum/instrument/piano/grand_piano
+	name = "Grand Piano"
 	id = "r3grand"
-	samples = list("36"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c2.ogg',
-				   "48"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c3.ogg',
-				   "60"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c4.ogg',
-				   "72"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c5.ogg',
-				   "84"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c6.ogg',
-				   "96"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c7.ogg',
-				   "108"='code/modules/synthesized_instruments/samples/piano/fluid_piano/c8.ogg')
+	samples = list("36"='code/modules/synthesized_instruments/samples/piano/grand_piano/c2.ogg',
+				   "48"='code/modules/synthesized_instruments/samples/piano/grand_piano/c3.ogg',
+				   "60"='code/modules/synthesized_instruments/samples/piano/grand_piano/c4.ogg',
+				   "72"='code/modules/synthesized_instruments/samples/piano/grand_piano/c5.ogg',
+				   "84"='code/modules/synthesized_instruments/samples/piano/grand_piano/c6.ogg',
+				   "96"='code/modules/synthesized_instruments/samples/piano/grand_piano/c7.ogg',
+				   "108"='code/modules/synthesized_instruments/samples/piano/grand_piano/c8.ogg')
 
 
-/datum/instrument/piano/fluid_harpsichord
-	name = "FluidR3 Harpsichord"
+/datum/instrument/piano/harpsichord
+	name = "Harpsichord"
 	id = "r3harpsi"
-	samples = list("36"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c2.ogg',
-				   "48"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c3.ogg',
-				   "60"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c4.ogg',
-				   "72"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c5.ogg',
-				   "84"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c6.ogg',
-				   "96"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c7.ogg',
-				   "108"='code/modules/synthesized_instruments/samples/piano/fluid_harpsi/c8.ogg')
+	samples = list("36"='code/modules/synthesized_instruments/samples/piano/harpsichord/c2.ogg',
+				   "48"='code/modules/synthesized_instruments/samples/piano/harpsichord/c3.ogg',
+				   "60"='code/modules/synthesized_instruments/samples/piano/harpsichord/c4.ogg',
+				   "72"='code/modules/synthesized_instruments/samples/piano/harpsichord/c5.ogg',
+				   "84"='code/modules/synthesized_instruments/samples/piano/harpsichord/c6.ogg',
+				   "96"='code/modules/synthesized_instruments/samples/piano/harpsichord/c7.ogg',
+				   "108"='code/modules/synthesized_instruments/samples/piano/harpsichord/c8.ogg')
 
 
 /datum/instrument/piano/crisis_harpsichord

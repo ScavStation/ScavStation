@@ -1,14 +1,12 @@
-// Traveller - someone passing through town. Spawned only by the traveller_visit event at a
-// "traveller_gate" waypoint (see maps/valSal_port/npc_waypoints.dm), walks in, spends a while
-// around the inn and town on a fixed routine, then walks back out the gate they came in by and
-// is gone. Like the other townsfolk they never speak - they just add to the crowd ambience.
+// Someone passing through town: walks in from a traveller gate, spends a while at the inn
+// and around town, then leaves by the same gate.
 /mob/living/simple_animal/npc/traveller
 	name = "traveller"
 	desc = "Road-dusty and footsore, just passing through."
 	icon = 'mods/valsalia/icons/mobs/merchants/travelling_merchant.dmi' // Placeholder until a dedicated traveller sheet exists - needs a "world" state.
 	icon_state = ICON_STATE_WORLD
 	max_health = 60
-	anchored = TRUE // Players can't shove, drag or swap places with them; they still walk under their own power (see _npc.dm)
+	anchored = TRUE // Players can't shove, drag or swap places with them; they still walk on their own.
 	wander_radius = 4
 	// Morning and night at the inn; daytime and afternoon drifting between the inn and the streets.
 	schedule = list(

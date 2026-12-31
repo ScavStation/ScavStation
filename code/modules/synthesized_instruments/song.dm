@@ -123,6 +123,7 @@
 	var/list/cur_accidentals = list("n", "n", "n", "n", "n", "n", "n")
 	var/list/cur_octaves = list(3, 3, 3, 3, 3, 3, 3)
 	src.current_line = 1
+	var/next_note_time = world.time
 	for (var/line in lines)
 		var/cur_note = 1
 		if (src.player && src.player.actual_instrument)
@@ -133,11 +134,13 @@
 		for (var/notes in splittext(lowertext(line), ","))
 			var/list/components = splittext(notes, "/")
 			var/duration = sanitize_tempo(src.tempo)
+			var/exact_duration = abs(src.tempo) // Unrounded, used for scheduling the next note.
 			if (components.len)
 				var/delta = components.len==2 && text2num(components[2]) ? text2num(components[2]) : 1
 				var/note_str = splittext(components[1], "-")
 
 				duration = sanitize_tempo(src.tempo / delta)
+				exact_duration = abs(src.tempo / delta)
 				src.player.event_manager.suspended = 1
 				for (var/note in note_str)
 					if (!note)	continue // wtf, empty note
@@ -175,7 +178,8 @@
 			src.player.event_manager.suspended = 0
 			if (!src.playing || src.player.shouldStopPlaying(user))
 				STOP_PLAY_LINES
-			sleep(duration)
+			next_note_time += exact_duration
+			sleep(max(round(next_note_time - world.time, world.tick_lag), 0))
 		src.current_line++
 	if (src.autorepeat)
 		.()

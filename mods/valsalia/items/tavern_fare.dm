@@ -1,6 +1,5 @@
-// Tavern fare: named, pre-filled drinks and bowls of soup for the innkeeper's menu
-// They need names of their own because the trade window lists each product by its type's name, and plain
-// "mug", "bowl" and "bottle" entries would be impossible to tell apart
+// Named, pre-filled drinks and soups for the innkeeper's menu.
+// Each needs its own name so the trade window can tell them apart.
 
 // --- Drinks in wooden mugs
 

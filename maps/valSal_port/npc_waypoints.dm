@@ -1,7 +1,4 @@
-// NPC schedule waypoints for THIS map. The generic mechanism lives in mods/valsalia/mobs/_npc.dm so it
-// keeps compiling on any map, whether or not that map bothers with any of this - only the tags
-// below, and where they're placed, are specific to Val Salia's town.
-// For a home unique to one NPC, drop a plain /obj/abstract/landmark/npc_waypoint/home and set its home_tag var.
+// NPC schedule waypoints for this map's town.
 
 // Outdoors but inside the village
 /obj/abstract/landmark/npc_waypoint/town_outside
@@ -43,10 +40,8 @@
 /obj/abstract/landmark/npc_waypoint/home
 	name = "npc waypoint - home (set waypoint_tag!)"
 
-// Per-merchant waypoints - one pair per stationary merchant, "home" is their house; "business" is their shop
-// These match the home_tag/business_tag vars set on each merchant in merchant.dm
-// use "home"/"business" in that merchant's schedule list
-// Place a few of each around the building if you want them to move between spots
+// Each merchant's home and shop, matching its home_tag/business_tag.
+// Place a few of each around a building to have them move between spots.
 
 /obj/abstract/landmark/npc_waypoint/tailor_home
 	name = "npc waypoint - tailor home"
@@ -93,7 +88,7 @@
 	waypoint_tag = "farmer_business"
 	stay_put = TRUE // Work spot - stand here trading, don't wander
 
-// Innkeeper - never leaves the inn (see /mob/living/simple_animal/merchant/innkeeper in merchant.dm)
+// Innkeeper - never leaves the inn.
 
 // Behind the bar. Their storefront: where they stand to serve.
 /obj/abstract/landmark/npc_waypoint/innkeeper_bar

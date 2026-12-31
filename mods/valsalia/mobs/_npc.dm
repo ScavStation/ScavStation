@@ -1,44 +1,5 @@
-// Shared base for any NPC that should be able to (optionally) follow a daily schedule between
-// map-specific landmarks - trade-post merchants today, wandering townsfolk or guards later.
-//
-// Scheduling is entirely opt-in: an NPC with no `schedule` list set never moves on its own and
-// behaves exactly like a mob with no automove logic at all. Landmarks themselves are map content
-// (see e.g. maps/valSal_port/npc_waypoints.dm), not mod content, so a schedule here only ever
-// refers to them by tag - swapping maps just means that map defines its own tags or the NPC's
-// schedule silently does nothing.
-//
-// TO GIVE AN NPC A SCHEDULE, set on the subtype:
-//   schedule  - assoc list of daycycle period name ("sunrise","daytime","sunset","night") to a
-//               waypoint tag. Any period left out of the list defaults to "storefront" (wherever
-//               this NPC was originally mapped/spawned), so you only need to list the exceptions,
-//               e.g. schedule = list("night" = "home", "sunset" = "inn").
-//               A period can also list several tags, e.g. "daytime" = list("inn", "town_outside"):
-//               one is picked at random, and re-picked every schedule_reroll_interval while that
-//               period lasts, so the NPC drifts between them.
-//   home_tag  - the waypoint tag that "home" in the schedule above resolves to for THIS NPC.
-//               Should be unique per-NPC (e.g. "tailor_home") - see npc_waypoints.dm.
-//   business_tag - same idea for "business" in the schedule: the NPC's own shop/workplace to
-//               potter around before or after hours (e.g. "tailor_business").
-//   wander_radius - once "at" a schedule point, how far (tiles) the NPC roams around it instead
-//               of standing frozen on the landmark. 0 disables wandering.
-//
-// Waypoint tags with more than one landmark placed under them (e.g. inn_landmark1,
-// inn_landmark2) are picked from at random each time an NPC is sent there, so a crowd of
-// townsfolk scheduled to the same building doesn't all pile onto the exact same tile.
-//
-// SEATS: landmarks with `seat = TRUE` (e.g. inn_seat) are claimed by one NPC at a time - an NPC
-// sent to a seat tag only picks a seat nobody else is holding, and once there it stays put
-// instead of wandering.
-//
-// FALLBACKS: a waypoint is "unusable" if every landmark under its tag is either a seat someone
-// else holds, or a spot currently exposed to rain/snow (checked from the turf's real weather
-// exposure, so any outdoor landmark gets this for free - patios, the town square, etc). When
-// that happens the NPC follows that tag's `fallback_tag` (set on the landmark type, e.g.
-// inn_seat -> "inn"), and keeps following fallbacks until something is usable. If the chain
-// runs out it goes "home", and failing that back to "storefront" (where it was mapped).
-// If rain starts while an NPC is parked somewhere exposed, it re-resolves on the spot.
-//
-// CROWD AMBIENCE: see handle_crowd_ambience() - areas opt in with npc_crowd_messages.
+// Base for town NPCs that can follow a daily schedule between waypoint landmarks.
+// Opt-in: set `schedule` (daycycle period = tag, or a list of tags) on the subtype; periods left out mean "storefront".
 
 /mob/living/simple_animal/npc
 	abstract_type = /mob/living/simple_animal/npc
@@ -51,7 +12,7 @@
 	var/turf/mapped_turf              // Where this NPC was originally placed - the "storefront" tag.
 	var/current_schedule_period       // Which daycycle period we last resolved a destination for.
 	var/atom/current_anchor           // The landmark (or mapped_turf) we're currently assigned to.
-	var/tmp/turf/storefront_turf      // Where "storefront" actually sends us - see get_storefront().
+	var/tmp/turf/storefront_turf      // Where "storefront" actually sends us.
 	var/tmp/next_wander_time = 0
 	var/max_path_length = 150 // Furthest (in steps) we'll plan a route - beyond this we fall back to walking in a straight line.
 	var/tmp/list/walk_path    // Remaining turfs of the route we're following, next step first.
@@ -65,17 +26,13 @@
 
 /mob/living/simple_animal/npc/Initialize()
 	. = ..()
-	// Swap the stock "anchored/buckled/pinned" movement check for one that lets an anchored NPC walk
-	// under its own power - see /datum/movement_handler/mob/physically_restrained/npc below.
+	// Lets an anchored NPC walk under its own power.
 	if(GetMovementHandler(/datum/movement_handler/mob/physically_restrained))
 		AddMovementHandler(/datum/movement_handler/mob/physically_restrained/npc, /datum/movement_handler/mob/physically_restrained)
 		RemoveMovementHandler(/datum/movement_handler/mob/physically_restrained)
 	global.npc_list += src
 	mapped_turf = get_turf(src)
-	// Mapped merchants often carry a pixel_x/pixel_y nudge so they *look* like they're standing behind
-	// their counter while really sitting on the table tile. Once an NPC walks around that offset
-	// travels with it and the sprite is drawn a tile away from where it actually is - so anything
-	// with a schedule drops it and physically stands behind the counter instead (see get_storefront()).
+	// Drops any mapped pixel offset, which would otherwise follow the NPC around once it walks.
 	if(length(schedule) && (default_pixel_x || default_pixel_y || pixel_x || pixel_y))
 		default_pixel_x = 0
 		default_pixel_y = 0
@@ -101,9 +58,8 @@
 	handle_wander()
 	handle_crowd_ambience()
 
-// NPCs don't talk out loud in shared public spaces (it'd bury real players' RP in babble).
-// Instead, an area can list `npc_crowd_messages`, and while any NPC is standing in it, players in
-// that area occasionally see one line of background noise.
+// NPCs never talk out loud. While an NPC is in an area with npc_crowd_messages,
+// players there occasionally see one line of background noise instead.
 /mob/living/simple_animal/npc/proc/handle_crowd_ambience()
 	var/area/A = get_area(src)
 	if(!A || !length(A.npc_crowd_messages) || world.time < A.next_npc_crowd_message)
@@ -176,9 +132,7 @@
 	next_wander_time = 0 // Arriving should let us roll a wander point right away, not wait a full interval.
 	npc_walk_to(anchor)
 
-// A walk can give up short of its spot (someone standing in a doorway, a door mid-swing...). For
-// spots we're meant to stand still on - work spots, seats - keep retrying every so often instead of
-// idling one tile off until the next period. Wander anchors only care if we've drifted out of range.
+// Retries a walk that fell short of a stand-still spot (work spot, seat) instead of idling beside it.
 /mob/living/simple_animal/npc/proc/check_off_post()
 	if(walking || !current_anchor || world.time < next_post_retry)
 		return
@@ -218,11 +172,8 @@
 		return business_tag
 	return waypoint_tag
 
-// "storefront" is where we work during opening hours: our business waypoint if one is placed -
-// that's the tile a merchant should stand on, unmoving, while trading. Without one, it's where we
-// were mapped, or the floor beside it if we were mapped standing ON the counter table (which
-// nobody can walk back onto). Worked out on first use rather than in Initialize(), since
-// waypoints don't exist yet during map load.
+// Where we work in opening hours: our business waypoint, else where we were mapped (or beside it,
+// if mapped on a counter). Worked out on first use, since waypoints don't exist during map load.
 /mob/living/simple_animal/npc/proc/get_storefront()
 	if(storefront_turf)
 		return storefront_turf
@@ -247,9 +198,7 @@
 	if(current_anchor && global.npc_seat_claims[current_anchor] == src)
 		global.npc_seat_claims -= current_anchor
 
-// Plain start_automove() just steps in a straight line at the target and jams on the first wall,
-// so schedule/wander walks plan a route with AStar first (through closed, unlocked doors - bumping
-// a structure door opens it) and then automove to each turf of it in turn.
+// Plans a route with AStar (through closed, unlocked doors) and walks it turf by turf.
 /mob/living/simple_animal/npc/proc/npc_walk_to(atom/dest, replanning = FALSE)
 	var/turf/goal = get_turf(dest)
 	walk_path = null
@@ -277,10 +226,7 @@
 			log_debug("NPC [src] ([x],[y],[z]) found no route to [goal] ([goal.x],[goal.y],[goal.z]) - falling back to a straight line.")
 		start_automove(goal) // No route found - straight line is better than nothing.
 
-// Merchants stay anchored permanently: anchored is what stops players pushing, pulling or
-// swapping places with them (a help-intent swap teleports both mobs and skips railing/table
-// checks - that's how a walking NPC ended up "phasing" through things when this used to be
-// toggled off mid-walk). The NPC's own steps get through via the handler below instead.
+// NPCs stay anchored so players can't push, pull or swap with them; this lets their own steps through.
 /datum/movement_handler/mob/physically_restrained/npc/MayMove(mob/mover, is_external)
 	if(mover != mob || !mob.anchored)
 		return ..()
@@ -298,6 +244,17 @@
 
 /mob/living/simple_animal/npc/can_swap_with(mob/living/tmob)
 	return FALSE
+
+// Applies icon_rotation, which the living mob transform ignores, so NPCs can be tipped over.
+/mob/living/simple_animal/npc/update_transform()
+	if(!icon_rotation)
+		return ..()
+	var/list/icon_scale_values = get_icon_scale_mult()
+	var/matrix/M = matrix()
+	M.Scale(icon_scale_values[1], icon_scale_values[2])
+	M.Turn(icon_rotation)
+	transform = M
+	return transform
 
 /mob/living/simple_animal/npc/stop_automove()
 	walking = FALSE
@@ -328,9 +285,7 @@
 /mob/living/simple_animal/npc/proc/on_arrived()
 	return
 
-// If the tile we're standing on has a facing marker (see /obj/abstract/landmark/npc_facing), turn
-// that way - e.g. a shopkeeper looking out over the counter instead of at the wall behind them.
-// Failing that, sitting on a chair faces the way the chair does.
+// Faces the way the facing marker on our tile says, or else the way our chair faces.
 /mob/living/simple_animal/npc/proc/face_spot_direction()
 	var/turf/T = get_turf(src)
 	var/face = T && global.npc_facing_by_turf[T]
@@ -387,9 +342,7 @@ var/global/list/npc_waypoint_fallbacks = list() // Assoc list: waypoint tag -> t
 			free += T
 	return length(free) ? pick(free) : null
 
-// Place one of these anywhere an NPC schedule should be able to
-// send someone. Multiple landmarks can share a tag; pick_npc_waypoint() above then picks one at
-// random each time, so a crowd scheduled to the same building doesn't all pile onto one tile.
+// A spot an NPC schedule can send someone. Several can share a tag; one is picked at random each time.
 /obj/abstract/landmark/npc_waypoint
 	name = "npc waypoint"
 	delete_me = TRUE
@@ -442,7 +395,7 @@ var/global/list/npc_waypoint_fallbacks = list() // Assoc list: waypoint tag -> t
 	name = "npc facing - west"
 	face_dir = WEST
 
-// Once current schedule point, drift to a random nearby tile every so often instead of standing frozen on the landmark itself.
+// Once at the schedule point, drifts to a random nearby tile every so often.
 /mob/living/simple_animal/npc/proc/handle_wander()
 	if(!current_anchor)
 		return
@@ -477,9 +430,7 @@ var/global/list/npc_waypoint_fallbacks = list() // Assoc list: waypoint tag -> t
 		return 0
 	return T.get_fluid_depth()
 
-// AStar step cost for NPC routes: the usual distance, but wading through shallow water costs a lot
-// more, so they only splash through when there's no reasonable dry way round. (Deep water is
-// ruled out entirely in npc_walkable_cardinals().)
+// AStar step cost: distance, but shallow water costs much more so NPCs only wade with no dry way round.
 /turf/proc/npc_path_cost(turf/T)
 	. = Distance(T)
 	if(get_dist(src, T) == 1 && npc_turf_water_depth(T) >= FLUID_SHALLOW)
