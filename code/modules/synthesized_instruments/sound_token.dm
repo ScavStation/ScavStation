@@ -21,6 +21,7 @@
 	src.source      = source
 	src.sound       = sound
 	src.sound_id    = sound_id
+	src.base_volume = sound.volume // Without this every note plays at zero volume.
 	src.use_env = use_env
 	src.player = player
 

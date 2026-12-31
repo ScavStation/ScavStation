@@ -1,0 +1,48 @@
+<!--
+Title: Digital Audio Workstation UI
+Used In File(s): \code\modules\synthesized_instruments\midi\daw.dm
+ -->
+
+{{if data.locked}}
+	<div class="notice">Locked by staff.</div>
+{{/if}}
+
+<H3><span class="white">Now loaded:</span> <span class="average">{{:data.track}}</span></H3>
+{{if data.has_track}}
+	<div class="itemContent">
+		{{:data.source}} &mdash; {{:data.position}}{{if data.length}} / {{:data.length}}{{/if}}
+		{{if data.playing}}<span class="good">(playing)</span>{{else data.paused}}<span class="average">(paused)</span>{{else}}<span class="bad">(stopped)</span>{{/if}}
+	</div>
+{{/if}}
+
+<div>
+	{{:helper.link('Play', 'play', {'play' : 1}, (data.playing || !data.has_track) ? 'disabled' : null, null)}}
+	{{:helper.link('Pause', 'pause', {'pause' : 1}, data.playing ? null : 'disabled', null)}}
+	{{:helper.link('Restart', 'refresh', {'restart' : 1}, data.has_track ? null : 'disabled', null)}}
+	{{:helper.link('Stop', 'stop', {'stop' : 1}, data.has_track ? null : 'disabled', null)}}
+	{{:helper.link(data.looping ? 'Loop: on' : 'Loop: off', 'arrowrefresh-1-e', {'loop' : 1}, data.looping ? 'selected' : null, null)}}
+</div>
+
+<H3><span class="white">Volume:</span> {{:data.volume}}%</H3>
+{{:helper.displayBar(data.volume, 0, 100, 'average')}}
+<div class="itemContent">
+	{{:helper.link('-10', 'volume-off', {'volume' : data.volume - 10}, data.volume <= 0 ? 'disabled' : null, null)}}
+	{{:helper.link('0', null, {'volume' : 0}, data.volume == 0 ? 'disabled' : null, null)}}
+	{{:helper.link('25', null, {'volume' : 25}, data.volume == 25 ? 'disabled' : null, null)}}
+	{{:helper.link('50', null, {'volume' : 50}, data.volume == 50 ? 'disabled' : null, null)}}
+	{{:helper.link('75', null, {'volume' : 75}, data.volume == 75 ? 'disabled' : null, null)}}
+	{{:helper.link('100', null, {'volume' : 100}, data.volume == 100 ? 'disabled' : null, null)}}
+	{{:helper.link('+10', 'volume-on', {'volume' : data.volume + 10}, data.volume >= 100 ? 'disabled' : null, null)}}
+</div>
+
+<H3><span class="white">Load a song:</span></H3>
+<div class="itemContent">
+	{{:helper.link('Upload a file (MIDI, OGG, MP3, WAV)', 'arrowthickstop-1-n', {'upload' : 1}, null, null)}}
+</div>
+
+{{if data.is_admin}}
+	<H3><span class="white">Staff:</span></H3>
+	<div class="itemContent">
+		{{:helper.link(data.locked ? 'Unlock for players' : 'Lock from players', data.locked ? 'unlocked' : 'locked', {'lock' : 1}, null, null)}}
+	</div>
+{{/if}}
