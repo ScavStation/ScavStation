@@ -206,6 +206,7 @@ var/global/list/music_tracks_valsalia_fantasy_lutes = list(
 	"Lute Suite No. 1" = /decl/music_track/lute_suite_no1,
 	"Lute Suite No. 2" = /decl/music_track/lute_suite_no2,
 	"Mirie it is while sumer ilast" = /decl/music_track/merry,
+	"Pais Dinogad" = /decl/music_track/paisdinogad,
 	"Palastinalied" = /decl/music_track/palastinalied,
 	"Ievan Polkka" = /decl/music_track/polkka,
 	"Ai Vist Lo Lop" = /decl/music_track/renard,
